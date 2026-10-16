@@ -1,6 +1,6 @@
 # AI-Based Network Security Monitoring and Intrusion Detection System
 
-University project, initialized from the included project proposal. **Status: Week 1 foundation.** No production models, API, dashboard, database or live monitoring are implemented.
+The project, initialized from the included project proposal. **Status: Week 1 foundation.** No production models, API, dashboard, database or live monitoring are implemented.
 
 Network traffic is too large to inspect manually, signature rules can miss unfamiliar attacks, and unexplained alerts are hard to investigate. The proposed system combines supervised classification of known attacks with autoencoder anomaly detection and SHAP explanations in a web monitoring platform.
 
