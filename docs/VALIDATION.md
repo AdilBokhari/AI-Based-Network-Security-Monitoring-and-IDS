@@ -22,7 +22,8 @@ The requested space-containing branch name was rejected by Git; the user explici
 - Checked 21 intended staged files for size, common credential/private-key patterns and local Markdown link targets. Checks passed; configuration and ignore rules were also reviewed directly. Pattern scanning is not a guarantee against every possible secret format.
 - Confirmed ignore rules for virtual environments, Python runtime/cache, `.env`, temporary outputs, processed data, model artifacts, node_modules and Python bytecode. `.env.example` is tracked.
 - `git diff --cached --check` passed. Staged file list and sizes contain only intended source, documentation, configuration and original proposal; no raw data or generated environment is staged.
-- Final pre-commit remote check still advertised no history. Commit/push result will be appended after execution.
+- Final pre-commit remote check still advertised no history.
+- Created and pushed `af7221bfcfbbd02261a1a2b10512f4f5963a0670` (`chore: initialize Week 1 environment, dataset inventory and project documentation`). GitHub `ls-remote` returned that exact hash for `refs/heads/Project-environment-setup-and-datasets`; upstream tracking was established. This publication record is a subsequent documentation commit; its final hash is reported in the delivery message.
 
 ## Remaining limits and next actions
 
