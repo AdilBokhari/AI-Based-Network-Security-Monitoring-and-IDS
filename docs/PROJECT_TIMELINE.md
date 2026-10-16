@@ -1,0 +1,94 @@
+# Eight-week project timeline
+
+The quoted objectives below transcribe the proposal's page 3 schedule. Tasks, deliverables, dependencies, checks and risks are proposed implementation refinements, not additional proposal claims.
+
+## Week 1 - Requirements, literature review, datasets, environment
+
+> Finalize system requirements, review related work, obtain relevant datasets, and set up the development environment.
+
+Tasks/deliverables: requirements and architecture baseline; initial literature notes; immutable dataset references and inventory; isolated Python environment; pinned dependencies; repository and setup documentation.
+Dependencies: proposal, existing datasets, network/package access and Git identity.
+Validation: read full proposal; inventory all three datasets; import and numerical compatibility checks; inspect Git staging and verify pushed commit.
+Risks: local variant provenance, redistribution terms, package compatibility and authentication.
+
+## Week 2 - Data preprocessing
+
+> Clean and preprocess the dataset, select relevant network-flow features, encode labels, and prepare training/testing data.
+
+Tasks: full quality audit; normalize column/label names with recorded mappings; decide missing/nonfinite handling; leakage and duplicate review; choose split strategy; fit transformations only on training data.
+Deliverables: preprocessing pipeline, data dictionary, versioned split manifests and quality report.
+Dependencies: Week 1 inventory/environment and primary dataset access.
+Validation: reproducible split hashes, no cross-split contamination, finite features, documented label counts and untouched raw hashes.
+Risks: time/host leakage, rare-class loss, inconsistent encodings and units.
+
+## Week 3 - Supervised machine learning
+
+> Train and evaluate supervised ML models such as Random Forest and XGBoost for benign and known attack classification.
+
+Tasks: establish baselines; compare models; tune on validation data; record runtime and class metrics.
+Deliverables: model artifacts, experiment configuration and evaluation report.
+Dependencies: Week 2 frozen feature contract and splits.
+Validation: accuracy, precision, recall, F1, FPR, ROC-AUC and inference time; per-class confusion matrix; untouched final test set.
+Risks: imbalance, overfitting and misleading aggregate accuracy.
+
+## Week 4 - Anomaly detection
+
+> Develop and evaluate the autoencoder-based anomaly detection model for identifying unusual or previously unseen network traffic.
+
+Tasks: select PyTorch runtime; train on designated normal data; calibrate reconstruction threshold on validation data; evaluate withheld attack.
+Deliverables: autoencoder, scaler, threshold policy, unknown-attack experiment.
+Dependencies: Weeks 2-3 splits with reserved attack category and benign partition.
+Validation: withheld category absent from supervised training; threshold fixed before final testing; detection recall and FPR documented.
+Risks: contamination of normal training data; anomalous does not necessarily mean malicious.
+
+## Week 5 - Hybrid detection and Explainable AI
+
+> Combine supervised and anomaly-detection models into a hybrid decision pipeline and integrate SHAP-based Explainable AI.
+
+Tasks: compare fusion policies, severity rules and explanation methods; test conflicting model outputs.
+Deliverables: hybrid inference contract, alert schema, SHAP explanations.
+Dependencies: compatible Week 3-4 transformations and models.
+Validation: compare hybrid versus standalone metrics; stable explanation inputs; measured explanation latency.
+Risks: uncalibrated confidence; classifier explanations misrepresented as anomaly explanations.
+
+## Week 6 - Web application
+
+> Develop the FastAPI backend, PostgreSQL database, and React web dashboard for traffic, alerts, threat details, and analytics.
+
+Tasks: define API/database schemas; implement views, filters, history and access controls.
+Deliverables: API, migrations, dashboard and local service setup.
+Dependencies: Week 5 inference and alert contract.
+Validation: API integration tests, persistence round-trip, dashboard explanation and history workflows.
+Risks: privacy, retention, API/schema drift; authentication design unresolved.
+
+## Week 7 - Live or near-real-time monitoring
+
+> Integrate live/near-real-time network traffic capture and flow extraction using tools such as Wireshark, Scapy, or CICFlowMeter.
+
+Tasks: choose capture tool and interface; verify permissions; map extractor features; integrate bounded streaming inference.
+Deliverables: authorized lab capture/replay pipeline and operational runbook.
+Dependencies: evaluated offline models, Week 6 services and feature parity.
+Validation: compare offline/live features; measure end-to-end delay, dropped flows and resource consumption.
+Risks: driver/JVM dependencies, endpoint privacy, drift and extractor mismatch.
+
+## Week 8 - Testing and finalization
+
+> Perform end-to-end testing, evaluate system performance, fix integration issues, finalize documentation, and prepare the project demonstration.
+
+Tasks: execute scenario tests and performance evaluation; resolve defects; document limitations and demo recovery steps.
+Deliverables: final report, reproducible demo, results and user documentation.
+Dependencies: Weeks 1-7 integration.
+Validation: capture-to-dashboard traceability; all specified metrics and known failures reported; rehearsal from a clean setup.
+Risks: hardware limits, unresolved feature drift and demonstration network availability.
+
+## Week 1 checklist and Week 2 entry gate
+
+- [x] Read complete proposal and preserve its sequencing.
+- [x] Document requirements, architecture and open decisions.
+- [x] Locate all three downloaded datasets without moving or changing them.
+- [x] Review official dataset descriptions and initial related-work references (see LITERATURE_REVIEW.md).
+- [x] Create isolated Python environment and pinned dependency specification.
+- [x] Establish data policy, local path manifest and reproducible inspection scripts.
+- [ ] Resolve exact download provenance and verify feature units for the downloaded variants during Week 2's data audit.
+
+See VALIDATION.md for executed checks and publication status. Before preprocessing starts, confirm primary raw files are accessible and hashes match, environment checks pass, and a split/leakage policy and label-normalization mapping are agreed. Provenance must be resolved before redistributing raw data. External validation remains conditional on schema compatibility.

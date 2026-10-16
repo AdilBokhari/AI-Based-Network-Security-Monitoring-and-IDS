@@ -1,0 +1,27 @@
+.venv/
+.python/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+tmp/
+output/
+artifacts/
+models/
+!src/models/
+node_modules/
+dist/
+coverage/
+/CSE-CIC-IDS2018/
+/Network Intrusion dataset(CIC-IDS- 2017)/
+/UNSW-NB15/
+/data/raw/*
+!/data/raw/README.md
+/data/processed/*
+!/data/processed/README.md
