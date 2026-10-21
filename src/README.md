@@ -5,4 +5,4 @@
 `models/` (Weeks 3-5): supervised models, autoencoder and hybrid decisions.
 `evaluation/` (Weeks 3-8): metrics and experiment reporting.
 
-No implementation stubs are created. Git does not track empty directories; recreate these when implementation begins. Trained artifacts go under ignored `artifacts/`, not here.
+Week 2 implements `data_preprocessing/` with reusable profiling, cleaning, label validation, grouped splitting, feature diagnostics and training-only transformations. Other modules remain future work. Git does not track empty directories. Fitted preprocessing artifacts go under ignored `artifacts/preprocessing/`, not here.

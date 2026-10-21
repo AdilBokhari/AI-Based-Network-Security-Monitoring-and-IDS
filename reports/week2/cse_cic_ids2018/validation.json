@@ -1,0 +1,335 @@
+{
+  "dataset": "cse_cic_ids2018",
+  "raw_hashes_unchanged": true,
+  "artifact_hashes_match": true,
+  "reloaded_transformers": {
+    "supervised": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    },
+    "autoencoder": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    }
+  },
+  "rows": 9625148,
+  "unique_record_ids": 9625148,
+  "cross_split_groups": 0,
+  "null_targets": 0,
+  "target_mapping_mismatches": 0,
+  "missing_classes_by_split": {
+    "train": [],
+    "validation": [],
+    "test": []
+  },
+  "regenerated_split_mismatches": 0,
+  "exact_predictor_conflicting_label_groups": 19194,
+  "exact_predictor_cross_split_groups": 0,
+  "training_numeric_counts": {
+    "flow_duration": {
+      "zero": 30894,
+      "missing": 8
+    },
+    "tot_fwd_pkts": {
+      "zero": 0,
+      "missing": 0
+    },
+    "tot_bwd_pkts": {
+      "zero": 1978643,
+      "missing": 0
+    },
+    "totlen_fwd_pkts": {
+      "zero": 2364822,
+      "missing": 0
+    },
+    "totlen_bwd_pkts": {
+      "zero": 2695704,
+      "missing": 0
+    },
+    "fwd_pkt_len_max": {
+      "zero": 2364822,
+      "missing": 0
+    },
+    "fwd_pkt_len_min": {
+      "zero": 5263928,
+      "missing": 0
+    },
+    "fwd_pkt_len_mean": {
+      "zero": 2364822,
+      "missing": 0
+    },
+    "fwd_pkt_len_std": {
+      "zero": 3711930,
+      "missing": 0
+    },
+    "bwd_pkt_len_max": {
+      "zero": 2695704,
+      "missing": 0
+    },
+    "bwd_pkt_len_min": {
+      "zero": 5309419,
+      "missing": 0
+    },
+    "bwd_pkt_len_mean": {
+      "zero": 2695704,
+      "missing": 0
+    },
+    "bwd_pkt_len_std": {
+      "zero": 3998691,
+      "missing": 0
+    },
+    "flow_byts_s": {
+      "zero": 2378212,
+      "missing": 12605
+    },
+    "flow_pkts_s": {
+      "zero": 962251,
+      "missing": 30894
+    },
+    "flow_iat_mean": {
+      "zero": 30894,
+      "missing": 8
+    },
+    "flow_iat_std": {
+      "zero": 3232106,
+      "missing": 0
+    },
+    "flow_iat_max": {
+      "zero": 30894,
+      "missing": 3
+    },
+    "flow_iat_min": {
+      "zero": 308001,
+      "missing": 8
+    },
+    "fwd_iat_tot": {
+      "zero": 1568483,
+      "missing": 8
+    },
+    "fwd_iat_mean": {
+      "zero": 1568483,
+      "missing": 8
+    },
+    "fwd_iat_std": {
+      "zero": 3550003,
+      "missing": 0
+    },
+    "fwd_iat_max": {
+      "zero": 1568483,
+      "missing": 3
+    },
+    "fwd_iat_min": {
+      "zero": 1610377,
+      "missing": 8
+    },
+    "bwd_iat_tot": {
+      "zero": 3721455,
+      "missing": 0
+    },
+    "bwd_iat_mean": {
+      "zero": 3721455,
+      "missing": 0
+    },
+    "bwd_iat_std": {
+      "zero": 4241820,
+      "missing": 0
+    },
+    "bwd_iat_max": {
+      "zero": 3721455,
+      "missing": 0
+    },
+    "bwd_iat_min": {
+      "zero": 3942262,
+      "missing": 0
+    },
+    "fwd_psh_flags": {
+      "zero": 6422587,
+      "missing": 0
+    },
+    "bwd_psh_flags": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "fwd_urg_flags": {
+      "zero": 6621929,
+      "missing": 0
+    },
+    "bwd_urg_flags": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "fwd_header_len": {
+      "zero": 74338,
+      "missing": 0
+    },
+    "bwd_header_len": {
+      "zero": 1982055,
+      "missing": 0
+    },
+    "fwd_pkts_s": {
+      "zero": 30902,
+      "missing": 0
+    },
+    "bwd_pkts_s": {
+      "zero": 1978971,
+      "missing": 0
+    },
+    "pkt_len_min": {
+      "zero": 5275272,
+      "missing": 0
+    },
+    "pkt_len_max": {
+      "zero": 2362106,
+      "missing": 0
+    },
+    "pkt_len_mean": {
+      "zero": 2362106,
+      "missing": 0
+    },
+    "pkt_len_std": {
+      "zero": 2418542,
+      "missing": 0
+    },
+    "pkt_len_var": {
+      "zero": 2418542,
+      "missing": 0
+    },
+    "fin_flag_cnt": {
+      "zero": 6596378,
+      "missing": 0
+    },
+    "syn_flag_cnt": {
+      "zero": 6422587,
+      "missing": 0
+    },
+    "rst_flag_cnt": {
+      "zero": 5417163,
+      "missing": 0
+    },
+    "psh_flag_cnt": {
+      "zero": 3997266,
+      "missing": 0
+    },
+    "ack_flag_cnt": {
+      "zero": 4062096,
+      "missing": 0
+    },
+    "urg_flag_cnt": {
+      "zero": 6358601,
+      "missing": 0
+    },
+    "cwe_flag_count": {
+      "zero": 6621929,
+      "missing": 0
+    },
+    "ece_flag_cnt": {
+      "zero": 5417168,
+      "missing": 0
+    },
+    "down_up_ratio": {
+      "zero": 3696211,
+      "missing": 0
+    },
+    "pkt_size_avg": {
+      "zero": 2362106,
+      "missing": 0
+    },
+    "fwd_seg_size_avg": {
+      "zero": 2364822,
+      "missing": 0
+    },
+    "bwd_seg_size_avg": {
+      "zero": 2695704,
+      "missing": 0
+    },
+    "fwd_byts_b_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "fwd_pkts_b_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "fwd_blk_rate_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "bwd_byts_b_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "bwd_pkts_b_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "bwd_blk_rate_avg": {
+      "zero": 6623747,
+      "missing": 0
+    },
+    "subflow_fwd_pkts": {
+      "zero": 0,
+      "missing": 0
+    },
+    "subflow_fwd_byts": {
+      "zero": 2364822,
+      "missing": 0
+    },
+    "subflow_bwd_pkts": {
+      "zero": 1978643,
+      "missing": 0
+    },
+    "subflow_bwd_byts": {
+      "zero": 2695704,
+      "missing": 0
+    },
+    "init_fwd_win_byts": {
+      "zero": 27314,
+      "missing": 1416548
+    },
+    "init_bwd_win_byts": {
+      "zero": 427389,
+      "missing": 3276297
+    },
+    "fwd_act_data_pkts": {
+      "zero": 3496109,
+      "missing": 0
+    },
+    "fwd_seg_size_min": {
+      "zero": 74338,
+      "missing": 0
+    },
+    "active_mean": {
+      "zero": 6110286,
+      "missing": 0
+    },
+    "active_std": {
+      "zero": 6257924,
+      "missing": 0
+    },
+    "active_max": {
+      "zero": 6110286,
+      "missing": 0
+    },
+    "active_min": {
+      "zero": 6110286,
+      "missing": 0
+    },
+    "idle_mean": {
+      "zero": 5696422,
+      "missing": 0
+    },
+    "idle_std": {
+      "zero": 6197544,
+      "missing": 0
+    },
+    "idle_max": {
+      "zero": 5696422,
+      "missing": 0
+    },
+    "idle_min": {
+      "zero": 5696422,
+      "missing": 0
+    }
+  },
+  "source_to_split_coverage_complete": true
+}

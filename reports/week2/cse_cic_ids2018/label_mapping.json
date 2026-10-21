@@ -1,0 +1,92 @@
+{
+  "Benign": {
+    "binary": 0,
+    "binary_name": "benign",
+    "multiclass": "Benign",
+    "multiclass_id": 0
+  },
+  "Bot": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Bot",
+    "multiclass_id": 1
+  },
+  "Brute Force -Web": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Brute Force -Web",
+    "multiclass_id": 2
+  },
+  "Brute Force -XSS": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Brute Force -XSS",
+    "multiclass_id": 3
+  },
+  "DDOS attack-HOIC": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DDOS attack-HOIC",
+    "multiclass_id": 4
+  },
+  "DDOS attack-LOIC-UDP": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DDOS attack-LOIC-UDP",
+    "multiclass_id": 5
+  },
+  "DDoS attacks-LOIC-HTTP": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DDoS attacks-LOIC-HTTP",
+    "multiclass_id": 6
+  },
+  "DoS attacks-GoldenEye": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS attacks-GoldenEye",
+    "multiclass_id": 7
+  },
+  "DoS attacks-Hulk": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS attacks-Hulk",
+    "multiclass_id": 8
+  },
+  "DoS attacks-SlowHTTPTest": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS attacks-SlowHTTPTest",
+    "multiclass_id": 9
+  },
+  "DoS attacks-Slowloris": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS attacks-Slowloris",
+    "multiclass_id": 10
+  },
+  "FTP-BruteForce": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "FTP-BruteForce",
+    "multiclass_id": 11
+  },
+  "Infilteration": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Infiltration",
+    "multiclass_id": 12
+  },
+  "SQL Injection": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "SQL Injection",
+    "multiclass_id": 13
+  },
+  "SSH-Bruteforce": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "SSH-Bruteforce",
+    "multiclass_id": 14
+  }
+}

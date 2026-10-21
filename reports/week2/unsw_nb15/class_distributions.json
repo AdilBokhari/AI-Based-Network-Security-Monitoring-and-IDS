@@ -1,0 +1,262 @@
+{
+  "original": {
+    "total": 257673,
+    "counts": {
+      "Analysis": 2677,
+      "Backdoor": 2329,
+      "DoS": 16353,
+      "Exploits": 44525,
+      "Fuzzers": 24246,
+      "Generic": 58871,
+      "Normal": 93000,
+      "Reconnaissance": 13987,
+      "Shellcode": 1511,
+      "Worms": 174
+    },
+    "percent": {
+      "Analysis": 1.0389136618892938,
+      "Backdoor": 0.9038587667314775,
+      "DoS": 6.346415806079799,
+      "Exploits": 17.279652893395895,
+      "Fuzzers": 9.40960054021958,
+      "Generic": 22.847174519643115,
+      "Normal": 36.09225646458884,
+      "Reconnaissance": 5.428197754518323,
+      "Shellcode": 0.5864021453547713,
+      "Worms": 0.06752744757890815
+    },
+    "majority": "Normal",
+    "minority": "Worms",
+    "majority_minority_ratio": 534.4827586206897
+  },
+  "cleaned": {
+    "total": 257673,
+    "counts": {
+      "Analysis": 2677,
+      "Backdoor": 2329,
+      "DoS": 16353,
+      "Exploits": 44525,
+      "Fuzzers": 24246,
+      "Generic": 58871,
+      "Normal": 93000,
+      "Reconnaissance": 13987,
+      "Shellcode": 1511,
+      "Worms": 174
+    },
+    "percent": {
+      "Analysis": 1.0389136618892938,
+      "Backdoor": 0.9038587667314775,
+      "DoS": 6.346415806079799,
+      "Exploits": 17.279652893395895,
+      "Fuzzers": 9.40960054021958,
+      "Generic": 22.847174519643115,
+      "Normal": 36.09225646458884,
+      "Reconnaissance": 5.428197754518323,
+      "Shellcode": 0.5864021453547713,
+      "Worms": 0.06752744757890815
+    },
+    "majority": "Normal",
+    "minority": "Worms",
+    "majority_minority_ratio": 534.4827586206897
+  },
+  "binary": {
+    "total": 257673,
+    "counts": {
+      "malicious": 164673,
+      "benign": 93000
+    },
+    "percent": {
+      "malicious": 63.90774353541116,
+      "benign": 36.09225646458884
+    },
+    "majority": "malicious",
+    "minority": "benign",
+    "majority_minority_ratio": 1.7706774193548387
+  },
+  "splits": {
+    "quarantine_overlap": {
+      "multiclass": {
+        "total": 51110,
+        "counts": {
+          "Analysis": 731,
+          "Backdoor": 751,
+          "DoS": 4225,
+          "Exploits": 5672,
+          "Fuzzers": 3127,
+          "Generic": 28424,
+          "Normal": 3780,
+          "Reconnaissance": 4245,
+          "Shellcode": 149,
+          "Worms": 6
+        },
+        "percent": {
+          "Analysis": 1.4302484836626883,
+          "Backdoor": 1.4693797691254158,
+          "DoS": 8.266484054001173,
+          "Exploits": 11.097632557229504,
+          "Fuzzers": 6.118176482097437,
+          "Generic": 55.613382899628256,
+          "Normal": 7.395812952455488,
+          "Reconnaissance": 8.305615339463902,
+          "Shellcode": 0.2915280766973195,
+          "Worms": 0.011739385638818236
+        },
+        "majority": "Generic",
+        "minority": "Worms",
+        "majority_minority_ratio": 4737.333333333333
+      },
+      "binary": {
+        "total": 51110,
+        "counts": {
+          "malicious": 47330,
+          "benign": 3780
+        },
+        "percent": {
+          "malicious": 92.60418704754451,
+          "benign": 7.395812952455488
+        },
+        "majority": "malicious",
+        "minority": "benign",
+        "majority_minority_ratio": 12.52116402116402
+      }
+    },
+    "test": {
+      "multiclass": {
+        "total": 82332,
+        "counts": {
+          "Analysis": 677,
+          "Backdoor": 583,
+          "DoS": 4089,
+          "Exploits": 11132,
+          "Fuzzers": 6062,
+          "Generic": 18871,
+          "Normal": 37000,
+          "Reconnaissance": 3496,
+          "Shellcode": 378,
+          "Worms": 44
+        },
+        "percent": {
+          "Analysis": 0.8222805227615022,
+          "Backdoor": 0.7081086333381917,
+          "DoS": 4.9664771899140066,
+          "Exploits": 13.520866734683963,
+          "Fuzzers": 7.362872273235194,
+          "Generic": 22.92061409901375,
+          "Normal": 44.939999028324344,
+          "Reconnaissance": 4.246222610892484,
+          "Shellcode": 0.45911674682990816,
+          "Worms": 0.053442161006655976
+        },
+        "majority": "Normal",
+        "minority": "Worms",
+        "majority_minority_ratio": 840.9090909090909
+      },
+      "binary": {
+        "total": 82332,
+        "counts": {
+          "malicious": 45332,
+          "benign": 37000
+        },
+        "percent": {
+          "malicious": 55.060000971675656,
+          "benign": 44.939999028324344
+        },
+        "majority": "malicious",
+        "minority": "benign",
+        "majority_minority_ratio": 1.2251891891891893
+      }
+    },
+    "train": {
+      "multiclass": {
+        "total": 99248,
+        "counts": {
+          "Analysis": 1028,
+          "Backdoor": 787,
+          "DoS": 6370,
+          "Exploits": 22163,
+          "Fuzzers": 12052,
+          "Generic": 9126,
+          "Normal": 41839,
+          "Reconnaissance": 4993,
+          "Shellcode": 790,
+          "Worms": 100
+        },
+        "percent": {
+          "Analysis": 1.0357891342898597,
+          "Backdoor": 0.7929630823794938,
+          "DoS": 6.418265355473158,
+          "Exploits": 22.330928582943738,
+          "Fuzzers": 12.14331774947606,
+          "Generic": 9.195147509269708,
+          "Normal": 42.156013219409964,
+          "Reconnaissance": 5.030831855553764,
+          "Shellcode": 0.7959858133161374,
+          "Worms": 0.10075769788811866
+        },
+        "majority": "Normal",
+        "minority": "Worms",
+        "majority_minority_ratio": 418.39
+      },
+      "binary": {
+        "total": 99248,
+        "counts": {
+          "malicious": 57409,
+          "benign": 41839
+        },
+        "percent": {
+          "malicious": 57.843986780590036,
+          "benign": 42.156013219409964
+        },
+        "majority": "malicious",
+        "minority": "benign",
+        "majority_minority_ratio": 1.3721408255455436
+      }
+    },
+    "validation": {
+      "multiclass": {
+        "total": 24983,
+        "counts": {
+          "Analysis": 241,
+          "Backdoor": 208,
+          "DoS": 1669,
+          "Exploits": 5558,
+          "Fuzzers": 3005,
+          "Generic": 2450,
+          "Normal": 10381,
+          "Reconnaissance": 1253,
+          "Shellcode": 194,
+          "Worms": 24
+        },
+        "percent": {
+          "Analysis": 0.9646559660569187,
+          "Backdoor": 0.8325661449785854,
+          "DoS": 6.680542769082977,
+          "Exploits": 22.24712804707201,
+          "Fuzzers": 12.028179161830044,
+          "Generic": 9.80666853460353,
+          "Normal": 41.55225553376296,
+          "Reconnaissance": 5.015410479125806,
+          "Shellcode": 0.7765280390665653,
+          "Worms": 0.09606532442060602
+        },
+        "majority": "Normal",
+        "minority": "Worms",
+        "majority_minority_ratio": 432.5416666666667
+      },
+      "binary": {
+        "total": 24983,
+        "counts": {
+          "malicious": 14602,
+          "benign": 10381
+        },
+        "percent": {
+          "malicious": 58.44774446623704,
+          "benign": 41.55225553376296
+        },
+        "majority": "malicious",
+        "minority": "benign",
+        "majority_minority_ratio": 1.406608226567768
+      }
+    }
+  }
+}

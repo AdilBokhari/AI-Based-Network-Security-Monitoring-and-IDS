@@ -1,0 +1,20 @@
+[
+  {
+    "notebook": "notebooks/01_dataset_profiling.ipynb",
+    "executed_code_cells": 5,
+    "rendered_plots": 1,
+    "passed": true
+  },
+  {
+    "notebook": "notebooks/02_data_cleaning.ipynb",
+    "executed_code_cells": 5,
+    "rendered_plots": 1,
+    "passed": true
+  },
+  {
+    "notebook": "notebooks/03_feature_and_label_analysis.ipynb",
+    "executed_code_cells": 6,
+    "rendered_plots": 1,
+    "passed": true
+  }
+]

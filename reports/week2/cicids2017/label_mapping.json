@@ -1,0 +1,92 @@
+{
+  "BENIGN": {
+    "binary": 0,
+    "binary_name": "benign",
+    "multiclass": "BENIGN",
+    "multiclass_id": 0
+  },
+  "Bot": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Bot",
+    "multiclass_id": 1
+  },
+  "DDoS": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DDoS",
+    "multiclass_id": 2
+  },
+  "DoS GoldenEye": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS GoldenEye",
+    "multiclass_id": 3
+  },
+  "DoS Hulk": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS Hulk",
+    "multiclass_id": 4
+  },
+  "DoS Slowhttptest": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS Slowhttptest",
+    "multiclass_id": 5
+  },
+  "DoS slowloris": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS slowloris",
+    "multiclass_id": 6
+  },
+  "FTP-Patator": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "FTP-Patator",
+    "multiclass_id": 7
+  },
+  "Heartbleed": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Heartbleed",
+    "multiclass_id": 8
+  },
+  "Infiltration": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Infiltration",
+    "multiclass_id": 9
+  },
+  "PortScan": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "PortScan",
+    "multiclass_id": 10
+  },
+  "SSH-Patator": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "SSH-Patator",
+    "multiclass_id": 11
+  },
+  "Web Attack \ufffd Brute Force": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Web Attack - Brute Force",
+    "multiclass_id": 12
+  },
+  "Web Attack \ufffd Sql Injection": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Web Attack - SQL Injection",
+    "multiclass_id": 13
+  },
+  "Web Attack \ufffd XSS": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Web Attack - XSS",
+    "multiclass_id": 14
+  }
+}

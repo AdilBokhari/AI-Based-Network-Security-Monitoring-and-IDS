@@ -1,0 +1,266 @@
+{
+  "original": {
+    "total": 9625148,
+    "counts": {
+      "Benign": 6876913,
+      "Bot": 286191,
+      "Brute Force -Web": 611,
+      "Brute Force -XSS": 230,
+      "DDOS attack-HOIC": 686012,
+      "DDOS attack-LOIC-UDP": 1730,
+      "DDoS attacks-LOIC-HTTP": 576191,
+      "DoS attacks-GoldenEye": 41508,
+      "DoS attacks-Hulk": 461912,
+      "DoS attacks-SlowHTTPTest": 139890,
+      "DoS attacks-Slowloris": 10990,
+      "FTP-BruteForce": 193360,
+      "Infilteration": 161934,
+      "SQL Injection": 87,
+      "SSH-Bruteforce": 187589
+    },
+    "percent": {
+      "Benign": 71.44734813428323,
+      "Bot": 2.973367266664367,
+      "Brute Force -Web": 0.006347954337948882,
+      "Brute Force -XSS": 0.002389573646036404,
+      "DDOS attack-HOIC": 7.1272878089770675,
+      "DDOS attack-LOIC-UDP": 0.017973749598447733,
+      "DDoS attacks-LOIC-HTTP": 5.986307950797224,
+      "DoS attacks-GoldenEye": 0.4312453169551263,
+      "DoS attacks-Hulk": 4.799011921686815,
+      "DoS attacks-SlowHTTPTest": 1.4533802493218806,
+      "DoS attacks-Slowloris": 0.11418006247800033,
+      "FTP-BruteForce": 2.00890417477217,
+      "Infilteration": 1.6824052991185174,
+      "SQL Injection": 0.0009038822052398571,
+      "SSH-Bruteforce": 1.948946655157926
+    },
+    "majority": "Benign",
+    "minority": "SQL Injection",
+    "majority_minority_ratio": 79044.97701149425
+  },
+  "cleaned": {
+    "total": 9625148,
+    "counts": {
+      "Benign": 6876913,
+      "Bot": 286191,
+      "Brute Force -Web": 611,
+      "Brute Force -XSS": 230,
+      "DDOS attack-HOIC": 686012,
+      "DDOS attack-LOIC-UDP": 1730,
+      "DDoS attacks-LOIC-HTTP": 576191,
+      "DoS attacks-GoldenEye": 41508,
+      "DoS attacks-Hulk": 461912,
+      "DoS attacks-SlowHTTPTest": 139890,
+      "DoS attacks-Slowloris": 10990,
+      "FTP-BruteForce": 193360,
+      "Infiltration": 161934,
+      "SQL Injection": 87,
+      "SSH-Bruteforce": 187589
+    },
+    "percent": {
+      "Benign": 71.44734813428323,
+      "Bot": 2.973367266664367,
+      "Brute Force -Web": 0.006347954337948882,
+      "Brute Force -XSS": 0.002389573646036404,
+      "DDOS attack-HOIC": 7.1272878089770675,
+      "DDOS attack-LOIC-UDP": 0.017973749598447733,
+      "DDoS attacks-LOIC-HTTP": 5.986307950797224,
+      "DoS attacks-GoldenEye": 0.4312453169551263,
+      "DoS attacks-Hulk": 4.799011921686815,
+      "DoS attacks-SlowHTTPTest": 1.4533802493218806,
+      "DoS attacks-Slowloris": 0.11418006247800033,
+      "FTP-BruteForce": 2.00890417477217,
+      "Infiltration": 1.6824052991185174,
+      "SQL Injection": 0.0009038822052398571,
+      "SSH-Bruteforce": 1.948946655157926
+    },
+    "majority": "Benign",
+    "minority": "SQL Injection",
+    "majority_minority_ratio": 79044.97701149425
+  },
+  "binary": {
+    "total": 9625148,
+    "counts": {
+      "benign": 6876913,
+      "malicious": 2748235
+    },
+    "percent": {
+      "benign": 71.44734813428323,
+      "malicious": 28.552651865716765
+    },
+    "majority": "benign",
+    "minority": "malicious",
+    "majority_minority_ratio": 2.502301659064818
+  },
+  "splits": {
+    "test": {
+      "multiclass": {
+        "total": 1424022,
+        "counts": {
+          "Benign": 1050117,
+          "Bot": 49755,
+          "Brute Force -Web": 90,
+          "Brute Force -XSS": 35,
+          "DDOS attack-HOIC": 101268,
+          "DDOS attack-LOIC-UDP": 260,
+          "DDoS attacks-LOIC-HTTP": 86432,
+          "DoS attacks-GoldenEye": 6227,
+          "DoS attacks-Hulk": 68980,
+          "DoS attacks-SlowHTTPTest": 5875,
+          "DoS attacks-Slowloris": 1518,
+          "FTP-BruteForce": 6101,
+          "Infiltration": 23311,
+          "SQL Injection": 12,
+          "SSH-Bruteforce": 24041
+        },
+        "percent": {
+          "Benign": 73.74303205989796,
+          "Bot": 3.4939769188959158,
+          "Brute Force -Web": 0.006320127076688422,
+          "Brute Force -XSS": 0.002457827196489942,
+          "DDOS attack-HOIC": 7.111406986689812,
+          "DDOS attack-LOIC-UDP": 0.018258144888210998,
+          "DDoS attacks-LOIC-HTTP": 6.069569149914819,
+          "DoS attacks-GoldenEye": 0.43728257007265336,
+          "DoS attacks-Hulk": 4.844026286110748,
+          "DoS attacks-SlowHTTPTest": 0.4125638508393831,
+          "DoS attacks-Slowloris": 0.10659947669347805,
+          "FTP-BruteForce": 0.42843439216528956,
+          "Infiltration": 1.6369831364964866,
+          "SQL Injection": 0.0008426836102251229,
+          "SSH-Bruteforce": 1.6882463894518485
+        },
+        "majority": "Benign",
+        "minority": "SQL Injection",
+        "majority_minority_ratio": 87509.75
+      },
+      "binary": {
+        "total": 1424022,
+        "counts": {
+          "benign": 1050117,
+          "malicious": 373905
+        },
+        "percent": {
+          "benign": 73.74303205989796,
+          "malicious": 26.256967940102047
+        },
+        "majority": "benign",
+        "minority": "malicious",
+        "majority_minority_ratio": 2.8085128575440286
+      }
+    },
+    "train": {
+      "multiclass": {
+        "total": 6623747,
+        "counts": {
+          "Benign": 4797973,
+          "Bot": 191133,
+          "Brute Force -Web": 419,
+          "Brute Force -XSS": 160,
+          "DDOS attack-HOIC": 478452,
+          "DDOS attack-LOIC-UDP": 1211,
+          "DDoS attacks-LOIC-HTTP": 403343,
+          "DoS attacks-GoldenEye": 29055,
+          "DoS attacks-Hulk": 322957,
+          "DoS attacks-SlowHTTPTest": 66581,
+          "DoS attacks-Slowloris": 7872,
+          "FTP-BruteForce": 93864,
+          "Infiltration": 115059,
+          "SQL Injection": 59,
+          "SSH-Bruteforce": 115609
+        },
+        "percent": {
+          "Benign": 72.43593392078532,
+          "Bot": 2.8855721693476517,
+          "Brute Force -Web": 0.006325724699328039,
+          "Brute Force -XSS": 0.002415551197834096,
+          "DDOS attack-HOIC": 7.223283135663243,
+          "DDOS attack-LOIC-UDP": 0.018282703128606814,
+          "DDoS attacks-LOIC-HTTP": 6.089347917424986,
+          "DoS attacks-GoldenEye": 0.43864900033168536,
+          "DoS attacks-Hulk": 4.8757448012431635,
+          "DoS attacks-SlowHTTPTest": 1.0051863393936997,
+          "DoS attacks-Slowloris": 0.11884511893343752,
+          "FTP-BruteForce": 1.4170831102093724,
+          "Infiltration": 1.7370681579474578,
+          "SQL Injection": 0.000890734504201323,
+          "SSH-Bruteforce": 1.7453716151900125
+        },
+        "majority": "Benign",
+        "minority": "SQL Injection",
+        "majority_minority_ratio": 81321.57627118644
+      },
+      "binary": {
+        "total": 6623747,
+        "counts": {
+          "benign": 4797973,
+          "malicious": 1825774
+        },
+        "percent": {
+          "benign": 72.43593392078532,
+          "malicious": 27.56406607921468
+        },
+        "majority": "benign",
+        "minority": "malicious",
+        "majority_minority_ratio": 2.627911778785326
+      }
+    },
+    "validation": {
+      "multiclass": {
+        "total": 1577379,
+        "counts": {
+          "Benign": 1028823,
+          "Bot": 45303,
+          "Brute Force -Web": 102,
+          "Brute Force -XSS": 35,
+          "DDOS attack-HOIC": 106292,
+          "DDOS attack-LOIC-UDP": 259,
+          "DDoS attacks-LOIC-HTTP": 86416,
+          "DoS attacks-GoldenEye": 6226,
+          "DoS attacks-Hulk": 69975,
+          "DoS attacks-SlowHTTPTest": 67434,
+          "DoS attacks-Slowloris": 1600,
+          "FTP-BruteForce": 93395,
+          "Infiltration": 23564,
+          "SQL Injection": 16,
+          "SSH-Bruteforce": 47939
+        },
+        "percent": {
+          "Benign": 65.22357657861554,
+          "Bot": 2.8720428001133524,
+          "Brute Force -Web": 0.006466423098063306,
+          "Brute Force -XSS": 0.0022188706709040757,
+          "DDOS attack-HOIC": 6.738520038621029,
+          "DDOS attack-LOIC-UDP": 0.01641964296469016,
+          "DDoS attacks-LOIC-HTTP": 5.478455082767046,
+          "DoS attacks-GoldenEye": 0.39470539420139356,
+          "DoS attacks-Hulk": 4.436156434186077,
+          "DoS attacks-SlowHTTPTest": 4.2750664234784415,
+          "DoS attacks-Slowloris": 0.10143408781275774,
+          "FTP-BruteForce": 5.920897894545319,
+          "Infiltration": 1.4938705282623896,
+          "SQL Injection": 0.0010143408781275775,
+          "SSH-Bruteforce": 3.039155459784871
+        },
+        "majority": "Benign",
+        "minority": "SQL Injection",
+        "majority_minority_ratio": 64301.4375
+      },
+      "binary": {
+        "total": 1577379,
+        "counts": {
+          "benign": 1028823,
+          "malicious": 548556
+        },
+        "percent": {
+          "benign": 65.22357657861554,
+          "malicious": 34.776423421384465
+        },
+        "majority": "benign",
+        "minority": "malicious",
+        "majority_minority_ratio": 1.875511342506508
+      }
+    }
+  }
+}

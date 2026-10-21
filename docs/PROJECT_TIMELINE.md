@@ -21,6 +21,10 @@ Dependencies: Week 1 inventory/environment and primary dataset access.
 Validation: reproducible split hashes, no cross-split contamination, finite features, documented label counts and untouched raw hashes.
 Risks: time/host leakage, rare-class loss, inconsistent encodings and units.
 
+**Execution status (2026-10-22): Week 2 preprocessing completed.** All three datasets were independently profiled and prepared, with original raw hashes preserved. Training/validation/test outputs, source traceability, label maps, fitted supervised and benign-only transformers, three executable notebooks, and 19 passing synthetic tests are present. Exact and rounded predictor groups do not cross active splits. See [execution checks](WEEK2_VALIDATION.md), [measured data quality](DATA_QUALITY_REPORT.md), and [preprocessing instructions](DATA_PREPROCESSING.md).
+
+Residual limitations are documented rather than treated as resolved: derivative download provenance, some feature units, source-label conflicts, rare-class uncertainty, and absent timestamp/host metadata. UNSW overlap quarantine preserves 51,110 original training rows outside fitting. No resampling or detection-model training occurred. Week 3 should load the saved splits and supervised transformer, compare Random Forest/XGBoost using validation data, and keep final test data untouched. Weeks 3-8 remain unimplemented.
+
 ## Week 3 - Supervised machine learning
 
 > Train and evaluate supervised ML models such as Random Forest and XGBoost for benign and known attack classification.

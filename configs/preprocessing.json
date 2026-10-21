@@ -1,0 +1,39 @@
+{
+  "defaults": {
+    "seed": 42,
+    "batch_size": 25000,
+    "near_duplicate_decimal_places": 3,
+    "memory_limit": "1GB",
+    "threads": 2,
+    "split_proportions": [0.70, 0.15, 0.15],
+    "numeric_invalid": "nonfinite, conversion failures and negative measurements become missing",
+    "duplicate_policy": "retain rows; group matching rounded predictors across splits",
+    "imputation": "training mean; categorical missing token",
+    "scaling": "optional StandardScaler fitted on training only"
+  },
+  "datasets": {
+    "cicids2017": {
+      "label_column": "label", "benign": "BENIGN", "categorical": [],
+      "exclude": {"destination_port": "Reserve as metadata: service/attack-schedule shortcut risk; no IP/time fields for independent host validation", "fwd_header_length_1": "Repeated header measurement; exclude duplicate-header candidate from predictors"},
+      "labels": ["BENIGN", "Bot", "DDoS", "DoS GoldenEye", "DoS Hulk", "DoS Slowhttptest", "DoS slowloris", "FTP-Patator", "Heartbleed", "Infiltration", "PortScan", "SSH-Patator", "Web Attack \ufffd Brute Force", "Web Attack \ufffd Sql Injection", "Web Attack \ufffd XSS"],
+      "aliases": {"Web Attack \ufffd Brute Force": "Web Attack - Brute Force", "Web Attack \ufffd Sql Injection": "Web Attack - SQL Injection", "Web Attack \ufffd XSS": "Web Attack - XSS"},
+      "split_method": "rounded_predictor_group_stratified",
+      "proposed_unseen_attack": "Bot"
+    },
+    "cse_cic_ids2018": {
+      "label_column": "label", "benign": "Benign", "categorical": ["protocol"],
+      "exclude": {"dst_port": "Reserve as metadata: potential service/attack-schedule shortcut; assess only in a later training-only ablation"},
+      "labels": ["Benign", "Bot", "Brute Force -Web", "Brute Force -XSS", "DDOS attack-HOIC", "DDOS attack-LOIC-UDP", "DDoS attacks-LOIC-HTTP", "DoS attacks-GoldenEye", "DoS attacks-Hulk", "DoS attacks-SlowHTTPTest", "DoS attacks-Slowloris", "FTP-BruteForce", "Infilteration", "SQL Injection", "SSH-Bruteforce"],
+      "aliases": {"Infilteration": "Infiltration"},
+      "split_method": "rounded_predictor_group_stratified",
+      "proposed_unseen_attack": "Bot"
+    },
+    "unsw_nb15": {
+      "label_column": "attack_cat", "benign": "Normal", "categorical": ["proto", "service", "state"],
+      "exclude": {"label": "Original binary target, never a predictor"},
+      "labels": ["Normal", "Analysis", "Backdoor", "DoS", "Exploits", "Fuzzers", "Generic", "Reconnaissance", "Shellcode", "Worms"],
+      "aliases": {}, "split_method": "original_test_with_overlap_quarantine",
+      "proposed_unseen_attack": "Exploits"
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "dataset": "cicids2017",
+  "raw_hashes_unchanged": true,
+  "artifact_hashes_match": true,
+  "reloaded_transformers": {
+    "supervised": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    },
+    "autoencoder": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    }
+  },
+  "rows": 2830743,
+  "unique_record_ids": 2830743,
+  "cross_split_groups": 0,
+  "null_targets": 0,
+  "target_mapping_mismatches": 0,
+  "missing_classes_by_split": {
+    "train": [],
+    "validation": [],
+    "test": []
+  },
+  "regenerated_split_mismatches": 0,
+  "exact_predictor_conflicting_label_groups": 272,
+  "exact_predictor_cross_split_groups": 0,
+  "training_numeric_counts": {
+    "flow_duration": {
+      "zero": 2374,
+      "missing": 68
+    },
+    "total_fwd_packets": {
+      "zero": 0,
+      "missing": 0
+    },
+    "total_backward_packets": {
+      "zero": 314850,
+      "missing": 0
+    },
+    "total_length_of_fwd_packets": {
+      "zero": 304081,
+      "missing": 0
+    },
+    "total_length_of_bwd_packets": {
+      "zero": 493873,
+      "missing": 0
+    },
+    "fwd_packet_length_max": {
+      "zero": 304081,
+      "missing": 0
+    },
+    "fwd_packet_length_min": {
+      "zero": 911363,
+      "missing": 0
+    },
+    "fwd_packet_length_mean": {
+      "zero": 304081,
+      "missing": 0
+    },
+    "fwd_packet_length_std": {
+      "zero": 1295097,
+      "missing": 0
+    },
+    "bwd_packet_length_max": {
+      "zero": 493873,
+      "missing": 0
+    },
+    "bwd_packet_length_min": {
+      "zero": 1004629,
+      "missing": 0
+    },
+    "bwd_packet_length_mean": {
+      "zero": 493873,
+      "missing": 0
+    },
+    "bwd_packet_length_std": {
+      "zero": 1418837,
+      "missing": 0
+    },
+    "flow_bytes_s": {
+      "zero": 239284,
+      "missing": 2421
+    },
+    "flow_packets_s": {
+      "zero": 0,
+      "missing": 2442
+    },
+    "flow_iat_mean": {
+      "zero": 2374,
+      "missing": 68
+    },
+    "flow_iat_std": {
+      "zero": 697021,
+      "missing": 0
+    },
+    "flow_iat_max": {
+      "zero": 2373,
+      "missing": 68
+    },
+    "flow_iat_min": {
+      "zero": 53316,
+      "missing": 1991
+    },
+    "fwd_iat_total": {
+      "zero": 499988,
+      "missing": 0
+    },
+    "fwd_iat_mean": {
+      "zero": 499988,
+      "missing": 0
+    },
+    "fwd_iat_std": {
+      "zero": 1243292,
+      "missing": 0
+    },
+    "fwd_iat_max": {
+      "zero": 499988,
+      "missing": 0
+    },
+    "fwd_iat_min": {
+      "zero": 522264,
+      "missing": 12
+    },
+    "bwd_iat_total": {
+      "zero": 873302,
+      "missing": 0
+    },
+    "bwd_iat_mean": {
+      "zero": 873302,
+      "missing": 0
+    },
+    "bwd_iat_std": {
+      "zero": 1413722,
+      "missing": 0
+    },
+    "bwd_iat_max": {
+      "zero": 873302,
+      "missing": 0
+    },
+    "bwd_iat_min": {
+      "zero": 880451,
+      "missing": 0
+    },
+    "fwd_psh_flags": {
+      "zero": 1889331,
+      "missing": 0
+    },
+    "bwd_psh_flags": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "fwd_urg_flags": {
+      "zero": 1981403,
+      "missing": 0
+    },
+    "bwd_urg_flags": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "fwd_header_length": {
+      "zero": 1211,
+      "missing": 25
+    },
+    "bwd_header_length": {
+      "zero": 314950,
+      "missing": 17
+    },
+    "fwd_packets_s": {
+      "zero": 2442,
+      "missing": 0
+    },
+    "bwd_packets_s": {
+      "zero": 315666,
+      "missing": 0
+    },
+    "min_packet_length": {
+      "zero": 930053,
+      "missing": 0
+    },
+    "max_packet_length": {
+      "zero": 240568,
+      "missing": 0
+    },
+    "packet_length_mean": {
+      "zero": 240568,
+      "missing": 0
+    },
+    "packet_length_std": {
+      "zero": 496780,
+      "missing": 0
+    },
+    "packet_length_variance": {
+      "zero": 496780,
+      "missing": 0
+    },
+    "fin_flag_count": {
+      "zero": 1913137,
+      "missing": 0
+    },
+    "syn_flag_count": {
+      "zero": 1889331,
+      "missing": 0
+    },
+    "rst_flag_count": {
+      "zero": 1980998,
+      "missing": 0
+    },
+    "psh_flag_count": {
+      "zero": 1383718,
+      "missing": 0
+    },
+    "ack_flag_count": {
+      "zero": 1361951,
+      "missing": 0
+    },
+    "urg_flag_count": {
+      "zero": 1793043,
+      "missing": 0
+    },
+    "cwe_flag_count": {
+      "zero": 1981403,
+      "missing": 0
+    },
+    "ece_flag_count": {
+      "zero": 1980996,
+      "missing": 0
+    },
+    "down_up_ratio": {
+      "zero": 730932,
+      "missing": 0
+    },
+    "average_packet_size": {
+      "zero": 240568,
+      "missing": 0
+    },
+    "avg_fwd_segment_size": {
+      "zero": 304081,
+      "missing": 0
+    },
+    "avg_bwd_segment_size": {
+      "zero": 493873,
+      "missing": 0
+    },
+    "fwd_avg_bytes_bulk": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "fwd_avg_packets_bulk": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "fwd_avg_bulk_rate": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "bwd_avg_bytes_bulk": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "bwd_avg_packets_bulk": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "bwd_avg_bulk_rate": {
+      "zero": 1981489,
+      "missing": 0
+    },
+    "subflow_fwd_packets": {
+      "zero": 0,
+      "missing": 0
+    },
+    "subflow_fwd_bytes": {
+      "zero": 304081,
+      "missing": 0
+    },
+    "subflow_bwd_packets": {
+      "zero": 314850,
+      "missing": 0
+    },
+    "subflow_bwd_bytes": {
+      "zero": 493873,
+      "missing": 0
+    },
+    "init_win_bytes_forward": {
+      "zero": 68082,
+      "missing": 701983
+    },
+    "init_win_bytes_backward": {
+      "zero": 191412,
+      "missing": 1007279
+    },
+    "act_data_pkt_fwd": {
+      "zero": 664391,
+      "missing": 0
+    },
+    "min_seg_size_forward": {
+      "zero": 1253,
+      "missing": 25
+    },
+    "active_mean": {
+      "zero": 1590445,
+      "missing": 0
+    },
+    "active_std": {
+      "zero": 1837842,
+      "missing": 0
+    },
+    "active_max": {
+      "zero": 1590445,
+      "missing": 0
+    },
+    "active_min": {
+      "zero": 1590445,
+      "missing": 0
+    },
+    "idle_mean": {
+      "zero": 1584487,
+      "missing": 0
+    },
+    "idle_std": {
+      "zero": 1821267,
+      "missing": 0
+    },
+    "idle_max": {
+      "zero": 1584487,
+      "missing": 0
+    },
+    "idle_min": {
+      "zero": 1584487,
+      "missing": 0
+    }
+  },
+  "duplicate_header_mismatches": 0,
+  "source_to_split_coverage_complete": true
+}
