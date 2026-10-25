@@ -1,0 +1,250 @@
+{
+  "dataset": "unsw_nb15",
+  "task": "multiclass",
+  "family": "xgboost",
+  "weighting": "unweighted",
+  "experiment_identity": "f164d7dbcdccc5e4fe46e7131c2b2b1a47029e676f760a5d4196663be98991cd",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 24,
+      "max_depth": 5,
+      "learning_rate": 0.2,
+      "max_bin": 32,
+      "min_child_weight": 1,
+      "reg_lambda": 1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0
+    },
+    "weighting": "unweighted",
+    "validation": {
+      "accuracy": 0.7941800424288517,
+      "macro_f1": 0.5202097000763051,
+      "weighted_f1": 0.7723587026688662,
+      "macro_recall": 0.51643662487184,
+      "fpr": 0.02634006607604138,
+      "per_class_recall": [
+        0.1950207468879668,
+        0.14903846153846154,
+        0.029358897543439184,
+        0.9012234616768622,
+        0.7770382695507487,
+        0.9424489795918367,
+        0.8718813216453135,
+        0.7158818834796489,
+        0.5824742268041238,
+        0.0
+      ]
+    },
+    "training_seconds": 13.67480490001617,
+    "matrix_construction_seconds": 0.6855084999697283,
+    "class_weights": null,
+    "weighting_mechanism": "none"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 16,
+        "max_depth": 3,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.760317015570588,
+        "macro_f1": 0.4566012530434868,
+        "weighted_f1": 0.7384603810613096,
+        "macro_recall": 0.4472638875069008,
+        "fpr": 0.03047747756637103,
+        "per_class_recall": [
+          0.06224066390041494,
+          0.07211538461538461,
+          0.013181545835829839,
+          0.897445124145376,
+          0.7993344425956739,
+          0.9363265306122449,
+          0.8197668818032945,
+          0.547486033519553,
+          0.3247422680412371,
+          0.0
+        ]
+      },
+      "training_seconds": 6.656501100049354,
+      "matrix_construction_seconds": 0.7447145000332966,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 24,
+        "max_depth": 5,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.7941800424288517,
+        "macro_f1": 0.5202097000763051,
+        "weighted_f1": 0.7723587026688662,
+        "macro_recall": 0.51643662487184,
+        "fpr": 0.02634006607604138,
+        "per_class_recall": [
+          0.1950207468879668,
+          0.14903846153846154,
+          0.029358897543439184,
+          0.9012234616768622,
+          0.7770382695507487,
+          0.9424489795918367,
+          0.8718813216453135,
+          0.7158818834796489,
+          0.5824742268041238,
+          0.0
+        ]
+      },
+      "training_seconds": 13.67480490001617,
+      "matrix_construction_seconds": 0.6855084999697283,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.7965601321940996,
+    "macro_f1": 0.5362774986399322,
+    "n_records": 99248,
+    "confusion_matrix": [
+      [
+        256,
+        0,
+        0,
+        743,
+        1,
+        0,
+        28,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        136,
+        1,
+        605,
+        10,
+        1,
+        17,
+        14,
+        3,
+        0
+      ],
+      [
+        7,
+        4,
+        193,
+        5735,
+        173,
+        1,
+        137,
+        46,
+        74,
+        0
+      ],
+      [
+        26,
+        8,
+        36,
+        19969,
+        775,
+        27,
+        722,
+        528,
+        72,
+        0
+      ],
+      [
+        13,
+        0,
+        9,
+        881,
+        9335,
+        3,
+        1612,
+        27,
+        172,
+        0
+      ],
+      [
+        3,
+        3,
+        6,
+        398,
+        82,
+        8596,
+        24,
+        3,
+        11,
+        0
+      ],
+      [
+        171,
+        0,
+        4,
+        767,
+        4332,
+        1,
+        36471,
+        31,
+        62,
+        0
+      ],
+      [
+        2,
+        4,
+        12,
+        1241,
+        36,
+        0,
+        17,
+        3667,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        37,
+        186,
+        0,
+        129,
+        5,
+        432,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        88,
+        7,
+        0,
+        2,
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false
+}

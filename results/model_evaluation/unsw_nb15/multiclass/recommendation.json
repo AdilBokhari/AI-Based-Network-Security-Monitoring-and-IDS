@@ -1,0 +1,8 @@
+{
+  "family": "xgboost",
+  "weighting": "balanced",
+  "configuration_id": 1,
+  "validation_macro_f1": 0.521924160811321,
+  "criterion": "Highest validation macro-F1 across family/weighting winners; ties use declared order",
+  "test_used": false
+}

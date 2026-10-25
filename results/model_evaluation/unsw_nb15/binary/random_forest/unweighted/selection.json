@@ -1,0 +1,105 @@
+{
+  "dataset": "unsw_nb15",
+  "task": "binary",
+  "family": "random_forest",
+  "weighting": "unweighted",
+  "experiment_identity": "f164d7dbcdccc5e4fe46e7131c2b2b1a47029e676f760a5d4196663be98991cd",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 20,
+      "max_depth": 14,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "bootstrap": false
+    },
+    "weighting": "unweighted",
+    "validation": {
+      "accuracy": 0.9279510066845454,
+      "macro_f1": 0.9239578515321718,
+      "weighted_f1": 0.9269019751825072,
+      "macro_recall": 0.915363758721752,
+      "fpr": 0.15913688469318948,
+      "per_class_recall": [
+        0.8408631153068106,
+        0.9898644021366936
+      ]
+    },
+    "training_seconds": 2.9659552999655716,
+    "matrix_construction_seconds": 0.0,
+    "class_weights": null,
+    "weighting_mechanism": "none"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 12,
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.9209062162270344,
+        "macro_f1": 0.9157313583655459,
+        "weighted_f1": 0.919259556561854,
+        "macro_recall": 0.9048678937468084,
+        "fpr": 0.19005876119834314,
+        "per_class_recall": [
+          0.8099412388016569,
+          0.99979454869196
+        ]
+      },
+      "training_seconds": 1.5431895999936387,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 20,
+        "max_depth": 14,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.9279510066845454,
+        "macro_f1": 0.9239578515321718,
+        "weighted_f1": 0.9269019751825072,
+        "macro_recall": 0.915363758721752,
+        "fpr": 0.15913688469318948,
+        "per_class_recall": [
+          0.8408631153068106,
+          0.9898644021366936
+        ]
+      },
+      "training_seconds": 2.9659552999655716,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.9344067386748347,
+    "macro_f1": 0.9312776009965442,
+    "n_records": 99248,
+    "confusion_matrix": [
+      [
+        35780,
+        6059
+      ],
+      [
+        451,
+        56958
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false
+}

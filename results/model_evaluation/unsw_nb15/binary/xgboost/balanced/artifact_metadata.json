@@ -1,0 +1,541 @@
+{
+  "dataset": "unsw_nb15",
+  "task": "binary",
+  "family": "xgboost",
+  "weighting": "balanced",
+  "experiment_identity": "f164d7dbcdccc5e4fe46e7131c2b2b1a47029e676f760a5d4196663be98991cd",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 24,
+      "max_depth": 5,
+      "learning_rate": 0.2,
+      "max_bin": 32,
+      "min_child_weight": 1,
+      "reg_lambda": 1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0
+    },
+    "weighting": "balanced",
+    "validation": {
+      "accuracy": 0.9256694552295561,
+      "macro_f1": 0.9222626776606089,
+      "weighted_f1": 0.9250122012014362,
+      "macro_recall": 0.9164611153036704,
+      "fpr": 0.13804065118967343,
+      "per_class_recall": [
+        0.8619593488103265,
+        0.9709628817970141
+      ]
+    },
+    "training_seconds": 2.3201170999673195,
+    "matrix_construction_seconds": 1.0471050000051036,
+    "class_weights": [
+      1.186070412772772,
+      0.8643940845512028
+    ],
+    "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 16,
+        "max_depth": 3,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.916983548813193,
+        "macro_f1": 0.9116153844001937,
+        "weighted_f1": 0.9152955893680791,
+        "macro_recall": 0.9010666520247783,
+        "fpr": 0.19314131586552355,
+        "per_class_recall": [
+          0.8068586841344765,
+          0.9952746199150801
+        ]
+      },
+      "training_seconds": 2.6447495999746025,
+      "matrix_construction_seconds": 1.9228765000007115,
+      "class_weights": [
+        1.186070412772772,
+        0.8643940845512028
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 24,
+        "max_depth": 5,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.9256694552295561,
+        "macro_f1": 0.9222626776606089,
+        "weighted_f1": 0.9250122012014362,
+        "macro_recall": 0.9164611153036704,
+        "fpr": 0.13804065118967343,
+        "per_class_recall": [
+          0.8619593488103265,
+          0.9709628817970141
+        ]
+      },
+      "training_seconds": 2.3201170999673195,
+      "matrix_construction_seconds": 1.0471050000051036,
+      "class_weights": [
+        1.186070412772772,
+        0.8643940845512028
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.9261043043688538,
+    "macro_f1": 0.9230766514613715,
+    "n_records": 99248,
+    "confusion_matrix": [
+      [
+        36112,
+        5727
+      ],
+      [
+        1607,
+        55802
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false,
+  "feature_names": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "is_sm_ips_ports",
+    "proto_3pc",
+    "proto_a/n",
+    "proto_aes-sp3-d",
+    "proto_any",
+    "proto_argus",
+    "proto_aris",
+    "proto_arp",
+    "proto_ax.25",
+    "proto_bbn-rcc",
+    "proto_bna",
+    "proto_br-sat-mon",
+    "proto_cbt",
+    "proto_cftp",
+    "proto_chaos",
+    "proto_compaq-peer",
+    "proto_cphb",
+    "proto_cpnx",
+    "proto_crtp",
+    "proto_crudp",
+    "proto_dcn",
+    "proto_ddp",
+    "proto_ddx",
+    "proto_dgp",
+    "proto_egp",
+    "proto_eigrp",
+    "proto_emcon",
+    "proto_encap",
+    "proto_etherip",
+    "proto_fc",
+    "proto_fire",
+    "proto_ggp",
+    "proto_gmtp",
+    "proto_gre",
+    "proto_hmp",
+    "proto_i-nlsp",
+    "proto_iatp",
+    "proto_ib",
+    "proto_icmp",
+    "proto_idpr",
+    "proto_idpr-cmtp",
+    "proto_idrp",
+    "proto_ifmp",
+    "proto_igmp",
+    "proto_igp",
+    "proto_il",
+    "proto_ip",
+    "proto_ipcomp",
+    "proto_ipcv",
+    "proto_ipip",
+    "proto_iplt",
+    "proto_ipnip",
+    "proto_ippc",
+    "proto_ipv6",
+    "proto_ipv6-frag",
+    "proto_ipv6-no",
+    "proto_ipv6-opts",
+    "proto_ipv6-route",
+    "proto_ipx-n-ip",
+    "proto_irtp",
+    "proto_isis",
+    "proto_iso-ip",
+    "proto_iso-tp4",
+    "proto_kryptolan",
+    "proto_l2tp",
+    "proto_larp",
+    "proto_leaf-1",
+    "proto_leaf-2",
+    "proto_merit-inp",
+    "proto_mfe-nsp",
+    "proto_mhrp",
+    "proto_micp",
+    "proto_mobile",
+    "proto_mtp",
+    "proto_mux",
+    "proto_narp",
+    "proto_netblt",
+    "proto_nsfnet-igp",
+    "proto_nvp",
+    "proto_ospf",
+    "proto_pgm",
+    "proto_pim",
+    "proto_pipe",
+    "proto_pnni",
+    "proto_pri-enc",
+    "proto_prm",
+    "proto_ptp",
+    "proto_pup",
+    "proto_pvp",
+    "proto_qnx",
+    "proto_rdp",
+    "proto_rsvp",
+    "proto_rvd",
+    "proto_sat-expak",
+    "proto_sat-mon",
+    "proto_sccopmce",
+    "proto_scps",
+    "proto_sctp",
+    "proto_sdrp",
+    "proto_secure-vmtp",
+    "proto_sep",
+    "proto_skip",
+    "proto_sm",
+    "proto_smp",
+    "proto_snp",
+    "proto_sprite-rpc",
+    "proto_sps",
+    "proto_srp",
+    "proto_st2",
+    "proto_stp",
+    "proto_sun-nd",
+    "proto_swipe",
+    "proto_tcf",
+    "proto_tcp",
+    "proto_tlsp",
+    "proto_tp++",
+    "proto_trunk-1",
+    "proto_trunk-2",
+    "proto_ttp",
+    "proto_udp",
+    "proto_unas",
+    "proto_uti",
+    "proto_vines",
+    "proto_visa",
+    "proto_vmtp",
+    "proto_vrrp",
+    "proto_wb-expak",
+    "proto_wb-mon",
+    "proto_wsn",
+    "proto_xnet",
+    "proto_xns-idp",
+    "proto_xtp",
+    "proto_zero",
+    "service_-",
+    "service_dhcp",
+    "service_dns",
+    "service_ftp",
+    "service_ftp-data",
+    "service_http",
+    "service_irc",
+    "service_pop3",
+    "service_radius",
+    "service_smtp",
+    "service_snmp",
+    "service_ssh",
+    "service_ssl",
+    "state_CON",
+    "state_ECO",
+    "state_FIN",
+    "state_INT",
+    "state_PAR",
+    "state_REQ",
+    "state_RST",
+    "state_URN",
+    "state_no"
+  ],
+  "class_names": [
+    "benign",
+    "malicious"
+  ],
+  "target_column": "target_binary",
+  "label_mapping": {
+    "Normal": {
+      "binary": 0,
+      "binary_name": "benign",
+      "multiclass": "Normal",
+      "multiclass_id": 6
+    },
+    "Analysis": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Analysis",
+      "multiclass_id": 0
+    },
+    "Backdoor": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Backdoor",
+      "multiclass_id": 1
+    },
+    "DoS": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS",
+      "multiclass_id": 2
+    },
+    "Exploits": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Exploits",
+      "multiclass_id": 3
+    },
+    "Fuzzers": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Fuzzers",
+      "multiclass_id": 4
+    },
+    "Generic": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Generic",
+      "multiclass_id": 5
+    },
+    "Reconnaissance": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Reconnaissance",
+      "multiclass_id": 7
+    },
+    "Shellcode": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Shellcode",
+      "multiclass_id": 8
+    },
+    "Worms": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Worms",
+      "multiclass_id": 9
+    }
+  },
+  "preprocessing": {
+    "path": "artifacts/preprocessing/unsw_nb15/supervised.joblib",
+    "sha256": "cee4faf92bded81c68b635dbc8c42a8cf219604d1ae9beea649ccfb8c07d2ab1",
+    "fit_rows": 99248,
+    "scaled": false
+  },
+  "split_manifest": "reports/week2/unsw_nb15/manifest.json",
+  "split_hashes": {
+    "train": "95c43fd3e24a2432ef9103aaa224aa8ddc352808dc47bd9e04d90a2f9ff26cd1",
+    "validation": "bbf3033ea0a35152eab6e9ead07cb73bc7882fec5829de8bea2c8d241a03e17e",
+    "test": "bc39e0486e2f40ed469fd70b1b6142535bfe497fcf1708301773c7dbbbfa7010"
+  },
+  "split_rows": {
+    "train": 99248,
+    "validation": 24983,
+    "test": 82332
+  },
+  "seed": 42,
+  "threads": 2,
+  "environment": {
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_total_bytes": 16483872768,
+    "ram_available_bytes_at_start": 999051264,
+    "disk_free_bytes_at_start": 548383567872,
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0",
+      "pyarrow": "26.0.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "created_utc": "2026-10-25T14:03:50.238407+00:00",
+  "model_file": "model.ubj",
+  "model_sha256": "39c9448947c6953cd0b0949e755d6bc035fd7a614a85c58aeaa2e2b4ca39cc70",
+  "n_features": 185,
+  "class_ids": [
+    0,
+    1
+  ],
+  "final_evaluation": {
+    "n_records": 82332,
+    "accuracy": 0.8215882038575524,
+    "balanced_accuracy": 0.8037701724931496,
+    "mcc": 0.6638705675434048,
+    "cohen_kappa": 0.6275879261063392,
+    "confusion_matrix": [
+      [
+        23225,
+        13775
+      ],
+      [
+        914,
+        44418
+      ]
+    ],
+    "classification_report": {
+      "benign": {
+        "precision": 0.9621359625502299,
+        "recall": 0.6277027027027027,
+        "f1-score": 0.7597441894698964,
+        "support": 37000.0
+      },
+      "malicious": {
+        "precision": 0.7632876806488753,
+        "recall": 0.9798376422835966,
+        "f1-score": 0.8581115672542864,
+        "support": 45332.0
+      },
+      "accuracy": 0.8215882038575524,
+      "macro avg": {
+        "precision": 0.8627118215995526,
+        "recall": 0.8037701724931496,
+        "f1-score": 0.8089278783620915,
+        "support": 82332.0
+      },
+      "weighted avg": {
+        "precision": 0.8526500966031837,
+        "recall": 0.8215882038575524,
+        "f1-score": 0.8139052686337934,
+        "support": 82332.0
+      }
+    },
+    "class_order": [
+      "benign",
+      "malicious"
+    ],
+    "per_class": [
+      {
+        "class": "benign",
+        "id": 0,
+        "support": 37000,
+        "precision": 0.9621359625502299,
+        "recall": 0.6277027027027027,
+        "f1-score": 0.7597441894698964,
+        "tp": 23225,
+        "fp": 914,
+        "tn": 44418,
+        "fn": 13775,
+        "fpr": 0.020162357716403425,
+        "specificity": 0.9798376422835966,
+        "roc_auc": 0.9592808406328326,
+        "average_precision": 0.9518835118687626
+      },
+      {
+        "class": "malicious",
+        "id": 1,
+        "support": 45332,
+        "precision": 0.7632876806488753,
+        "recall": 0.9798376422835966,
+        "f1-score": 0.8581115672542864,
+        "tp": 44418,
+        "fp": 13775,
+        "tn": 23225,
+        "fn": 914,
+        "fpr": 0.3722972972972973,
+        "specificity": 0.6277027027027027,
+        "roc_auc": 0.9592808406328327,
+        "average_precision": 0.9689954581974222
+      }
+    ],
+    "metric_notes": [
+      "Precision/recall/F1 with zero denominator use 0; undefined FPR/AUC/AP use null. Macro FPR is the arithmetic mean of all class OvR FPRs; ROC-AUC/AP use probability scores. AP is stepwise average precision, not trapezoidal PR area. Curves show at most 600 points/class; metrics use all rows."
+    ],
+    "macro_precision": 0.8627118215995526,
+    "macro_recall": 0.8037701724931496,
+    "macro_f1": 0.8089278783620915,
+    "weighted_precision": 0.8526500966031837,
+    "weighted_recall": 0.8215882038575524,
+    "weighted_f1": 0.8139052686337934,
+    "macro_roc_auc": 0.9592808406328326,
+    "weighted_roc_auc": 0.9592808406328327,
+    "macro_average_precision": 0.9604394850330924,
+    "weighted_average_precision": 0.961305349683595,
+    "macro_fpr": 0.19622982750685036,
+    "macro_specificity": 0.8037701724931496,
+    "binary_precision": 0.7632876806488753,
+    "binary_recall": 0.9798376422835966,
+    "binary_f1": 0.8581115672542864,
+    "binary_fpr": 0.3722972972972973,
+    "binary_specificity": 0.6277027027027027,
+    "binary_roc_auc": 0.9592808406328327,
+    "binary_average_precision": 0.9689954581974222
+  },
+  "inference": {
+    "split": "test",
+    "n_records": 82332,
+    "repeats": 3,
+    "batch_size": 25000,
+    "prediction_total_seconds": 0.08365390001563355,
+    "prediction_seconds_per_record": 1.0160557257886795e-06,
+    "throughput_records_per_second": 984197.9869989742,
+    "repeat_total_seconds": [
+      0.08365390001563355,
+      0.07618040003580973,
+      0.08500720001757145
+    ],
+    "method": "Median of repeated full-test batched predict_proba calls after warmup; copies, data loading, transformation and training excluded. Probability scoring latency, not an end-to-end real-time guarantee."
+  }
+}

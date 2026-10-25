@@ -1,0 +1,105 @@
+{
+  "dataset": "cicids2017",
+  "task": "binary",
+  "family": "random_forest",
+  "weighting": "unweighted",
+  "experiment_identity": "56740d5b3d3f5ac6e45a4d6503a67b82f3538d6d536b6e9d977a131954abc1c2",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 20,
+      "max_depth": 14,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "bootstrap": false
+    },
+    "weighting": "unweighted",
+    "validation": {
+      "accuracy": 0.9957290207919456,
+      "macro_f1": 0.993337710489529,
+      "weighted_f1": 0.9957279437255218,
+      "macro_recall": 0.9930891263440667,
+      "fpr": 0.002502524348688939,
+      "per_class_recall": [
+        0.9974974756513111,
+        0.9886807770368222
+      ]
+    },
+    "training_seconds": 121.27808139997069,
+    "matrix_construction_seconds": 0.0,
+    "class_weights": null,
+    "weighting_mechanism": "none"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 12,
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.9926490771800371,
+        "macro_f1": 0.9884891962610451,
+        "weighted_f1": 0.9926330444532189,
+        "macro_recall": 0.9863758680625534,
+        "fpr": 0.0031485248200946885,
+        "per_class_recall": [
+          0.9968514751799054,
+          0.9759002609452015
+        ]
+      },
+      "training_seconds": 64.61007579998113,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 20,
+        "max_depth": 14,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.9957290207919456,
+        "macro_f1": 0.993337710489529,
+        "weighted_f1": 0.9957279437255218,
+        "macro_recall": 0.9930891263440667,
+        "fpr": 0.002502524348688939,
+        "per_class_recall": [
+          0.9974974756513111,
+          0.9886807770368222
+        ]
+      },
+      "training_seconds": 121.27808139997069,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.9968659932000632,
+    "macro_f1": 0.9949899093018508,
+    "n_records": 1981489,
+    "confusion_matrix": [
+      [
+        1593908,
+        2272
+      ],
+      [
+        3938,
+        381371
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false
+}

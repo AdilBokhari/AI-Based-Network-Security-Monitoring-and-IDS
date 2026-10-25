@@ -23,7 +23,7 @@ Risks: time/host leakage, rare-class loss, inconsistent encodings and units.
 
 **Execution status (2026-10-22): Week 2 preprocessing completed.** All three datasets were independently profiled and prepared, with original raw hashes preserved. Training/validation/test outputs, source traceability, label maps, fitted supervised and benign-only transformers, three executable notebooks, and 19 passing synthetic tests are present. Exact and rounded predictor groups do not cross active splits. See [execution checks](WEEK2_VALIDATION.md), [measured data quality](DATA_QUALITY_REPORT.md), and [preprocessing instructions](DATA_PREPROCESSING.md).
 
-Residual limitations are documented rather than treated as resolved: derivative download provenance, some feature units, source-label conflicts, rare-class uncertainty, and absent timestamp/host metadata. UNSW overlap quarantine preserves 51,110 original training rows outside fitting. No resampling or detection-model training occurred. Week 3 should load the saved splits and supervised transformer, compare Random Forest/XGBoost using validation data, and keep final test data untouched. Weeks 3-8 remain unimplemented.
+Residual limitations are documented rather than treated as resolved: derivative download provenance, some feature units, source-label conflicts, rare-class uncertainty, and absent timestamp/host metadata. UNSW overlap quarantine preserves 51,110 original training rows outside fitting. No resampling or detection-model training occurred. Week 3 should load the saved splits and supervised transformer, compare Random Forest/XGBoost using validation data, and keep final test data untouched. At the end of Week 2, Weeks 3-8 were unimplemented; current Week 3 completion is recorded below.
 
 ## Week 3 - Supervised machine learning
 
@@ -34,6 +34,18 @@ Deliverables: model artifacts, experiment configuration and evaluation report.
 Dependencies: Week 2 frozen feature contract and splits.
 Validation: accuracy, precision, recall, F1, FPR, ROC-AUC and inference time; per-class confusion matrix; untouched final test set.
 Risks: imbalance, overfitting and misleading aggregate accuracy.
+
+**Execution status (2026-10-25): Week 3 completed.** All three datasets support separately verified binary/multiclass experiments. The fixed validation-only search ran 48 full-training-population fits, retaining 24 Random Forest/XGBoost family/weighting models. No resampling or cross-dataset evaluation was performed. Full held-out tests, all required/additional/per-class metrics, class-weight comparisons, inference timings, artifacts and result-derived interpretations were verified. The primary notebook has 13 executed code cells and 96 saved plot outputs, with no error outputs. All 45 automated tests pass. Reloaded models reproduce their full-test metrics. See [training](MODEL_TRAINING.md), [evaluation](MODEL_EVALUATION.md) and [executed evidence](WEEK3_VALIDATION.md).
+
+- [x] Reuse verified Week 2 splits, feature contracts and training-fitted preprocessing.
+- [x] Train RF/XGBoost on all supported binary/multiclass tasks and compare unweighted/balanced configurations.
+- [x] Select capacity and weighting with validation macro-F1; preserve natural evaluation distributions.
+- [x] Evaluate full held-out tests and retain all metrics, reports, tables, plots and findings inside the executed notebook.
+- [x] Save/reload models with schemas, mappings and reproducible metadata; complete synthetic and full-artifact audits.
+- [x] Update documentation from measured results.
+
+**Next stage: Week 4 autoencoder anomaly detection.** Weeks 4-8 remain unimplemented. A separately frozen withheld-attack protocol is required: current Week 3 known-class models include the proposed holdout categories and cannot serve unchanged as unseen-attack baselines. Benign-only training, threshold calibration and unknown-attack evaluation are Week 4 priorities; hybrid/SHAP and application work remain later stages.
+
 
 ## Week 4 - Anomaly detection
 

@@ -1,0 +1,462 @@
+{
+  "dataset": "cicids2017",
+  "task": "binary",
+  "family": "xgboost",
+  "weighting": "balanced",
+  "experiment_identity": "56740d5b3d3f5ac6e45a4d6503a67b82f3538d6d536b6e9d977a131954abc1c2",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 24,
+      "max_depth": 5,
+      "learning_rate": 0.2,
+      "max_bin": 32,
+      "min_child_weight": 1,
+      "reg_lambda": 1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0
+    },
+    "weighting": "balanced",
+    "validation": {
+      "accuracy": 0.9946217298861537,
+      "macro_f1": 0.9916520260826066,
+      "weighted_f1": 0.9946336830146163,
+      "macro_recall": 0.9938560928964468,
+      "fpr": 0.004865372919776635,
+      "per_class_recall": [
+        0.9951346270802234,
+        0.9925775587126704
+      ]
+    },
+    "training_seconds": 24.520396700012498,
+    "matrix_construction_seconds": 9.224579599977005,
+    "class_weights": [
+      0.6206972271297724,
+      2.571298620068568
+    ],
+    "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 16,
+        "max_depth": 3,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.9776424939168787,
+        "macro_f1": 0.9658106090975349,
+        "weighted_f1": 0.9778549547747505,
+        "macro_recall": 0.9750048182077089,
+        "fpr": 0.020590537548049924,
+        "per_class_recall": [
+          0.97940946245195,
+          0.9706001739634676
+        ]
+      },
+      "training_seconds": 18.26572650001617,
+      "matrix_construction_seconds": 10.518069999990985,
+      "class_weights": [
+        0.6206972271297724,
+        2.571298620068568
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 24,
+        "max_depth": 5,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.9946217298861537,
+        "macro_f1": 0.9916520260826066,
+        "weighted_f1": 0.9946336830146163,
+        "macro_recall": 0.9938560928964468,
+        "fpr": 0.004865372919776635,
+        "per_class_recall": [
+          0.9951346270802234,
+          0.9925775587126704
+        ]
+      },
+      "training_seconds": 24.520396700012498,
+      "matrix_construction_seconds": 9.224579599977005,
+      "class_weights": [
+        0.6206972271297724,
+        2.571298620068568
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.9956073437702657,
+    "macro_f1": 0.9930105907171818,
+    "n_records": 1981489,
+    "confusion_matrix": [
+      [
+        1590281,
+        5899
+      ],
+      [
+        2805,
+        382504
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false,
+  "feature_names": [
+    "flow_duration",
+    "total_fwd_packets",
+    "total_backward_packets",
+    "total_length_of_fwd_packets",
+    "total_length_of_bwd_packets",
+    "fwd_packet_length_max",
+    "fwd_packet_length_min",
+    "fwd_packet_length_mean",
+    "fwd_packet_length_std",
+    "bwd_packet_length_max",
+    "bwd_packet_length_min",
+    "bwd_packet_length_mean",
+    "bwd_packet_length_std",
+    "flow_bytes_s",
+    "flow_packets_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_total",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_total",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh_flags",
+    "bwd_psh_flags",
+    "fwd_urg_flags",
+    "bwd_urg_flags",
+    "fwd_header_length",
+    "bwd_header_length",
+    "fwd_packets_s",
+    "bwd_packets_s",
+    "min_packet_length",
+    "max_packet_length",
+    "packet_length_mean",
+    "packet_length_std",
+    "packet_length_variance",
+    "fin_flag_count",
+    "syn_flag_count",
+    "rst_flag_count",
+    "psh_flag_count",
+    "ack_flag_count",
+    "urg_flag_count",
+    "cwe_flag_count",
+    "ece_flag_count",
+    "down_up_ratio",
+    "average_packet_size",
+    "avg_fwd_segment_size",
+    "avg_bwd_segment_size",
+    "fwd_avg_bytes_bulk",
+    "fwd_avg_packets_bulk",
+    "fwd_avg_bulk_rate",
+    "bwd_avg_bytes_bulk",
+    "bwd_avg_packets_bulk",
+    "bwd_avg_bulk_rate",
+    "subflow_fwd_packets",
+    "subflow_fwd_bytes",
+    "subflow_bwd_packets",
+    "subflow_bwd_bytes",
+    "init_win_bytes_forward",
+    "init_win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "class_names": [
+    "benign",
+    "malicious"
+  ],
+  "target_column": "target_binary",
+  "label_mapping": {
+    "BENIGN": {
+      "binary": 0,
+      "binary_name": "benign",
+      "multiclass": "BENIGN",
+      "multiclass_id": 0
+    },
+    "Bot": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Bot",
+      "multiclass_id": 1
+    },
+    "DDoS": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DDoS",
+      "multiclass_id": 2
+    },
+    "DoS GoldenEye": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS GoldenEye",
+      "multiclass_id": 3
+    },
+    "DoS Hulk": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS Hulk",
+      "multiclass_id": 4
+    },
+    "DoS Slowhttptest": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS Slowhttptest",
+      "multiclass_id": 5
+    },
+    "DoS slowloris": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS slowloris",
+      "multiclass_id": 6
+    },
+    "FTP-Patator": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "FTP-Patator",
+      "multiclass_id": 7
+    },
+    "Heartbleed": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Heartbleed",
+      "multiclass_id": 8
+    },
+    "Infiltration": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Infiltration",
+      "multiclass_id": 9
+    },
+    "PortScan": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "PortScan",
+      "multiclass_id": 10
+    },
+    "SSH-Patator": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "SSH-Patator",
+      "multiclass_id": 11
+    },
+    "Web Attack \ufffd Brute Force": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Web Attack - Brute Force",
+      "multiclass_id": 12
+    },
+    "Web Attack \ufffd Sql Injection": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Web Attack - SQL Injection",
+      "multiclass_id": 13
+    },
+    "Web Attack \ufffd XSS": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Web Attack - XSS",
+      "multiclass_id": 14
+    }
+  },
+  "preprocessing": {
+    "path": "artifacts/preprocessing/cicids2017/supervised.joblib",
+    "sha256": "9d3ff1b57dd3e0c9ee23d8e233cb852c960f42ad999e50c1783823018d1e9971",
+    "fit_rows": 1981489,
+    "scaled": false
+  },
+  "split_manifest": "reports/week2/cicids2017/manifest.json",
+  "split_hashes": {
+    "train": "5299353bed0d1002c2bef37334414e6f32a2a05cdf3c50dc868c624919783780",
+    "validation": "dbc48ab3524635f7ab35bc4e0553917afe09004529b9019e32299f58f1798aa4",
+    "test": "77729a6907124e2cf2deadd2d5a63b03f2ef60f3a3e81dd9653406dc1391b24f"
+  },
+  "split_rows": {
+    "train": 1981489,
+    "validation": 429878,
+    "test": 419376
+  },
+  "seed": 42,
+  "threads": 2,
+  "environment": {
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_total_bytes": 16483872768,
+    "ram_available_bytes_at_start": 999051264,
+    "disk_free_bytes_at_start": 548383567872,
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0",
+      "pyarrow": "26.0.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "created_utc": "2026-10-25T14:13:52.756070+00:00",
+  "model_file": "model.ubj",
+  "model_sha256": "eb85188dd297ac26d9d00b9c9da4272abd4909f361635ccd1ea1fce3bca1ce6e",
+  "n_features": 76,
+  "class_ids": [
+    0,
+    1
+  ],
+  "final_evaluation": {
+    "n_records": 419376,
+    "accuracy": 0.9954432299416276,
+    "balanced_accuracy": 0.9944975829219969,
+    "mcc": 0.9860904244369185,
+    "cohen_kappa": 0.9860780740602307,
+    "confusion_matrix": [
+      [
+        331965,
+        1299
+      ],
+      [
+        612,
+        85500
+      ]
+    ],
+    "classification_report": {
+      "benign": {
+        "precision": 0.998159824642113,
+        "recall": 0.9961021892553651,
+        "f1-score": 0.9971299454374243,
+        "support": 333264.0
+      },
+      "malicious": {
+        "precision": 0.9850343897971174,
+        "recall": 0.9928929765886287,
+        "f1-score": 0.9889480715512605,
+        "support": 86112.0
+      },
+      "accuracy": 0.9954432299416276,
+      "macro avg": {
+        "precision": 0.9915971072196152,
+        "recall": 0.9944975829219969,
+        "f1-score": 0.9930390084943423,
+        "support": 419376.0
+      },
+      "weighted avg": {
+        "precision": 0.9954647313478561,
+        "recall": 0.9954432299416276,
+        "f1-score": 0.9954499315022317,
+        "support": 419376.0
+      }
+    },
+    "class_order": [
+      "benign",
+      "malicious"
+    ],
+    "per_class": [
+      {
+        "class": "benign",
+        "id": 0,
+        "support": 333264,
+        "precision": 0.998159824642113,
+        "recall": 0.9961021892553651,
+        "f1-score": 0.9971299454374243,
+        "tp": 331965,
+        "fp": 612,
+        "tn": 85500,
+        "fn": 1299,
+        "fpr": 0.007107023411371237,
+        "specificity": 0.9928929765886287,
+        "roc_auc": 0.9995117144727029,
+        "average_precision": 0.9998600432292587
+      },
+      {
+        "class": "malicious",
+        "id": 1,
+        "support": 86112,
+        "precision": 0.9850343897971174,
+        "recall": 0.9928929765886287,
+        "f1-score": 0.9889480715512605,
+        "tp": 85500,
+        "fp": 1299,
+        "tn": 331965,
+        "fn": 612,
+        "fpr": 0.003897810744634884,
+        "specificity": 0.9961021892553651,
+        "roc_auc": 0.9995117144727029,
+        "average_precision": 0.9980515635713949
+      }
+    ],
+    "metric_notes": [
+      "Precision/recall/F1 with zero denominator use 0; undefined FPR/AUC/AP use null. Macro FPR is the arithmetic mean of all class OvR FPRs; ROC-AUC/AP use probability scores. AP is stepwise average precision, not trapezoidal PR area. Curves show at most 600 points/class; metrics use all rows."
+    ],
+    "macro_precision": 0.9915971072196152,
+    "macro_recall": 0.9944975829219969,
+    "macro_f1": 0.9930390084943423,
+    "weighted_precision": 0.9954647313478561,
+    "weighted_recall": 0.9954432299416276,
+    "weighted_f1": 0.9954499315022317,
+    "macro_roc_auc": 0.9995117144727029,
+    "weighted_roc_auc": 0.9995117144727029,
+    "macro_average_precision": 0.9989558034003267,
+    "weighted_average_precision": 0.9994887015208682,
+    "macro_fpr": 0.0055024170780030605,
+    "macro_specificity": 0.9944975829219969,
+    "binary_precision": 0.9850343897971174,
+    "binary_recall": 0.9928929765886287,
+    "binary_f1": 0.9889480715512605,
+    "binary_fpr": 0.003897810744634884,
+    "binary_specificity": 0.9961021892553651,
+    "binary_roc_auc": 0.9995117144727029,
+    "binary_average_precision": 0.9980515635713949
+  },
+  "inference": {
+    "split": "test",
+    "n_records": 419376,
+    "repeats": 3,
+    "batch_size": 25000,
+    "prediction_total_seconds": 0.2427232000627555,
+    "prediction_seconds_per_record": 5.787722713334943e-07,
+    "throughput_records_per_second": 1727795.2824104633,
+    "repeat_total_seconds": [
+      0.2427232000627555,
+      0.24783080001361668,
+      0.2362142998026684
+    ],
+    "method": "Median of repeated full-test batched predict_proba calls after warmup; copies, data loading, transformation and training excluded. Probability scoring latency, not an end-to-end real-time guarantee."
+  }
+}

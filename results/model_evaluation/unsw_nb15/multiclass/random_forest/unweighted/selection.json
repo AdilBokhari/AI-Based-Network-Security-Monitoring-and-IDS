@@ -1,0 +1,241 @@
+{
+  "dataset": "unsw_nb15",
+  "task": "multiclass",
+  "family": "random_forest",
+  "weighting": "unweighted",
+  "experiment_identity": "f164d7dbcdccc5e4fe46e7131c2b2b1a47029e676f760a5d4196663be98991cd",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 20,
+      "max_depth": 14,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "bootstrap": false
+    },
+    "weighting": "unweighted",
+    "validation": {
+      "accuracy": 0.8020253772565344,
+      "macro_f1": 0.4875318750893204,
+      "weighted_f1": 0.7773468850752783,
+      "macro_recall": 0.46646630974771375,
+      "fpr": 0.025435330126973854,
+      "per_class_recall": [
+        0.0912863070539419,
+        0.1346153846153846,
+        0.04313960455362492,
+        0.9283915077365958,
+        0.7856905158069883,
+        0.9371428571428572,
+        0.8973123976495521,
+        0.5841979249800479,
+        0.26288659793814434,
+        0.0
+      ]
+    },
+    "training_seconds": 3.175561900017783,
+    "matrix_construction_seconds": 0.0,
+    "class_weights": null,
+    "weighting_mechanism": "none"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 12,
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.7752071408557819,
+        "macro_f1": 0.4100742462351118,
+        "weighted_f1": 0.7510970290516336,
+        "macro_recall": 0.4172621890841766,
+        "fpr": 0.02781180373429601,
+        "per_class_recall": [
+          0.07468879668049792,
+          0.009615384615384616,
+          0.02456560814859197,
+          0.929471032745592,
+          0.8289517470881863,
+          0.9314285714285714,
+          0.8375879009729313,
+          0.5363128491620112,
+          0.0,
+          0.0
+        ]
+      },
+      "training_seconds": 1.6051696000504307,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 20,
+        "max_depth": 14,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "bootstrap": false
+      },
+      "weighting": "unweighted",
+      "validation": {
+        "accuracy": 0.8020253772565344,
+        "macro_f1": 0.4875318750893204,
+        "weighted_f1": 0.7773468850752783,
+        "macro_recall": 0.46646630974771375,
+        "fpr": 0.025435330126973854,
+        "per_class_recall": [
+          0.0912863070539419,
+          0.1346153846153846,
+          0.04313960455362492,
+          0.9283915077365958,
+          0.7856905158069883,
+          0.9371428571428572,
+          0.8973123976495521,
+          0.5841979249800479,
+          0.26288659793814434,
+          0.0
+        ]
+      },
+      "training_seconds": 3.175561900017783,
+      "matrix_construction_seconds": 0.0,
+      "class_weights": null,
+      "weighting_mechanism": "none"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.8225455424794454,
+    "macro_f1": 0.5348259736426043,
+    "n_records": 99248,
+    "confusion_matrix": [
+      [
+        197,
+        0,
+        0,
+        600,
+        1,
+        0,
+        230,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        145,
+        0,
+        610,
+        19,
+        0,
+        4,
+        6,
+        3,
+        0
+      ],
+      [
+        1,
+        2,
+        383,
+        5574,
+        251,
+        2,
+        116,
+        25,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        20829,
+        875,
+        0,
+        388,
+        40,
+        25,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        789,
+        9932,
+        0,
+        1118,
+        194,
+        15,
+        0
+      ],
+      [
+        1,
+        3,
+        3,
+        439,
+        100,
+        8559,
+        16,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        201,
+        3235,
+        0,
+        38180,
+        215,
+        6,
+        0
+      ],
+      [
+        0,
+        3,
+        8,
+        1795,
+        7,
+        1,
+        6,
+        3173,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        44,
+        403,
+        0,
+        73,
+        33,
+        237,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        90,
+        8,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false
+}
