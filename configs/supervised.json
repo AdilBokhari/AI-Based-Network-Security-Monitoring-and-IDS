@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "threads": 2,
+  "batch_size": 25000,
+  "xgb_batch_size": 250000,
+  "timing_repeats": 3,
+  "selection_metric": "macro_f1",
+  "selection_tie_break": "first configuration in declared order",
+  "datasets": ["unsw_nb15", "cicids2017", "cse_cic_ids2018"],
+  "tasks": ["binary", "multiclass"],
+  "weighting": ["unweighted", "balanced"],
+  "random_forest": [
+    {"n_estimators": 12, "max_depth": 10, "min_samples_leaf": 2, "max_features": "sqrt", "bootstrap": false},
+    {"n_estimators": 20, "max_depth": 14, "min_samples_leaf": 2, "max_features": "sqrt", "bootstrap": false}
+  ],
+  "xgboost": [
+    {"n_estimators": 16, "max_depth": 3, "learning_rate": 0.2, "max_bin": 32, "min_child_weight": 1, "reg_lambda": 1, "subsample": 1.0, "colsample_bytree": 1.0},
+    {"n_estimators": 24, "max_depth": 5, "learning_rate": 0.2, "max_bin": 32, "min_child_weight": 1, "reg_lambda": 1, "subsample": 1.0, "colsample_bytree": 1.0}
+  ],
+  "rationale": "Two deliberately small capacity levels per family crossed with no weighting versus inverse-frequency training weights. Full rows, no resampling, no RF bootstrap or XGBoost row subsampling. Sequential execution, float32 memory maps and CPU external-memory hist training constrain RAM. These are resource-limited baselines, not exhaustive optima. Select one configuration within each family/weighting group by validation macro-F1, and choose the recommended family/weighting by the same validation criterion before viewing test results."
+}

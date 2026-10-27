@@ -25,3 +25,6 @@ coverage/
 !/data/raw/README.md
 /data/processed/*
 !/data/processed/README.md
+/data/interim/
+/results/model_evaluation/**/search_progress.json
+/results/model_evaluation/partial_summary.csv

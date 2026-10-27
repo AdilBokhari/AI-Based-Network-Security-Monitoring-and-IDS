@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Monday-WorkingHours.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Tuesday-WorkingHours.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cicids2017",
+    "path": "Network Intrusion dataset(CIC-IDS- 2017)/Wednesday-workingHours.pcap_ISCX.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/Bot.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/Infilteration.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/SQL Injection.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "cse_cic_ids2018",
+    "path": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+    "unchanged": true
+  },
+  {
+    "dataset": "unsw_nb15",
+    "path": "UNSW-NB15/UNSW_NB15_testing-set.parquet",
+    "unchanged": true
+  },
+  {
+    "dataset": "unsw_nb15",
+    "path": "UNSW-NB15/UNSW_NB15_training-set.parquet",
+    "unchanged": true
+  }
+]

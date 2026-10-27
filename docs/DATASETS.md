@@ -1,5 +1,9 @@
 # Dataset evidence and handling
 
+## Week 2 full-data follow-up
+
+The Week 1 inventory below remains the immutable source baseline. Week 2 performs complete numeric/label scans, duplicate-group and leakage audits, and independent per-dataset preprocessing. See [DATA_QUALITY_REPORT.md](DATA_QUALITY_REPORT.md), [feature decisions](FEATURE_SELECTION.md), and [pipeline instructions](DATA_PREPROCESSING.md) for measured results. Source files, intermediate data, processed splits and fitted artifacts remain local and ignored. Only aggregate reports, mappings, manifests and reproducible code are versioned. The sample-only limitations below describe the original Week 1 inspection, not the later full scans.
+
 Inspected 2026-10-16. All 24 original files remain unchanged in their original top-level directories. No dataset bytes are committed or uploaded. The committed `data/datasets.json` references local storage; `docs/dataset_inventory.json` records every file's path, byte size, SHA-256, row count, schema, observed labels and exclusion reason. No local license, README, feature dictionary, packet capture or download receipt was present.
 
 ## Method and evidence limits

@@ -1,0 +1,155 @@
+{
+  "dataset": "unsw_nb15",
+  "raw_hashes_unchanged": true,
+  "artifact_hashes_match": true,
+  "reloaded_transformers": {
+    "supervised": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    },
+    "autoencoder": {
+      "unscaled": "passed",
+      "scaled": "passed"
+    }
+  },
+  "rows": 257673,
+  "unique_record_ids": 257673,
+  "cross_split_groups": 0,
+  "null_targets": 0,
+  "target_mapping_mismatches": 0,
+  "missing_classes_by_split": {
+    "train": [],
+    "validation": [],
+    "test": []
+  },
+  "regenerated_split_mismatches": 0,
+  "exact_predictor_conflicting_label_groups": 1971,
+  "exact_predictor_cross_split_groups": 0,
+  "training_numeric_counts": {
+    "dur": {
+      "zero": 1010,
+      "missing": 0
+    },
+    "spkts": {
+      "zero": 0,
+      "missing": 0
+    },
+    "dpkts": {
+      "zero": 26541,
+      "missing": 0
+    },
+    "sbytes": {
+      "zero": 0,
+      "missing": 0
+    },
+    "dbytes": {
+      "zero": 26541,
+      "missing": 0
+    },
+    "rate": {
+      "zero": 1199,
+      "missing": 0
+    },
+    "sload": {
+      "zero": 1204,
+      "missing": 0
+    },
+    "dload": {
+      "zero": 26546,
+      "missing": 0
+    },
+    "sloss": {
+      "zero": 35700,
+      "missing": 0
+    },
+    "dloss": {
+      "zero": 36275,
+      "missing": 0
+    },
+    "sinpkt": {
+      "zero": 226,
+      "missing": 0
+    },
+    "dinpkt": {
+      "zero": 26549,
+      "missing": 0
+    },
+    "sjit": {
+      "zero": 30237,
+      "missing": 0
+    },
+    "djit": {
+      "zero": 34059,
+      "missing": 0
+    },
+    "swin": {
+      "zero": 35651,
+      "missing": 0
+    },
+    "stcpb": {
+      "zero": 35974,
+      "missing": 0
+    },
+    "dtcpb": {
+      "zero": 35979,
+      "missing": 0
+    },
+    "dwin": {
+      "zero": 35980,
+      "missing": 0
+    },
+    "tcprtt": {
+      "zero": 36024,
+      "missing": 0
+    },
+    "synack": {
+      "zero": 36024,
+      "missing": 0
+    },
+    "ackdat": {
+      "zero": 36025,
+      "missing": 0
+    },
+    "smean": {
+      "zero": 0,
+      "missing": 0
+    },
+    "dmean": {
+      "zero": 26541,
+      "missing": 0
+    },
+    "trans_depth": {
+      "zero": 85028,
+      "missing": 0
+    },
+    "response_body_len": {
+      "zero": 90249,
+      "missing": 0
+    },
+    "ct_src_dport_ltm": {
+      "zero": 0,
+      "missing": 0
+    },
+    "ct_dst_sport_ltm": {
+      "zero": 0,
+      "missing": 0
+    },
+    "is_ftp_login": {
+      "zero": 97181,
+      "missing": 0
+    },
+    "ct_ftp_cmd": {
+      "zero": 97181,
+      "missing": 0
+    },
+    "ct_flw_http_mthd": {
+      "zero": 85028,
+      "missing": 0
+    },
+    "is_sm_ips_ports": {
+      "zero": 98147,
+      "missing": 0
+    }
+  },
+  "source_to_split_coverage_complete": true
+}

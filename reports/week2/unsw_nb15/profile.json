@@ -1,0 +1,911 @@
+{
+  "dataset": "unsw_nb15",
+  "config": {
+    "seed": 42,
+    "batch_size": 25000,
+    "near_duplicate_decimal_places": 3,
+    "memory_limit": "1GB",
+    "threads": 2,
+    "split_proportions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "numeric_invalid": "nonfinite, conversion failures and negative measurements become missing",
+    "duplicate_policy": "retain rows; group matching rounded predictors across splits",
+    "imputation": "training mean; categorical missing token",
+    "scaling": "optional StandardScaler fitted on training only",
+    "label_column": "attack_cat",
+    "benign": "Normal",
+    "categorical": [
+      "proto",
+      "service",
+      "state"
+    ],
+    "exclude": {
+      "label": "Original binary target, never a predictor"
+    },
+    "labels": [
+      "Normal",
+      "Analysis",
+      "Backdoor",
+      "DoS",
+      "Exploits",
+      "Fuzzers",
+      "Generic",
+      "Reconnaissance",
+      "Shellcode",
+      "Worms"
+    ],
+    "aliases": {},
+    "split_method": "original_test_with_overlap_quarantine",
+    "proposed_unseen_attack": "Exploits",
+    "dataset": "unsw_nb15"
+  },
+  "files": [
+    {
+      "path": "UNSW-NB15/UNSW_NB15_testing-set.parquet",
+      "bytes": 4538929,
+      "sha256": "a0270aeb2219aaa686551cdf6d4f94c4478b69f819225176149606cd1492d5e1",
+      "rows": 82332
+    },
+    {
+      "path": "UNSW-NB15/UNSW_NB15_training-set.parquet",
+      "bytes": 9618034,
+      "sha256": "f6989e65032e75770f37a5fa64d1d556effd6ac6240c99b0ab4df73b490c1918",
+      "rows": 175341
+    }
+  ],
+  "rows": 257673,
+  "quality": {
+    "dur": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "proto": {
+      "missing": 0
+    },
+    "service": {
+      "missing": 0
+    },
+    "state": {
+      "missing": 0
+    },
+    "spkts": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dpkts": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "sbytes": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dbytes": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "rate": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "sload": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dload": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "sloss": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dloss": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "sinpkt": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dinpkt": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "sjit": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "djit": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "swin": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "stcpb": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dtcpb": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dwin": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "tcprtt": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "synack": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "ackdat": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "smean": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "dmean": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "trans_depth": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "response_body_len": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "ct_src_dport_ltm": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "ct_dst_sport_ltm": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "is_ftp_login": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "ct_ftp_cmd": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "ct_flw_http_mthd": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "is_sm_ips_ports": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    }
+  },
+  "columns": {
+    "dur": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 59.9999885559082,
+      "mean": 1.2467150989472988,
+      "std_population": 5.974293812057695,
+      "approx_distinct": 120720
+    },
+    "spkts": {
+      "count": 257673,
+      "min": 1.0,
+      "max": 10646.0,
+      "mean": 19.777143899438435,
+      "std_population": 135.94688847907395,
+      "approx_distinct": 693
+    },
+    "dpkts": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 11018.0,
+      "mean": 18.51470274339958,
+      "std_population": 111.9857479283287,
+      "approx_distinct": 729
+    },
+    "sbytes": {
+      "count": 257673,
+      "min": 24.0,
+      "max": 14355774.0,
+      "mean": 8572.951803254513,
+      "std_population": 173773.5434061105,
+      "approx_distinct": 9349
+    },
+    "dbytes": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 14657531.0,
+      "mean": 14387.287542738277,
+      "std_population": 146198.99824660041,
+      "approx_distinct": 8835
+    },
+    "rate": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 1000000.0,
+      "mean": 91253.91170449228,
+      "std_population": 160344.3242215119,
+      "approx_distinct": 114645
+    },
+    "sload": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 5988000256.0,
+      "mean": 70608691.22821528,
+      "std_population": 185730892.44030696,
+      "approx_distinct": 125696
+    },
+    "dload": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 22422730.0,
+      "mean": 658214.2824888319,
+      "std_population": 2412367.457089775,
+      "approx_distinct": 133264
+    },
+    "sloss": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 5319.0,
+      "mean": 4.889317080175261,
+      "std_population": 65.57482613473886,
+      "approx_distinct": 469
+    },
+    "dloss": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 5507.0,
+      "mean": 6.7436906466723325,
+      "std_population": 53.70211778599243,
+      "approx_distinct": 530
+    },
+    "sinpkt": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 84371.4921875,
+      "mean": 912.3008329591315,
+      "std_population": 6922.139796518061,
+      "approx_distinct": 115173
+    },
+    "dinpkt": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 57739.23828125,
+      "mean": 98.91546144829455,
+      "std_population": 1094.0465651657257,
+      "approx_distinct": 95305
+    },
+    "sjit": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 1483830.875,
+      "mean": 5419.3729778559855,
+      "std_population": 49034.40138118189,
+      "approx_distinct": 95546
+    },
+    "djit": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 463199.25,
+      "mean": 582.2514560784015,
+      "std_population": 3930.1457465001968,
+      "approx_distinct": 123907
+    },
+    "swin": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 255.0,
+      "mean": 121.7536606474097,
+      "std_population": 127.36719546836575,
+      "approx_distinct": 21
+    },
+    "stcpb": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 4294958913.0,
+      "mean": 1006120340.1778029,
+      "std_population": 1367791915.4939208,
+      "approx_distinct": 124765
+    },
+    "dtcpb": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 4294881924.0,
+      "mean": 1002295002.1407249,
+      "std_population": 1363874445.891279,
+      "approx_distinct": 128849
+    },
+    "dwin": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 255.0,
+      "mean": 119.25462892891377,
+      "std_population": 127.23023008308299,
+      "approx_distinct": 20
+    },
+    "tcprtt": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 3.821465015411377,
+      "mean": 0.04603809648569562,
+      "std_population": 0.09290815714150957,
+      "approx_distinct": 70480
+    },
+    "synack": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 3.22678804397583,
+      "mean": 0.02365186096124972,
+      "std_population": 0.053856262749502726,
+      "approx_distinct": 68583
+    },
+    "ackdat": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 2.9287779331207275,
+      "mean": 0.022386235519625736,
+      "std_population": 0.04577054435337645,
+      "approx_distinct": 66567
+    },
+    "smean": {
+      "count": 257673,
+      "min": 24.0,
+      "max": 1504.0,
+      "mean": 137.6390269838128,
+      "std_population": 205.90071816737034,
+      "approx_distinct": 1535
+    },
+    "dmean": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 1500.0,
+      "mean": 121.64970330612832,
+      "std_population": 254.04052026118842,
+      "approx_distinct": 1455
+    },
+    "trans_depth": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 172.0,
+      "mean": 0.1022419888773756,
+      "std_population": 0.710591385493052,
+      "approx_distinct": 13
+    },
+    "response_body_len": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 6558056.0,
+      "mean": 1968.900121471788,
+      "std_population": 49625.13742979476,
+      "approx_distinct": 2498
+    },
+    "ct_src_dport_ltm": {
+      "count": 257673,
+      "min": 1.0,
+      "max": 59.0,
+      "mean": 5.2382709868709565,
+      "std_population": 8.160806054276714,
+      "approx_distinct": 54
+    },
+    "ct_dst_sport_ltm": {
+      "count": 257673,
+      "min": 1.0,
+      "max": 46.0,
+      "mean": 4.032677075207724,
+      "std_population": 5.831503909434117,
+      "approx_distinct": 39
+    },
+    "is_ftp_login": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 4.0,
+      "mean": 0.012818572376616875,
+      "std_population": 0.11609050258622908,
+      "approx_distinct": 4
+    },
+    "ct_ftp_cmd": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 4.0,
+      "mean": 0.012849619478952004,
+      "std_population": 0.11642089856886428,
+      "approx_distinct": 4
+    },
+    "ct_flw_http_mthd": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 30.0,
+      "mean": 0.13200451735338975,
+      "std_population": 0.6818523221907228,
+      "approx_distinct": 12
+    },
+    "is_sm_ips_ports": {
+      "count": 257673,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.014273905298576103,
+      "std_population": 0.11861770915889154,
+      "approx_distinct": 2
+    },
+    "proto": {
+      "values": {
+        "udp": 92701,
+        "arp": 3846,
+        "tcp": 123041,
+        "igmp": 48,
+        "ospf": 3271,
+        "sctp": 1474,
+        "gre": 313,
+        "ggp": 132,
+        "ip": 132,
+        "ipnip": 132,
+        "st2": 132,
+        "argus": 131,
+        "chaos": 132,
+        "egp": 131,
+        "emcon": 132,
+        "nvp": 132,
+        "pup": 132,
+        "xnet": 132,
+        "mux": 132,
+        "dcn": 132,
+        "hmp": 131,
+        "prm": 133,
+        "trunk-1": 132,
+        "trunk-2": 132,
+        "xns-idp": 133,
+        "leaf-1": 133,
+        "leaf-2": 132,
+        "irtp": 132,
+        "rdp": 131,
+        "netblt": 131,
+        "mfe-nsp": 132,
+        "merit-inp": 132,
+        "3pc": 132,
+        "idpr": 132,
+        "ddp": 132,
+        "idpr-cmtp": 132,
+        "tp++": 132,
+        "ipv6": 262,
+        "sdrp": 132,
+        "ipv6-frag": 132,
+        "ipv6-route": 132,
+        "idrp": 132,
+        "mhrp": 132,
+        "i-nlsp": 132,
+        "rvd": 132,
+        "mobile": 253,
+        "narp": 132,
+        "skip": 132,
+        "tlsp": 132,
+        "ipv6-no": 132,
+        "any": 396,
+        "ipv6-opts": 132,
+        "cftp": 132,
+        "sat-expak": 132,
+        "ippc": 132,
+        "kryptolan": 132,
+        "sat-mon": 132,
+        "cpnx": 132,
+        "wsn": 132,
+        "pvp": 132,
+        "br-sat-mon": 132,
+        "sun-nd": 255,
+        "wb-mon": 132,
+        "vmtp": 132,
+        "ttp": 132,
+        "vines": 132,
+        "nsfnet-igp": 132,
+        "dgp": 132,
+        "eigrp": 132,
+        "tcf": 132,
+        "sprite-rpc": 132,
+        "larp": 132,
+        "mtp": 132,
+        "ax.25": 132,
+        "ipip": 132,
+        "aes-sp3-d": 132,
+        "micp": 132,
+        "encap": 132,
+        "pri-enc": 132,
+        "gmtp": 132,
+        "ifmp": 132,
+        "pnni": 132,
+        "qnx": 132,
+        "scps": 132,
+        "cbt": 132,
+        "bbn-rcc": 132,
+        "igp": 132,
+        "bna": 132,
+        "swipe": 253,
+        "visa": 132,
+        "ipcv": 132,
+        "cphb": 132,
+        "iso-tp4": 132,
+        "wb-expak": 132,
+        "sep": 251,
+        "secure-vmtp": 132,
+        "xtp": 132,
+        "il": 132,
+        "rsvp": 264,
+        "unas": 15599,
+        "fc": 132,
+        "iso-ip": 132,
+        "etherip": 132,
+        "pim": 253,
+        "aris": 132,
+        "a/n": 132,
+        "ipcomp": 132,
+        "snp": 132,
+        "compaq-peer": 132,
+        "ipx-n-ip": 132,
+        "pgm": 132,
+        "vrrp": 132,
+        "l2tp": 132,
+        "zero": 132,
+        "ddx": 132,
+        "iatp": 132,
+        "stp": 132,
+        "srp": 132,
+        "uti": 132,
+        "sm": 132,
+        "smp": 132,
+        "isis": 132,
+        "ptp": 132,
+        "fire": 132,
+        "crtp": 131,
+        "crudp": 132,
+        "sccopmce": 132,
+        "iplt": 132,
+        "pipe": 132,
+        "sps": 132,
+        "ib": 132,
+        "icmp": 15,
+        "rtp": 1
+      },
+      "distinct": 133,
+      "approx_distinct": 155
+    },
+    "service": {
+      "values": {
+        "-": 141321,
+        "http": 27011,
+        "ftp": 4980,
+        "ftp-data": 5391,
+        "smtp": 6909,
+        "pop3": 1528,
+        "dns": 68661,
+        "snmp": 109,
+        "ssl": 86,
+        "dhcp": 120,
+        "irc": 30,
+        "radius": 21,
+        "ssh": 1506
+      },
+      "distinct": 13,
+      "approx_distinct": 13
+    },
+    "state": {
+      "values": {
+        "INT": 116438,
+        "FIN": 117164,
+        "REQ": 3833,
+        "ACC": 4,
+        "CON": 20134,
+        "RST": 84,
+        "CLO": 1,
+        "ECO": 12,
+        "PAR": 1,
+        "URN": 1,
+        "no": 1
+      },
+      "distinct": 11,
+      "approx_distinct": 12
+    }
+  },
+  "labels": {
+    "Analysis": 2677,
+    "Backdoor": 2329,
+    "DoS": 16353,
+    "Exploits": 44525,
+    "Fuzzers": 24246,
+    "Generic": 58871,
+    "Normal": 93000,
+    "Reconnaissance": 13987,
+    "Shellcode": 1511,
+    "Worms": 174
+  },
+  "schema_by_file": {
+    "UNSW-NB15/UNSW_NB15_testing-set.parquet": {
+      "dur": "dur",
+      "proto": "proto",
+      "service": "service",
+      "state": "state",
+      "spkts": "spkts",
+      "dpkts": "dpkts",
+      "sbytes": "sbytes",
+      "dbytes": "dbytes",
+      "rate": "rate",
+      "sload": "sload",
+      "dload": "dload",
+      "sloss": "sloss",
+      "dloss": "dloss",
+      "sinpkt": "sinpkt",
+      "dinpkt": "dinpkt",
+      "sjit": "sjit",
+      "djit": "djit",
+      "swin": "swin",
+      "stcpb": "stcpb",
+      "dtcpb": "dtcpb",
+      "dwin": "dwin",
+      "tcprtt": "tcprtt",
+      "synack": "synack",
+      "ackdat": "ackdat",
+      "smean": "smean",
+      "dmean": "dmean",
+      "trans_depth": "trans_depth",
+      "response_body_len": "response_body_len",
+      "ct_src_dport_ltm": "ct_src_dport_ltm",
+      "ct_dst_sport_ltm": "ct_dst_sport_ltm",
+      "is_ftp_login": "is_ftp_login",
+      "ct_ftp_cmd": "ct_ftp_cmd",
+      "ct_flw_http_mthd": "ct_flw_http_mthd",
+      "is_sm_ips_ports": "is_sm_ips_ports",
+      "attack_cat": "attack_cat",
+      "label": "label"
+    },
+    "UNSW-NB15/UNSW_NB15_training-set.parquet": {
+      "dur": "dur",
+      "proto": "proto",
+      "service": "service",
+      "state": "state",
+      "spkts": "spkts",
+      "dpkts": "dpkts",
+      "sbytes": "sbytes",
+      "dbytes": "dbytes",
+      "rate": "rate",
+      "sload": "sload",
+      "dload": "dload",
+      "sloss": "sloss",
+      "dloss": "dloss",
+      "sinpkt": "sinpkt",
+      "dinpkt": "dinpkt",
+      "sjit": "sjit",
+      "djit": "djit",
+      "swin": "swin",
+      "stcpb": "stcpb",
+      "dtcpb": "dtcpb",
+      "dwin": "dwin",
+      "tcprtt": "tcprtt",
+      "synack": "synack",
+      "ackdat": "ackdat",
+      "smean": "smean",
+      "dmean": "dmean",
+      "trans_depth": "trans_depth",
+      "response_body_len": "response_body_len",
+      "ct_src_dport_ltm": "ct_src_dport_ltm",
+      "ct_dst_sport_ltm": "ct_dst_sport_ltm",
+      "is_ftp_login": "is_ftp_login",
+      "ct_ftp_cmd": "ct_ftp_cmd",
+      "ct_flw_http_mthd": "ct_flw_http_mthd",
+      "is_sm_ips_ports": "is_sm_ips_ports",
+      "attack_cat": "attack_cat",
+      "label": "label"
+    }
+  },
+  "candidate_features": [
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "is_sm_ips_ports"
+  ],
+  "label_mapping": {
+    "Normal": {
+      "binary": 0,
+      "binary_name": "benign",
+      "multiclass": "Normal",
+      "multiclass_id": 6
+    },
+    "Analysis": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Analysis",
+      "multiclass_id": 0
+    },
+    "Backdoor": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Backdoor",
+      "multiclass_id": 1
+    },
+    "DoS": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS",
+      "multiclass_id": 2
+    },
+    "Exploits": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Exploits",
+      "multiclass_id": 3
+    },
+    "Fuzzers": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Fuzzers",
+      "multiclass_id": 4
+    },
+    "Generic": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Generic",
+      "multiclass_id": 5
+    },
+    "Reconnaissance": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Reconnaissance",
+      "multiclass_id": 7
+    },
+    "Shellcode": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Shellcode",
+      "multiclass_id": 8
+    },
+    "Worms": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Worms",
+      "multiclass_id": 9
+    }
+  },
+  "duplicate_audit": {
+    "raw_key_unique": 145222,
+    "raw_key_repeated_rows": 112451,
+    "exact_key_unique": 138842,
+    "exact_key_repeated_rows": 118831,
+    "group_id_unique": 138786,
+    "group_id_repeated_rows": 118887,
+    "conflicting_label_groups": 1937,
+    "cross_file_groups": 1495
+  }
+}

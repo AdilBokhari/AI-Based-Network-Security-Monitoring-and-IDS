@@ -1,5 +1,13 @@
 # Environment setup
 
+## Week 2 update (2026-10-21)
+
+The Week 1 commands and observations below are retained as historical setup notes. Current preprocessing instructions are in [DATA_PREPROCESSING.md](DATA_PREPROCESSING.md). The Week 2 branch is `Week-2-Data-Preprocessing`; Git cannot accept the spaces in the requested title. It starts from remote `main` after the Week 1 merge.
+
+DuckDB, nbformat, nbclient, ipykernel and Matplotlib were added for full-data profiling and functional notebooks. Their transitive dependencies are pinned; all Week 1 versions remain unchanged. An interactive Jupyter UI is not installed. Use `scripts/check_notebooks.py` to execute the notebooks with this environment. Do not rerun `verify_environment.py` as a Week 2 check: its historical synthetic estimator fits are unnecessary; use `python -m pytest -q`, `uv pip check`, and the preprocessing validator instead.
+
+Host inspection outside the failing sandbox helper reports Windows 11, about 15.4 GiB RAM and 566.6 GiB free disk at inspection. Dataset processing is chunked. The process helper still requires approved external execution in this automation session; this does not change the commands a normal local terminal uses.
+
 ## Verified host and scope
 
 Windows PowerShell; workspace `D:\Navtcc\Project`. Git 2.55.0.windows.5, Git LFS 3.7.1, uv 0.13.0, Node 22.20.0, npm 10.9.3 were detected. No usable Python was initially on PATH; the `py` launcher reported no installed runtimes. A workspace-local uv-managed CPython 3.12.15 and `.venv` were created. `gh`, `psql`, `tshark` and Poppler executables were not on PATH; this does not prove they are absent elsewhere. PDF inspection used pypdf and PyMuPDF. Git Credential Manager lists AdilBokhari. Hardware memory/GPU discovery was unavailable in the sandbox; no capacity claim is made.

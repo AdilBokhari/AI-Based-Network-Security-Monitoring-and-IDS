@@ -1,0 +1,283 @@
+{
+  "dataset": "unsw_nb15",
+  "task": "multiclass",
+  "family": "xgboost",
+  "weighting": "balanced",
+  "experiment_identity": "f164d7dbcdccc5e4fe46e7131c2b2b1a47029e676f760a5d4196663be98991cd",
+  "selected": {
+    "configuration_id": 1,
+    "hyperparameters": {
+      "n_estimators": 24,
+      "max_depth": 5,
+      "learning_rate": 0.2,
+      "max_bin": 32,
+      "min_child_weight": 1,
+      "reg_lambda": 1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0
+    },
+    "weighting": "balanced",
+    "validation": {
+      "accuracy": 0.7321378537405435,
+      "macro_f1": 0.521924160811321,
+      "weighted_f1": 0.767776186190343,
+      "macro_recall": 0.6984154384971497,
+      "fpr": 0.028800072670103715,
+      "per_class_recall": [
+        0.37344398340248963,
+        0.3798076923076923,
+        0.5877771120431396,
+        0.5284274919035624,
+        0.7577371048252912,
+        0.9473469387755102,
+        0.8095559194682593,
+        0.7924980047885076,
+        0.9742268041237113,
+        0.8333333333333334
+      ]
+    },
+    "training_seconds": 13.877280299959239,
+    "matrix_construction_seconds": 0.6551331999944523,
+    "class_weights": [
+      9.654474708171206,
+      12.610927573062261,
+      1.5580533751962324,
+      0.44780941208320174,
+      0.8234981745768337,
+      1.0875301336839798,
+      0.23721408255455437,
+      1.9877428399759665,
+      12.563037974683544,
+      99.248
+    ],
+    "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+  },
+  "candidates": [
+    {
+      "configuration_id": 0,
+      "hyperparameters": {
+        "n_estimators": 16,
+        "max_depth": 3,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.6710963455149501,
+        "macro_f1": 0.4672512990823834,
+        "weighted_f1": 0.7235153643876354,
+        "macro_recall": 0.6822798828625337,
+        "fpr": 0.03475469654752912,
+        "per_class_recall": [
+          0.36929460580912865,
+          0.7596153846153846,
+          0.1773517076093469,
+          0.45250089960417417,
+          0.7141430948419302,
+          0.9363265306122449,
+          0.7769964357961661,
+          0.7924980047885076,
+          0.9690721649484536,
+          0.875
+        ]
+      },
+      "training_seconds": 6.477704700024333,
+      "matrix_construction_seconds": 0.6684435000061058,
+      "class_weights": [
+        9.654474708171206,
+        12.610927573062261,
+        1.5580533751962324,
+        0.44780941208320174,
+        0.8234981745768337,
+        1.0875301336839798,
+        0.23721408255455437,
+        1.9877428399759665,
+        12.563037974683544,
+        99.248
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    },
+    {
+      "configuration_id": 1,
+      "hyperparameters": {
+        "n_estimators": 24,
+        "max_depth": 5,
+        "learning_rate": 0.2,
+        "max_bin": 32,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "subsample": 1.0,
+        "colsample_bytree": 1.0
+      },
+      "weighting": "balanced",
+      "validation": {
+        "accuracy": 0.7321378537405435,
+        "macro_f1": 0.521924160811321,
+        "weighted_f1": 0.767776186190343,
+        "macro_recall": 0.6984154384971497,
+        "fpr": 0.028800072670103715,
+        "per_class_recall": [
+          0.37344398340248963,
+          0.3798076923076923,
+          0.5877771120431396,
+          0.5284274919035624,
+          0.7577371048252912,
+          0.9473469387755102,
+          0.8095559194682593,
+          0.7924980047885076,
+          0.9742268041237113,
+          0.8333333333333334
+        ]
+      },
+      "training_seconds": 13.877280299959239,
+      "matrix_construction_seconds": 0.6551331999944523,
+      "class_weights": [
+        9.654474708171206,
+        12.610927573062261,
+        1.5580533751962324,
+        0.44780941208320174,
+        0.8234981745768337,
+        1.0875301336839798,
+        0.23721408255455437,
+        1.9877428399759665,
+        12.563037974683544,
+        99.248
+      ],
+      "weighting_mechanism": "per-record training weights N/(K*n_class), valid for binary and multiclass"
+    }
+  ],
+  "selection_metric": "validation macro_f1",
+  "training": {
+    "accuracy": 0.736286877317427,
+    "macro_f1": 0.5371173102059817,
+    "n_records": 99248,
+    "confusion_matrix": [
+      [
+        472,
+        97,
+        457,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        366,
+        361,
+        15,
+        3,
+        1,
+        0,
+        18,
+        17,
+        6
+      ],
+      [
+        120,
+        1198,
+        3612,
+        901,
+        186,
+        0,
+        17,
+        65,
+        224,
+        47
+      ],
+      [
+        405,
+        1940,
+        4574,
+        11817,
+        1040,
+        78,
+        41,
+        1218,
+        523,
+        527
+      ],
+      [
+        30,
+        203,
+        465,
+        65,
+        9216,
+        5,
+        10,
+        34,
+        1959,
+        65
+      ],
+      [
+        11,
+        52,
+        97,
+        164,
+        90,
+        8646,
+        4,
+        3,
+        34,
+        25
+      ],
+      [
+        683,
+        30,
+        63,
+        390,
+        4763,
+        1,
+        34045,
+        37,
+        1812,
+        15
+      ],
+      [
+        10,
+        271,
+        566,
+        29,
+        28,
+        1,
+        1,
+        4029,
+        22,
+        36
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        5,
+        772,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ]
+    ]
+  },
+  "selection_rule": "Highest validation macro-F1; first declared candidate breaks ties",
+  "test_used_for_selection": false
+}

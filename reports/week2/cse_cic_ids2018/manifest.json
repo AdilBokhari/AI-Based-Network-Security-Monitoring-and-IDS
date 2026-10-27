@@ -1,0 +1,2333 @@
+{
+  "dataset": "cse_cic_ids2018",
+  "config": {
+    "seed": 42,
+    "batch_size": 25000,
+    "near_duplicate_decimal_places": 3,
+    "memory_limit": "1GB",
+    "threads": 2,
+    "split_proportions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "numeric_invalid": "nonfinite, conversion failures and negative measurements become missing",
+    "duplicate_policy": "retain rows; group matching rounded predictors across splits",
+    "imputation": "training mean; categorical missing token",
+    "scaling": "optional StandardScaler fitted on training only",
+    "label_column": "label",
+    "benign": "Benign",
+    "categorical": [
+      "protocol"
+    ],
+    "exclude": {
+      "dst_port": "Reserve as metadata: potential service/attack-schedule shortcut; assess only in a later training-only ablation"
+    },
+    "labels": [
+      "Benign",
+      "Bot",
+      "Brute Force -Web",
+      "Brute Force -XSS",
+      "DDOS attack-HOIC",
+      "DDOS attack-LOIC-UDP",
+      "DDoS attacks-LOIC-HTTP",
+      "DoS attacks-GoldenEye",
+      "DoS attacks-Hulk",
+      "DoS attacks-SlowHTTPTest",
+      "DoS attacks-Slowloris",
+      "FTP-BruteForce",
+      "Infilteration",
+      "SQL Injection",
+      "SSH-Bruteforce"
+    ],
+    "aliases": {
+      "Infilteration": "Infiltration"
+    },
+    "split_method": "rounded_predictor_group_stratified",
+    "proposed_unseen_attack": "Bot",
+    "dataset": "cse_cic_ids2018"
+  },
+  "sources": [
+    {
+      "path": "CSE-CIC-IDS2018/Bot.csv",
+      "bytes": 365072331,
+      "sha256": "a8d6319db91465ac8464801c4b27a6697032b29fbb9428a6299a96862cc2ee11",
+      "rows": 1017903
+    },
+    {
+      "path": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+      "bytes": 770429,
+      "sha256": "7a7b59b0fb1eebcec634b46abe2c20f4fd9a4d2a691545f666e39afeecf9c286",
+      "rows": 2073
+    },
+    {
+      "path": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+      "bytes": 273431,
+      "sha256": "31f75796800b30661718ca9e5e245043201b605efd72d6365bad7de9f81f9def",
+      "rows": 734
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+      "bytes": 804021836,
+      "sha256": "e33d32f5a30eac954d873a12ec8db2009d59a1b9575ecd52574dbde67f78d1bc",
+      "rows": 2332000
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+      "bytes": 2093031,
+      "sha256": "12424e00a4dfb7c445fd177f3f7934e36a8453518a9601d75f5fc3d2783ec12f",
+      "rows": 5784
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+      "bytes": 803522632,
+      "sha256": "37fb5de5610f76ce4d601f14def746e82013ec391e31c5a329f611e462712e31",
+      "rows": 2222355
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+      "bytes": 52375241,
+      "sha256": "4da1c5cfc244a58338565db8fbcfc1f318deaf1fd75c19535cb4aacf449e7093",
+      "rows": 139922
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+      "bytes": 526095460,
+      "sha256": "3f23bdccdcba785cc43e7d71817daab18d68578c65ebe9bd56a58ca322749207",
+      "rows": 1559854
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+      "bytes": 155416507,
+      "sha256": "474d9333b74afe70dd536b17e2d76767882924b529463a1a1c85e90e875e5f3e",
+      "rows": 469631
+    },
+    {
+      "path": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+      "bytes": 14111086,
+      "sha256": "570e390a2a9ac44629171da60fb078c0b59987a934ff6e762d026535316cb1c7",
+      "rows": 36754
+    },
+    {
+      "path": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+      "bytes": 218035465,
+      "sha256": "806d3d58316b7e3c1900a44f8122cab208e70bb8885431c8336b9b8511002530",
+      "rows": 662710
+    },
+    {
+      "path": "CSE-CIC-IDS2018/Infilteration.csv",
+      "bytes": 194111176,
+      "sha256": "13eae2976ed12736faa0fcd4ddfe7adbc6f41a194d4edc243e8ae9be116c473e",
+      "rows": 549223
+    },
+    {
+      "path": "CSE-CIC-IDS2018/SQL Injection.csv",
+      "bytes": 104482,
+      "sha256": "00c96227ec4c71894f8697a1ecd3dea38d3c0f099975351a9efa6dc9b4eb6920",
+      "rows": 286
+    },
+    {
+      "path": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+      "bytes": 231234571,
+      "sha256": "0b05e7364685feb0960cfad3d0fdf03f78b54c258495b8c3e700830865c29c7c",
+      "rows": 625919
+    }
+  ],
+  "row_accounting": {
+    "raw": 9625148,
+    "cleaned": 9625148,
+    "deleted": 0,
+    "test": 1424022,
+    "train": 6623747,
+    "validation": 1577379
+  },
+  "features": {
+    "numeric": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min"
+    ],
+    "categorical": [
+      "protocol"
+    ],
+    "ordered_features": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min",
+      "protocol"
+    ],
+    "decisions": {
+      "flow_duration": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "tot_fwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 1.0,
+        "training_max": 280043.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "tot_bwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 123118.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "totlen_fwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 41765677.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "totlen_bwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 156360426.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkt_len_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 64440.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkt_len_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1460.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkt_len_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 16529.3138401559,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkt_len_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 18401.5827717299,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkt_len_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 31469.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkt_len_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1460.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkt_len_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 3110.840206,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkt_len_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 2316.3292799888,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_byts_s": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1806642857.0,
+        "training_missing": 12605,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_pkts_s": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 4000000.0,
+        "training_missing": 30894,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_iat_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_iat_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 424473900119.579,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_iat_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 979781000000.0,
+        "training_missing": 3,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "flow_iat_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_iat_tot": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_iat_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_iat_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 424473900119.579,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_iat_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 979781000000.0,
+        "training_missing": 3,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_iat_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 8,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_iat_tot": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_iat_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_iat_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 84800000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_iat_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_iat_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 120000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_psh_flags": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_psh_flags": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_urg_flags": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_urg_flags": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_header_len": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 2240344.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_header_len": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 2462372.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkts_s": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 4000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkts_s": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 2000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_len_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1460.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_len_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 64440.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_len_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 3326.9937254902,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_len_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 10579.8091239129,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_len_var": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 111932361.098431,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fin_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "syn_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "rst_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "psh_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "ack_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "urg_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "cwe_flag_count": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "ece_flag_cnt": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 1.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "down_up_ratio": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 237.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "pkt_size_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 3328.2989407611,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_seg_size_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 16529.3138401559,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_seg_size_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 3110.840206,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_byts_b_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_pkts_b_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_blk_rate_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_byts_b_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_pkts_b_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "bwd_blk_rate_avg": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 0.0,
+        "training_missing": 0,
+        "training_constant": true,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "subflow_fwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 1.0,
+        "training_max": 280043.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "subflow_fwd_byts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 41765677.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "subflow_bwd_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 123118.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "subflow_bwd_byts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 156360426.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "init_fwd_win_byts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 65535.0,
+        "training_missing": 1416548,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "init_bwd_win_byts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 65535.0,
+        "training_missing": 3276297,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_act_data_pkts": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 280042.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "fwd_seg_size_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 48.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "active_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 114000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "active_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 74800000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "active_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 114000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "active_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 114000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "idle_mean": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 395571421052.63104,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "idle_std": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 243268209256.922,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "idle_max": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 979781000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "idle_min": {
+        "action": "retain",
+        "kind": "numeric",
+        "training_min": 0.0,
+        "training_max": 51960000000.0,
+        "training_missing": 0,
+        "training_constant": false,
+        "reason": "Flow statistic; retain constants to keep grouping feature contract fixed; scaler uses unit scale for zero variance"
+      },
+      "protocol": {
+        "action": "one_hot",
+        "kind": "categorical",
+        "training_counts": {
+          "6": 5207199,
+          "17": 1342210,
+          "0": 74338
+        },
+        "training_constant": false,
+        "reason": "Nominal category; integer magnitudes would be misleading"
+      },
+      "dst_port": {
+        "action": "exclude",
+        "reason": "Reserve as metadata: potential service/attack-schedule shortcut; assess only in a later training-only ablation"
+      },
+      "label": {
+        "action": "target_only",
+        "reason": "Never used as predictor"
+      }
+    }
+  },
+  "split": {
+    "method": "rounded_predictor_group_stratified",
+    "seed": 42,
+    "requested_group_proportions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "small_strata": [
+      {
+        "class": "FTP-BruteForce",
+        "groups": 2
+      }
+    ],
+    "mixed_label_groups": 47784,
+    "overlap_quarantine_rows": 0,
+    "class_counts": [
+      {
+        "split": "test",
+        "class": "Benign",
+        "binary": 0,
+        "rows": 1050117
+      },
+      {
+        "split": "test",
+        "class": "Bot",
+        "binary": 1,
+        "rows": 49755
+      },
+      {
+        "split": "test",
+        "class": "Brute Force -Web",
+        "binary": 1,
+        "rows": 90
+      },
+      {
+        "split": "test",
+        "class": "Brute Force -XSS",
+        "binary": 1,
+        "rows": 35
+      },
+      {
+        "split": "test",
+        "class": "DDOS attack-HOIC",
+        "binary": 1,
+        "rows": 101268
+      },
+      {
+        "split": "test",
+        "class": "DDOS attack-LOIC-UDP",
+        "binary": 1,
+        "rows": 260
+      },
+      {
+        "split": "test",
+        "class": "DDoS attacks-LOIC-HTTP",
+        "binary": 1,
+        "rows": 86432
+      },
+      {
+        "split": "test",
+        "class": "DoS attacks-GoldenEye",
+        "binary": 1,
+        "rows": 6227
+      },
+      {
+        "split": "test",
+        "class": "DoS attacks-Hulk",
+        "binary": 1,
+        "rows": 68980
+      },
+      {
+        "split": "test",
+        "class": "DoS attacks-SlowHTTPTest",
+        "binary": 1,
+        "rows": 5875
+      },
+      {
+        "split": "test",
+        "class": "DoS attacks-Slowloris",
+        "binary": 1,
+        "rows": 1518
+      },
+      {
+        "split": "test",
+        "class": "FTP-BruteForce",
+        "binary": 1,
+        "rows": 6101
+      },
+      {
+        "split": "test",
+        "class": "Infiltration",
+        "binary": 1,
+        "rows": 23311
+      },
+      {
+        "split": "test",
+        "class": "SQL Injection",
+        "binary": 1,
+        "rows": 12
+      },
+      {
+        "split": "test",
+        "class": "SSH-Bruteforce",
+        "binary": 1,
+        "rows": 24041
+      },
+      {
+        "split": "train",
+        "class": "Benign",
+        "binary": 0,
+        "rows": 4797973
+      },
+      {
+        "split": "train",
+        "class": "Bot",
+        "binary": 1,
+        "rows": 191133
+      },
+      {
+        "split": "train",
+        "class": "Brute Force -Web",
+        "binary": 1,
+        "rows": 419
+      },
+      {
+        "split": "train",
+        "class": "Brute Force -XSS",
+        "binary": 1,
+        "rows": 160
+      },
+      {
+        "split": "train",
+        "class": "DDOS attack-HOIC",
+        "binary": 1,
+        "rows": 478452
+      },
+      {
+        "split": "train",
+        "class": "DDOS attack-LOIC-UDP",
+        "binary": 1,
+        "rows": 1211
+      },
+      {
+        "split": "train",
+        "class": "DDoS attacks-LOIC-HTTP",
+        "binary": 1,
+        "rows": 403343
+      },
+      {
+        "split": "train",
+        "class": "DoS attacks-GoldenEye",
+        "binary": 1,
+        "rows": 29055
+      },
+      {
+        "split": "train",
+        "class": "DoS attacks-Hulk",
+        "binary": 1,
+        "rows": 322957
+      },
+      {
+        "split": "train",
+        "class": "DoS attacks-SlowHTTPTest",
+        "binary": 1,
+        "rows": 66581
+      },
+      {
+        "split": "train",
+        "class": "DoS attacks-Slowloris",
+        "binary": 1,
+        "rows": 7872
+      },
+      {
+        "split": "train",
+        "class": "FTP-BruteForce",
+        "binary": 1,
+        "rows": 93864
+      },
+      {
+        "split": "train",
+        "class": "Infiltration",
+        "binary": 1,
+        "rows": 115059
+      },
+      {
+        "split": "train",
+        "class": "SQL Injection",
+        "binary": 1,
+        "rows": 59
+      },
+      {
+        "split": "train",
+        "class": "SSH-Bruteforce",
+        "binary": 1,
+        "rows": 115609
+      },
+      {
+        "split": "validation",
+        "class": "Benign",
+        "binary": 0,
+        "rows": 1028823
+      },
+      {
+        "split": "validation",
+        "class": "Bot",
+        "binary": 1,
+        "rows": 45303
+      },
+      {
+        "split": "validation",
+        "class": "Brute Force -Web",
+        "binary": 1,
+        "rows": 102
+      },
+      {
+        "split": "validation",
+        "class": "Brute Force -XSS",
+        "binary": 1,
+        "rows": 35
+      },
+      {
+        "split": "validation",
+        "class": "DDOS attack-HOIC",
+        "binary": 1,
+        "rows": 106292
+      },
+      {
+        "split": "validation",
+        "class": "DDOS attack-LOIC-UDP",
+        "binary": 1,
+        "rows": 259
+      },
+      {
+        "split": "validation",
+        "class": "DDoS attacks-LOIC-HTTP",
+        "binary": 1,
+        "rows": 86416
+      },
+      {
+        "split": "validation",
+        "class": "DoS attacks-GoldenEye",
+        "binary": 1,
+        "rows": 6226
+      },
+      {
+        "split": "validation",
+        "class": "DoS attacks-Hulk",
+        "binary": 1,
+        "rows": 69975
+      },
+      {
+        "split": "validation",
+        "class": "DoS attacks-SlowHTTPTest",
+        "binary": 1,
+        "rows": 67434
+      },
+      {
+        "split": "validation",
+        "class": "DoS attacks-Slowloris",
+        "binary": 1,
+        "rows": 1600
+      },
+      {
+        "split": "validation",
+        "class": "FTP-BruteForce",
+        "binary": 1,
+        "rows": 93395
+      },
+      {
+        "split": "validation",
+        "class": "Infiltration",
+        "binary": 1,
+        "rows": 23564
+      },
+      {
+        "split": "validation",
+        "class": "SQL Injection",
+        "binary": 1,
+        "rows": 16
+      },
+      {
+        "split": "validation",
+        "class": "SSH-Bruteforce",
+        "binary": 1,
+        "rows": 47939
+      }
+    ],
+    "split_rows": {
+      "test": 1424022,
+      "train": 6623747,
+      "validation": 1577379
+    },
+    "cross_split_groups": 0,
+    "record_ids_unique": true,
+    "source_distribution": [
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/Bot.csv",
+        "rows": 161678
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+        "rows": 310
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+        "rows": 127
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+        "rows": 352620
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+        "rows": 854
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+        "rows": 337659
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+        "rows": 21247
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+        "rows": 236180
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+        "rows": 56403
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+        "rows": 5445
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+        "rows": 77853
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/Infilteration.csv",
+        "rows": 82683
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/SQL Injection.csv",
+        "rows": 45
+      },
+      {
+        "split": "test",
+        "source": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+        "rows": 90918
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/Bot.csv",
+        "rows": 701495
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+        "rows": 1429
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+        "rows": 492
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+        "rows": 1626771
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+        "rows": 4068
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+        "rows": 1552078
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+        "rows": 97698
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+        "rows": 1089393
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+        "rows": 296377
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+        "rows": 25804
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+        "rows": 421598
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/Infilteration.csv",
+        "rows": 385095
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/SQL Injection.csv",
+        "rows": 186
+      },
+      {
+        "split": "train",
+        "source": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+        "rows": 421263
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/Bot.csv",
+        "rows": 154730
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+        "rows": 334
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+        "rows": 115
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+        "rows": 352609
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+        "rows": 862
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+        "rows": 332618
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+        "rows": 20977
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+        "rows": 234281
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+        "rows": 116851
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+        "rows": 5505
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+        "rows": 163259
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/Infilteration.csv",
+        "rows": 81445
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/SQL Injection.csv",
+        "rows": 55
+      },
+      {
+        "split": "validation",
+        "source": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+        "rows": 113738
+      }
+    ]
+  },
+  "label_mapping": {
+    "Benign": {
+      "binary": 0,
+      "binary_name": "benign",
+      "multiclass": "Benign",
+      "multiclass_id": 0
+    },
+    "Bot": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Bot",
+      "multiclass_id": 1
+    },
+    "Brute Force -Web": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Brute Force -Web",
+      "multiclass_id": 2
+    },
+    "Brute Force -XSS": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Brute Force -XSS",
+      "multiclass_id": 3
+    },
+    "DDOS attack-HOIC": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DDOS attack-HOIC",
+      "multiclass_id": 4
+    },
+    "DDOS attack-LOIC-UDP": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DDOS attack-LOIC-UDP",
+      "multiclass_id": 5
+    },
+    "DDoS attacks-LOIC-HTTP": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DDoS attacks-LOIC-HTTP",
+      "multiclass_id": 6
+    },
+    "DoS attacks-GoldenEye": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS attacks-GoldenEye",
+      "multiclass_id": 7
+    },
+    "DoS attacks-Hulk": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS attacks-Hulk",
+      "multiclass_id": 8
+    },
+    "DoS attacks-SlowHTTPTest": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS attacks-SlowHTTPTest",
+      "multiclass_id": 9
+    },
+    "DoS attacks-Slowloris": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "DoS attacks-Slowloris",
+      "multiclass_id": 10
+    },
+    "FTP-BruteForce": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "FTP-BruteForce",
+      "multiclass_id": 11
+    },
+    "Infilteration": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "Infiltration",
+      "multiclass_id": 12
+    },
+    "SQL Injection": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "SQL Injection",
+      "multiclass_id": 13
+    },
+    "SSH-Bruteforce": {
+      "binary": 1,
+      "binary_name": "malicious",
+      "multiclass": "SSH-Bruteforce",
+      "multiclass_id": 14
+    }
+  },
+  "artifacts": {
+    "test": {
+      "path": "data/processed/cse_cic_ids2018/test.parquet",
+      "rows": 1424022,
+      "bytes": 154539498,
+      "sha256": "e7315dd37d4801e5f618bd11eb6690665ab8dd95f48aa469ee4401f32f09932a"
+    },
+    "train": {
+      "path": "data/processed/cse_cic_ids2018/train.parquet",
+      "rows": 6623747,
+      "bytes": 693610522,
+      "sha256": "806e9b048dd1ed6616d36362f27342daaa12e840a8668cb5a9beb4f3d5cc7975"
+    },
+    "validation": {
+      "path": "data/processed/cse_cic_ids2018/validation.parquet",
+      "rows": 1577379,
+      "bytes": 155770080,
+      "sha256": "718f758f03dc8aeef5f5f0896859354bc706f726a182609c441f3b996f2cdc4e"
+    }
+  },
+  "transformations": {
+    "supervised": {
+      "path": "artifacts/preprocessing/cse_cic_ids2018/supervised.joblib",
+      "sha256": "61951f5657da333674907038a4d865bf549e25654928467fc89c9979a6036f77",
+      "fit_split": "train",
+      "fit_rows": 6623747,
+      "benign_only": false,
+      "numeric_means": {
+        "flow_duration": 11398857.53238707,
+        "tot_fwd_pkts": 36.225732051662,
+        "tot_bwd_pkts": 6.028631528347928,
+        "totlen_fwd_pkts": 1399.310978212181,
+        "totlen_bwd_pkts": 4602.136045806097,
+        "fwd_pkt_len_max": 219.23940965740388,
+        "fwd_pkt_len_min": 8.879099246997205,
+        "fwd_pkt_len_mean": 52.596650796372444,
+        "fwd_pkt_len_std": 82.5650290795145,
+        "bwd_pkt_len_max": 332.08294459314345,
+        "bwd_pkt_len_min": 20.51674512930521,
+        "bwd_pkt_len_mean": 106.64619839137453,
+        "bwd_pkt_len_std": 132.09606669749374,
+        "flow_byts_s": 204965.93532418454,
+        "flow_pkts_s": 56818.07155657801,
+        "flow_iat_mean": 4192190.5736442627,
+        "flow_iat_std": 1141007.9636375553,
+        "flow_iat_max": 7105837.573726732,
+        "flow_iat_min": 3814176.4301460246,
+        "fwd_iat_tot": 11079845.709555887,
+        "fwd_iat_mean": 4455519.774294107,
+        "fwd_iat_std": 1202227.446010913,
+        "fwd_iat_max": 6875615.913364557,
+        "fwd_iat_min": 3906735.2209317125,
+        "bwd_iat_tot": 6134066.540604132,
+        "bwd_iat_mean": 614754.2598527647,
+        "bwd_iat_std": 705816.3042167514,
+        "bwd_iat_max": 2039538.7429605932,
+        "bwd_iat_min": 164742.0917285941,
+        "fwd_psh_flags": 0.03036951743476917,
+        "bwd_psh_flags": 0.0,
+        "fwd_urg_flags": 0.00027446700485389916,
+        "bwd_urg_flags": 0.0,
+        "fwd_header_len": 363.5858634093361,
+        "bwd_header_len": 129.63188781214018,
+        "fwd_pkts_s": 36618.244966051614,
+        "bwd_pkts_s": 19935.25349863876,
+        "pkt_len_min": 8.775002879789943,
+        "pkt_len_max": 395.5517155169121,
+        "pkt_len_mean": 75.98448788737504,
+        "pkt_len_std": 126.04587888684193,
+        "pkt_len_var": 42437.40272756667,
+        "fin_flag_cnt": 0.004131951295845086,
+        "syn_flag_cnt": 0.03036951743476917,
+        "rst_flag_cnt": 0.18216033915546592,
+        "psh_flag_cnt": 0.3965249578524059,
+        "ack_flag_cnt": 0.38673744634268187,
+        "urg_flag_cnt": 0.04002960861880745,
+        "cwe_flag_count": 0.00027446700485389916,
+        "ece_flag_cnt": 0.1821595842957166,
+        "down_up_ratio": 0.45887531634284945,
+        "pkt_size_avg": 87.01778509417885,
+        "fwd_seg_size_avg": 52.596650796372444,
+        "bwd_seg_size_avg": 106.64619839137481,
+        "fwd_byts_b_avg": 0.0,
+        "fwd_pkts_b_avg": 0.0,
+        "fwd_blk_rate_avg": 0.0,
+        "bwd_byts_b_avg": 0.0,
+        "bwd_pkts_b_avg": 0.0,
+        "bwd_blk_rate_avg": 0.0,
+        "subflow_fwd_pkts": 36.225732051662,
+        "subflow_fwd_byts": 1399.310978212181,
+        "subflow_bwd_pkts": 6.028631528347928,
+        "subflow_bwd_byts": 4602.120992392976,
+        "init_fwd_win_byts": 14421.787489588933,
+        "init_bwd_win_byts": 15080.534257718562,
+        "fwd_act_data_pkts": 32.705343365318754,
+        "fwd_seg_size_min": 19.409497373616475,
+        "active_mean": 86171.82015146717,
+        "active_std": 40057.38238327538,
+        "active_max": 137636.1826574898,
+        "active_min": 61031.4818328659,
+        "idle_mean": 5135683.099251698,
+        "idle_std": 277522.1281235293,
+        "idle_max": 5606415.708988734,
+        "idle_min": 4789264.275835414
+      },
+      "numeric_scaler_mean": [
+        11398857.532387065,
+        36.22573205166199,
+        6.028631528347928,
+        1399.3109782121805,
+        4602.1360458061035,
+        219.23940965740388,
+        8.879099246997205,
+        52.59665079637245,
+        82.56502907951456,
+        332.0829445931433,
+        20.516745129305228,
+        106.6461983913745,
+        132.0960666974937,
+        204965.93532418436,
+        56818.07155657796,
+        4192190.573644261,
+        1141007.9636375555,
+        7105837.573726733,
+        3814176.430146024,
+        11079845.709555881,
+        4455519.774294107,
+        1202227.4460109132,
+        6875615.913364557,
+        3906735.2209317125,
+        6134066.540604132,
+        614754.259852765,
+        705816.3042167516,
+        2039538.742960593,
+        164742.09172859413,
+        0.03036951743476917,
+        0.0,
+        0.0002744670048538992,
+        0.0,
+        363.5858634093362,
+        129.63188781214018,
+        36618.24496605162,
+        19935.253498638747,
+        8.775002879789934,
+        395.55171551691194,
+        75.98448788737497,
+        126.04587888684189,
+        42437.40272756666,
+        0.004131951295845085,
+        0.03036951743476917,
+        0.18216033915546587,
+        0.39652495785240577,
+        0.3867374463426819,
+        0.04002960861880745,
+        0.0002744670048538992,
+        0.1821595842957166,
+        0.45887531634284945,
+        87.01778509417882,
+        52.59665079637245,
+        106.64619839137481,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        36.22573205166199,
+        1399.3109782121805,
+        6.028631528347928,
+        4602.120992392971,
+        14421.787489588927,
+        15080.534257718551,
+        32.705343365318775,
+        19.409497373616457,
+        86171.8201514672,
+        40057.38238327543,
+        137636.18265748973,
+        61031.48183286591,
+        5135683.099251697,
+        277522.1281235294,
+        5606415.708988734,
+        4789264.27583541
+      ],
+      "numeric_scaler_scale": [
+        29163788.690523725,
+        1993.8025848401523,
+        167.86098618207407,
+        67404.48852754658,
+        240425.23983806255,
+        331.32699938351175,
+        23.7826177517704,
+        67.59117545443273,
+        133.37168979949445,
+        473.53852184266304,
+        46.66731679248418,
+        159.4647462657052,
+        197.52474972791163,
+        3272790.9893122795,
+        284648.75286970974,
+        15424106.054478869,
+        340603702.6025563,
+        708093377.8325849,
+        15417844.139362091,
+        29085909.238037612,
+        15582023.867218161,
+        340606386.6213655,
+        708091477.9635117,
+        15587726.058484323,
+        23285020.524842106,
+        3435202.185672055,
+        3037416.4738022406,
+        8907002.358277196,
+        2810558.976019619,
+        0.17160189347891366,
+        1.0,
+        0.016564772039395704,
+        1.0,
+        16052.88167477795,
+        3342.94393216771,
+        204953.54940351634,
+        115896.82698078864,
+        22.672872233552585,
+        505.7380589862271,
+        103.95778215660833,
+        162.9412137640243,
+        99456.11863612452,
+        0.0641473169690974,
+        0.17160189347891366,
+        0.38597661845535625,
+        0.48917575129247154,
+        0.4870026631744666,
+        0.19602866895592722,
+        0.016564772039395704,
+        0.38597599685074746,
+        0.7194227162392545,
+        109.2372914724005,
+        67.59117545443273,
+        159.46474626570733,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1993.8025848401523,
+        67404.48852754658,
+        167.86098618207407,
+        240406.18213810385,
+        18009.354517808504,
+        17487.84669509686,
+        1992.8359327302899,
+        7.875650153374847,
+        1438339.7733590242,
+        817796.8382052295,
+        1895430.0369469128,
+        1241695.0170953334,
+        283635620.64507556,
+        182253479.3349167,
+        708064261.3378552,
+        26786568.943615828
+      ],
+      "all_missing_training_features": [],
+      "categories": {
+        "protocol": [
+          "0",
+          "17",
+          "6"
+        ]
+      },
+      "output_columns": [
+        "flow_duration",
+        "tot_fwd_pkts",
+        "tot_bwd_pkts",
+        "totlen_fwd_pkts",
+        "totlen_bwd_pkts",
+        "fwd_pkt_len_max",
+        "fwd_pkt_len_min",
+        "fwd_pkt_len_mean",
+        "fwd_pkt_len_std",
+        "bwd_pkt_len_max",
+        "bwd_pkt_len_min",
+        "bwd_pkt_len_mean",
+        "bwd_pkt_len_std",
+        "flow_byts_s",
+        "flow_pkts_s",
+        "flow_iat_mean",
+        "flow_iat_std",
+        "flow_iat_max",
+        "flow_iat_min",
+        "fwd_iat_tot",
+        "fwd_iat_mean",
+        "fwd_iat_std",
+        "fwd_iat_max",
+        "fwd_iat_min",
+        "bwd_iat_tot",
+        "bwd_iat_mean",
+        "bwd_iat_std",
+        "bwd_iat_max",
+        "bwd_iat_min",
+        "fwd_psh_flags",
+        "bwd_psh_flags",
+        "fwd_urg_flags",
+        "bwd_urg_flags",
+        "fwd_header_len",
+        "bwd_header_len",
+        "fwd_pkts_s",
+        "bwd_pkts_s",
+        "pkt_len_min",
+        "pkt_len_max",
+        "pkt_len_mean",
+        "pkt_len_std",
+        "pkt_len_var",
+        "fin_flag_cnt",
+        "syn_flag_cnt",
+        "rst_flag_cnt",
+        "psh_flag_cnt",
+        "ack_flag_cnt",
+        "urg_flag_cnt",
+        "cwe_flag_count",
+        "ece_flag_cnt",
+        "down_up_ratio",
+        "pkt_size_avg",
+        "fwd_seg_size_avg",
+        "bwd_seg_size_avg",
+        "fwd_byts_b_avg",
+        "fwd_pkts_b_avg",
+        "fwd_blk_rate_avg",
+        "bwd_byts_b_avg",
+        "bwd_pkts_b_avg",
+        "bwd_blk_rate_avg",
+        "subflow_fwd_pkts",
+        "subflow_fwd_byts",
+        "subflow_bwd_pkts",
+        "subflow_bwd_byts",
+        "init_fwd_win_byts",
+        "init_bwd_win_byts",
+        "fwd_act_data_pkts",
+        "fwd_seg_size_min",
+        "active_mean",
+        "active_std",
+        "active_max",
+        "active_min",
+        "idle_mean",
+        "idle_std",
+        "idle_max",
+        "idle_min",
+        "protocol_0",
+        "protocol_17",
+        "protocol_6"
+      ],
+      "full_transform_checked_rows": {
+        "train": 6623747,
+        "validation": 1577379,
+        "test": 1424022
+      },
+      "unknown_categories_by_split": {
+        "train:protocol": 0,
+        "validation:protocol": 0,
+        "test:protocol": 0
+      }
+    },
+    "autoencoder": {
+      "path": "artifacts/preprocessing/cse_cic_ids2018/autoencoder.joblib",
+      "sha256": "ec60e84fd5e9f75ba4ceeeac56ee3c391f9f78ef0b381affc5f9afc9eeede51d",
+      "fit_split": "train",
+      "fit_rows": 4174617,
+      "benign_only": true,
+      "numeric_means": {
+        "flow_duration": 16342995.355362382,
+        "tot_fwd_pkts": 6.803551080254787,
+        "tot_bwd_pkts": 8.515400334928929,
+        "totlen_fwd_pkts": 575.2645473824306,
+        "totlen_bwd_pkts": 7115.786475741367,
+        "fwd_pkt_len_max": 309.8291601361275,
+        "fwd_pkt_len_min": 11.011044126922302,
+        "fwd_pkt_len_mean": 71.33670816254305,
+        "fwd_pkt_len_std": 115.70512983429047,
+        "bwd_pkt_len_max": 413.77286419329005,
+        "bwd_pkt_len_min": 26.824313703508608,
+        "bwd_pkt_len_mean": 137.9653471223939,
+        "bwd_pkt_len_std": 160.3156975546078,
+        "flow_byts_s": 183656.22856446583,
+        "flow_pkts_s": 11409.289618272749,
+        "flow_iat_mean": 5473528.148794876,
+        "flow_iat_std": 1686875.076377968,
+        "flow_iat_max": 9839299.029971633,
+        "flow_iat_min": 4934823.893008902,
+        "fwd_iat_tot": 15929855.14658882,
+        "fwd_iat_mean": 5850221.1252327915,
+        "fwd_iat_std": 1839527.266040902,
+        "fwd_iat_max": 9553935.919469202,
+        "fwd_iat_min": 5018771.085492558,
+        "bwd_iat_tot": 9226506.32581983,
+        "bwd_iat_mean": 825914.8993806102,
+        "bwd_iat_std": 1004634.4010090405,
+        "bwd_iat_max": 2935557.6885242406,
+        "bwd_iat_min": 185794.4099916232,
+        "fwd_psh_flags": 0.039550215025713736,
+        "bwd_psh_flags": 0.0,
+        "fwd_urg_flags": 0.0001176155800639915,
+        "bwd_urg_flags": 0.0,
+        "fwd_header_len": 144.2010359273677,
+        "bwd_header_len": 179.36765839836326,
+        "fwd_pkts_s": 9480.9847472398,
+        "bwd_pkts_s": 1913.898534871488,
+        "pkt_len_min": 10.875703567536855,
+        "pkt_len_max": 508.6134878960154,
+        "pkt_len_mean": 100.19157543664475,
+        "pkt_len_std": 160.94873719217867,
+        "pkt_len_var": 55566.05396487429,
+        "fin_flag_cnt": 0.0026419190071807785,
+        "syn_flag_cnt": 0.039550215025713736,
+        "rst_flag_cnt": 0.1821757540871414,
+        "psh_flag_cnt": 0.44083157808249235,
+        "ack_flag_cnt": 0.2921520704773636,
+        "urg_flag_cnt": 0.03333503408815707,
+        "cwe_flag_count": 0.0001176155800639915,
+        "ece_flag_cnt": 0.18217431682954388,
+        "down_up_ratio": 0.4512531329221339,
+        "pkt_size_avg": 113.73616193870541,
+        "fwd_seg_size_avg": 71.33670816254305,
+        "bwd_seg_size_avg": 137.96534712239438,
+        "fwd_byts_b_avg": 0.0,
+        "fwd_pkts_b_avg": 0.0,
+        "fwd_blk_rate_avg": 0.0,
+        "bwd_byts_b_avg": 0.0,
+        "bwd_pkts_b_avg": 0.0,
+        "bwd_blk_rate_avg": 0.0,
+        "subflow_fwd_pkts": 6.803551080254787,
+        "subflow_fwd_byts": 575.2645473824306,
+        "subflow_bwd_pkts": 8.515400334928929,
+        "subflow_bwd_byts": 7115.762590915526,
+        "init_fwd_win_byts": 14471.631007655747,
+        "init_bwd_win_byts": 20345.794671639847,
+        "fwd_act_data_pkts": 2.37042320289502,
+        "fwd_seg_size_min": 17.72311759378166,
+        "active_mean": 122396.19241909211,
+        "active_std": 58188.978161521416,
+        "active_max": 199231.84887643586,
+        "active_min": 86181.3732498095,
+        "idle_mean": 6852840.442886167,
+        "idle_std": 416712.81577631994,
+        "idle_max": 7570598.866700586,
+        "idle_min": 6323374.551317163
+      },
+      "numeric_scaler_mean": [
+        16342995.35536238,
+        6.803551080254787,
+        8.515400334928929,
+        575.2645473824306,
+        7115.786475741367,
+        309.8291601361276,
+        11.011044126922306,
+        71.336708162543,
+        115.70512983429047,
+        413.77286419329005,
+        26.824313703508608,
+        137.96534712239404,
+        160.31569755460777,
+        183656.2285644656,
+        11409.289618272744,
+        5473528.148794877,
+        1686875.076377968,
+        9839299.029971635,
+        4934823.893008906,
+        15929855.14658882,
+        5850221.12523279,
+        1839527.2660409024,
+        9553935.91946921,
+        5018771.085492555,
+        9226506.32581983,
+        825914.8993806104,
+        1004634.4010090405,
+        2935557.6885242416,
+        185794.40999162325,
+        0.039550215025713736,
+        0.0,
+        0.0001176155800639915,
+        0.0,
+        144.20103592736768,
+        179.3676583983632,
+        9480.984747239787,
+        1913.898534871488,
+        10.875703567536855,
+        508.6134878960152,
+        100.19157543664474,
+        160.94873719217867,
+        55566.05396487429,
+        0.002641919007180778,
+        0.039550215025713736,
+        0.18217575408714146,
+        0.44083157808249235,
+        0.2921520704773636,
+        0.033335034088157085,
+        0.0001176155800639915,
+        0.18217431682954388,
+        0.4512531329221339,
+        113.73616193870541,
+        71.336708162543,
+        137.96534712239435,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.803551080254787,
+        575.2645473824306,
+        8.515400334928929,
+        7115.762590915526,
+        14471.631007655753,
+        20345.794671639833,
+        2.3704232028950205,
+        17.72311759378166,
+        122396.19241909213,
+        58188.978161521416,
+        199231.84887643586,
+        86181.37324980948,
+        6852840.442886166,
+        416712.81577631994,
+        7570598.866700586,
+        6323374.551317164
+      ],
+      "numeric_scaler_scale": [
+        34623937.137692414,
+        82.6592808554177,
+        211.313602286749,
+        26821.48300824927,
+        302766.6922390388,
+        372.3811470133358,
+        27.226353963622962,
+        73.87334206880784,
+        151.69380763111008,
+        505.7917266877005,
+        53.29076484570059,
+        179.92678398041903,
+        204.11872627350536,
+        3306733.005656633,
+        114225.53315677246,
+        18362610.017841347,
+        429030718.6808232,
+        891898783.3344955,
+        18405596.676176507,
+        34558460.95999916,
+        18405467.11172527,
+        429036067.8816159,
+        891896790.203999,
+        18469592.09019941,
+        28198133.090644676,
+        3374195.022731136,
+        3585067.818813101,
+        10487427.071813116,
+        2654640.965884986,
+        0.19489996284538783,
+        1.0,
+        0.010844433901283998,
+        1.0,
+        2384.2596723909287,
+        4208.127629418291,
+        108402.10901948682,
+        24111.946471682917,
+        25.789502987068182,
+        537.6901738032711,
+        117.06495235179689,
+        172.2253116183394,
+        118600.43491431509,
+        0.05133165954009548,
+        0.19489996284538783,
+        0.3859893116524378,
+        0.49648675495706013,
+        0.45475184242964106,
+        0.17950991502003014,
+        0.010844433901283998,
+        0.38598812820763406,
+        0.8020220923125713,
+        120.7714312932029,
+        73.87334206880784,
+        179.92678398042202,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        82.6592808554177,
+        26821.48300824927,
+        211.313602286749,
+        302742.68036990013,
+        18646.04280769108,
+        20332.264575244142,
+        22.024041872596914,
+        7.122515861049158,
+        1720238.608280828,
+        977433.5816397425,
+        2266988.457593672,
+        1489114.7984387402,
+        357201357.54041237,
+        229571166.53260016,
+        891867557.0555228,
+        32970029.36095663
+      ],
+      "all_missing_training_features": [],
+      "categories": {
+        "protocol": [
+          "0",
+          "17",
+          "6"
+        ]
+      },
+      "output_columns": [
+        "flow_duration",
+        "tot_fwd_pkts",
+        "tot_bwd_pkts",
+        "totlen_fwd_pkts",
+        "totlen_bwd_pkts",
+        "fwd_pkt_len_max",
+        "fwd_pkt_len_min",
+        "fwd_pkt_len_mean",
+        "fwd_pkt_len_std",
+        "bwd_pkt_len_max",
+        "bwd_pkt_len_min",
+        "bwd_pkt_len_mean",
+        "bwd_pkt_len_std",
+        "flow_byts_s",
+        "flow_pkts_s",
+        "flow_iat_mean",
+        "flow_iat_std",
+        "flow_iat_max",
+        "flow_iat_min",
+        "fwd_iat_tot",
+        "fwd_iat_mean",
+        "fwd_iat_std",
+        "fwd_iat_max",
+        "fwd_iat_min",
+        "bwd_iat_tot",
+        "bwd_iat_mean",
+        "bwd_iat_std",
+        "bwd_iat_max",
+        "bwd_iat_min",
+        "fwd_psh_flags",
+        "bwd_psh_flags",
+        "fwd_urg_flags",
+        "bwd_urg_flags",
+        "fwd_header_len",
+        "bwd_header_len",
+        "fwd_pkts_s",
+        "bwd_pkts_s",
+        "pkt_len_min",
+        "pkt_len_max",
+        "pkt_len_mean",
+        "pkt_len_std",
+        "pkt_len_var",
+        "fin_flag_cnt",
+        "syn_flag_cnt",
+        "rst_flag_cnt",
+        "psh_flag_cnt",
+        "ack_flag_cnt",
+        "urg_flag_cnt",
+        "cwe_flag_count",
+        "ece_flag_cnt",
+        "down_up_ratio",
+        "pkt_size_avg",
+        "fwd_seg_size_avg",
+        "bwd_seg_size_avg",
+        "fwd_byts_b_avg",
+        "fwd_pkts_b_avg",
+        "fwd_blk_rate_avg",
+        "bwd_byts_b_avg",
+        "bwd_pkts_b_avg",
+        "bwd_blk_rate_avg",
+        "subflow_fwd_pkts",
+        "subflow_fwd_byts",
+        "subflow_bwd_pkts",
+        "subflow_bwd_byts",
+        "init_fwd_win_byts",
+        "init_bwd_win_byts",
+        "fwd_act_data_pkts",
+        "fwd_seg_size_min",
+        "active_mean",
+        "active_std",
+        "active_max",
+        "active_min",
+        "idle_mean",
+        "idle_std",
+        "idle_max",
+        "idle_min",
+        "protocol_0",
+        "protocol_17",
+        "protocol_6"
+      ],
+      "full_transform_checked_rows": {
+        "train": 6623747,
+        "validation": 1577379,
+        "test": 1424022
+      },
+      "unknown_categories_by_split": {
+        "train:protocol": 0,
+        "validation:protocol": 0,
+        "test:protocol": 0
+      }
+    }
+  },
+  "anomaly": {
+    "selection": "target_binary == 0 AND group_has_attack == 0",
+    "normal_rows": {
+      "train": 4174617,
+      "validation": 895995,
+      "test": 921777
+    },
+    "mixed_test": "data/processed/cse_cic_ids2018/test.parquet",
+    "holdout_status": "proposed protocol only; current supervised splits are known-class evaluation",
+    "proposed_holdout": "Bot"
+  },
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "pyarrow": "26.0.0",
+    "duckdb": "1.5.6",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

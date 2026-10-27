@@ -1,0 +1,62 @@
+{
+  "Normal": {
+    "binary": 0,
+    "binary_name": "benign",
+    "multiclass": "Normal",
+    "multiclass_id": 6
+  },
+  "Analysis": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Analysis",
+    "multiclass_id": 0
+  },
+  "Backdoor": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Backdoor",
+    "multiclass_id": 1
+  },
+  "DoS": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "DoS",
+    "multiclass_id": 2
+  },
+  "Exploits": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Exploits",
+    "multiclass_id": 3
+  },
+  "Fuzzers": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Fuzzers",
+    "multiclass_id": 4
+  },
+  "Generic": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Generic",
+    "multiclass_id": 5
+  },
+  "Reconnaissance": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Reconnaissance",
+    "multiclass_id": 7
+  },
+  "Shellcode": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Shellcode",
+    "multiclass_id": 8
+  },
+  "Worms": {
+    "binary": 1,
+    "binary_name": "malicious",
+    "multiclass": "Worms",
+    "multiclass_id": 9
+  }
+}

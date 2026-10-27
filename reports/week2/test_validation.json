@@ -1,0 +1,8 @@
+{
+  "tests": "19",
+  "failures": "0",
+  "errors": "0",
+  "skipped": "0",
+  "time": "5.852",
+  "command": ".venv/Scripts/python.exe -m pytest -q"
+}

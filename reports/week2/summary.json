@@ -1,0 +1,69 @@
+{
+  "cicids2017": {
+    "rows": 2830743,
+    "quality_cells": {
+      "missing": 1358,
+      "conversion_failures": 0,
+      "positive_infinity": 4376,
+      "negative_infinity": 0,
+      "negative": 2446321
+    },
+    "splits": {
+      "test": 419376,
+      "train": 1981489,
+      "validation": 429878
+    },
+    "anomaly_normal_rows": {
+      "train": 1595305,
+      "validation": 343464,
+      "test": 333088
+    },
+    "supervised_output_features": 76,
+    "autoencoder_output_features": 76
+  },
+  "cse_cic_ids2018": {
+    "rows": 9625148,
+    "quality_cells": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 6801767
+    },
+    "splits": {
+      "test": 1424022,
+      "train": 6623747,
+      "validation": 1577379
+    },
+    "anomaly_normal_rows": {
+      "train": 4174617,
+      "validation": 895995,
+      "test": 921777
+    },
+    "supervised_output_features": 79,
+    "autoencoder_output_features": 79
+  },
+  "unsw_nb15": {
+    "rows": 257673,
+    "quality_cells": {
+      "missing": 0,
+      "conversion_failures": 0,
+      "positive_infinity": 0,
+      "negative_infinity": 0,
+      "negative": 0
+    },
+    "splits": {
+      "quarantine_overlap": 51110,
+      "test": 82332,
+      "train": 99248,
+      "validation": 24983
+    },
+    "anomaly_normal_rows": {
+      "train": 41744,
+      "validation": 10372,
+      "test": 34748
+    },
+    "supervised_output_features": 185,
+    "autoencoder_output_features": 56
+  }
+}

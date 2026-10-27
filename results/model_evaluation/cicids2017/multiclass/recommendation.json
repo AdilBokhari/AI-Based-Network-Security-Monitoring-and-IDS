@@ -1,0 +1,8 @@
+{
+  "family": "random_forest",
+  "weighting": "unweighted",
+  "configuration_id": 1,
+  "validation_macro_f1": 0.7786051311722489,
+  "criterion": "Highest validation macro-F1 across family/weighting winners; ties use declared order",
+  "test_used": false
+}
