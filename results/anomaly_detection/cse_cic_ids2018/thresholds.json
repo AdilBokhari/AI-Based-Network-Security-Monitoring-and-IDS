@@ -1,0 +1,137 @@
+{
+  "thresholds": [
+    {
+      "method": "percentile_95",
+      "value": 0.0616604140099785,
+      "percentile": 95,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 1028823,
+      "observed_benign_validation_fpr": 0.050000826186817365,
+      "primary": false
+    },
+    {
+      "method": "percentile_97.5",
+      "value": 0.10770393583424197,
+      "percentile": 97.5,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 1028823,
+      "observed_benign_validation_fpr": 0.025000413093408683,
+      "primary": false
+    },
+    {
+      "method": "percentile_99",
+      "value": 0.20659109342036786,
+      "percentile": 99,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 1028823,
+      "observed_benign_validation_fpr": 0.010000748428058082,
+      "primary": true
+    },
+    {
+      "method": "mean_plus_3std",
+      "value": 3.3028752848754093,
+      "k": 3,
+      "mean": 0.019639949004378033,
+      "population_std": 1.0944117786236771,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 1028823,
+      "observed_benign_validation_fpr": 0.000276043595448391,
+      "primary": false
+    },
+    {
+      "method": "labeled_validation_max_anomaly_f1",
+      "value": 0.007562326622463966,
+      "validation_anomaly_f1": 0.7807951782473201,
+      "uses_attack_validation_labels": true,
+      "benign_calibration_rows": 1028823,
+      "observed_benign_validation_fpr": 0.22811309622743658,
+      "primary": false
+    }
+  ],
+  "primary": {
+    "method": "percentile_99",
+    "value": 0.20659109342036786,
+    "percentile": 99,
+    "uses_attack_validation_labels": false,
+    "benign_calibration_rows": 1028823,
+    "observed_benign_validation_fpr": 0.010000748428058082,
+    "primary": true
+  },
+  "frozen_before_test_scoring": true,
+  "calibration_split": "validation",
+  "primary_policy_predeclared": true,
+  "identity": {
+    "settings": {
+      "protocol": "week4-normal-only-v1",
+      "datasets": [
+        "unsw_nb15",
+        "cicids2017",
+        "cse_cic_ids2018"
+      ],
+      "seed": 42,
+      "cpu_threads": 2,
+      "device": "cpu",
+      "batch_size": 8192,
+      "inference_batch_size": 16384,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 1e-05,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "loss": "MSE",
+      "architectures": [
+        {
+          "id": "compact",
+          "hidden": [
+            48,
+            24
+          ],
+          "bottleneck": 8
+        },
+        {
+          "id": "wide",
+          "hidden": [
+            64,
+            32
+          ],
+          "bottleneck": 16
+        }
+      ],
+      "selection": "lowest benign validation MSE; declared order breaks exact ties",
+      "primary_threshold": "percentile_99",
+      "percentiles": [
+        95,
+        97.5,
+        99
+      ],
+      "statistical_k": 3,
+      "secondary_labeled_threshold": true,
+      "timing_repeats": 3,
+      "train_selection": "target_binary == 0 AND group_has_attack == 0",
+      "validation_normal_selection": "target_binary == 0 (all verified benign validation labels)",
+      "resampling": false
+    },
+    "manifest_sha256": "c18ea0a404f0b29bb916e054851ce662551f4f3b2904caabee11e5fbd907ad8d",
+    "split_hashes": {
+      "train": "806e9b048dd1ed6616d36362f27342daaa12e840a8668cb5a9beb4f3d5cc7975",
+      "validation": "718f758f03dc8aeef5f5f0896859354bc706f726a182609c441f3b996f2cdc4e",
+      "test": "e7315dd37d4801e5f618bd11eb6690665ab8dd95f48aa469ee4401f32f09932a"
+    },
+    "preprocessing": {
+      "path": "artifacts/preprocessing/cse_cic_ids2018/autoencoder.joblib",
+      "sha256": "ec60e84fd5e9f75ba4ceeeac56ee3c391f9f78ef0b381affc5f9afc9eeede51d",
+      "fit_rows": 4174617,
+      "scaled": true
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0",
+      "pyarrow": "26.0.0",
+      "matplotlib": "3.11.2",
+      "torch": "2.9.1+cpu"
+    }
+  }
+}

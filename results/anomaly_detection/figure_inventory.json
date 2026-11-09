@@ -1,0 +1,263 @@
+[
+  {
+    "figure": 1,
+    "path": "tmp/week4_figures/01.png",
+    "panel_titles": [
+      "UNSW-NB15: unchanged natural split distributions"
+    ],
+    "sha256": "c7bf345fa647a497fd7cad72a71f8214450a2de5da2f423b7345524e94e9059f"
+  },
+  {
+    "figure": 2,
+    "path": "tmp/week4_figures/02.png",
+    "panel_titles": [
+      "CICIDS2017: unchanged natural split distributions"
+    ],
+    "sha256": "091c380b15c12942b18293919cab0215dc8a2fc087857c9c1b4daeeecf834f66"
+  },
+  {
+    "figure": 3,
+    "path": "tmp/week4_figures/03.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: unchanged natural split distributions"
+    ],
+    "sha256": "1bd13c7702da0c301fd34c32d96fa47735a2fae38449be6f8d5ec382c7ffdc09"
+  },
+  {
+    "figure": 4,
+    "path": "tmp/week4_figures/04.png",
+    "panel_titles": [
+      "UNSW-NB15: full normal-only training histories"
+    ],
+    "sha256": "849d1b7f7ecd613a327e824b2bed67117125c6cea023b19a51b18ff95354ef34"
+  },
+  {
+    "figure": 5,
+    "path": "tmp/week4_figures/05.png",
+    "panel_titles": [
+      "CICIDS2017: full normal-only training histories"
+    ],
+    "sha256": "b986f4cd4c899ff54c0df9b2a3388471eb11584a5f4c8ddc4102bcc4118daa06"
+  },
+  {
+    "figure": 6,
+    "path": "tmp/week4_figures/06.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: full normal-only training histories"
+    ],
+    "sha256": "4b16f10498490d384bf1b973c29138c8bb5942aabb88dc8751eae83b0fc24982"
+  },
+  {
+    "figure": 7,
+    "path": "tmp/week4_figures/07.png",
+    "panel_titles": [
+      "UNSW-NB15: benign validation reconstruction error"
+    ],
+    "sha256": "b6b60c7dbd6a32688c0575ec3c2aab6d22842c02340231e5eacda4ca23d5b25f"
+  },
+  {
+    "figure": 8,
+    "path": "tmp/week4_figures/08.png",
+    "panel_titles": [
+      "Validation error counts (all records)",
+      "Benign versus attack validation errors"
+    ],
+    "sha256": "466c8064a40b96557722e52e3f1985c68df7cb245a51620aa6c68a01d94a8b0c"
+  },
+  {
+    "figure": 9,
+    "path": "tmp/week4_figures/09.png",
+    "panel_titles": [
+      "UNSW-NB15: validation category reconstruction errors"
+    ],
+    "sha256": "29d8d273355888bd857bb30ace1b7276122a7077f40ee36e36f107db0b61e4bb"
+  },
+  {
+    "figure": 10,
+    "path": "tmp/week4_figures/10.png",
+    "panel_titles": [
+      "CICIDS2017: benign validation reconstruction error"
+    ],
+    "sha256": "c0ff2e7007f2b2316ec6af1fd654e5138d2620fc4be2c646ed06508555850832"
+  },
+  {
+    "figure": 11,
+    "path": "tmp/week4_figures/11.png",
+    "panel_titles": [
+      "Validation error counts (all records)",
+      "Benign versus attack validation errors"
+    ],
+    "sha256": "030905c5a0455d02507e058ac270ca1e7ca78bb6f986081b569b43ba26afd07b"
+  },
+  {
+    "figure": 12,
+    "path": "tmp/week4_figures/12.png",
+    "panel_titles": [
+      "CICIDS2017: validation category reconstruction errors"
+    ],
+    "sha256": "e77443054b40bd83b2996d32e2c955649032ac82b3c19723c2eed9d19fecc33b"
+  },
+  {
+    "figure": 13,
+    "path": "tmp/week4_figures/13.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: benign validation reconstruction error"
+    ],
+    "sha256": "aa03b9fd99f64e1cf16f41b1641f4542e591a84bec25c08c69ad6fdce0c7496c"
+  },
+  {
+    "figure": 14,
+    "path": "tmp/week4_figures/14.png",
+    "panel_titles": [
+      "Validation error counts (all records)",
+      "Benign versus attack validation errors"
+    ],
+    "sha256": "6ea4b08e63ad6ef6417731d0b033cbb739a7bd5a64638fdfd981094ae7104e5b"
+  },
+  {
+    "figure": 15,
+    "path": "tmp/week4_figures/15.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: validation category reconstruction errors"
+    ],
+    "sha256": "de03522d851514626b386c40b611abab5307302dc648e621a1320fe54c96cc66"
+  },
+  {
+    "figure": 16,
+    "path": "tmp/week4_figures/16.png",
+    "panel_titles": [
+      "UNSW-NB15: validation threshold trade-off",
+      "Validation precision versus recall"
+    ],
+    "sha256": "95b004376ed573487e24e40146f0c722a5d326c9ce5f57dcc7d6c39816b40d09"
+  },
+  {
+    "figure": 17,
+    "path": "tmp/week4_figures/17.png",
+    "panel_titles": [
+      "CICIDS2017: validation threshold trade-off",
+      "Validation precision versus recall"
+    ],
+    "sha256": "ad07ad89e339f4f84690d501938761c77254914c706a7f892d24218385b2762b"
+  },
+  {
+    "figure": 18,
+    "path": "tmp/week4_figures/18.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: validation threshold trade-off",
+      "Validation precision versus recall"
+    ],
+    "sha256": "a999074d8c8f6949458400d51bba5a3f12a8a3c63940fa5059007cb93678e40c"
+  },
+  {
+    "figure": 19,
+    "path": "tmp/week4_figures/19.png",
+    "panel_titles": [
+      "UNSW-NB15\nRaw counts",
+      "UNSW-NB15\nRow-normalized"
+    ],
+    "sha256": "dfa9f8b9391766590753e56a462bd51835f7da9ade6bf180cfba67e4eaa05f33"
+  },
+  {
+    "figure": 20,
+    "path": "tmp/week4_figures/20.png",
+    "panel_titles": [
+      "CICIDS2017\nRaw counts",
+      "CICIDS2017\nRow-normalized"
+    ],
+    "sha256": "eafb5cd299390fb10d6b538efa6c355a79153b988d747ae7f908c10334134c4f"
+  },
+  {
+    "figure": 21,
+    "path": "tmp/week4_figures/21.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018\nRaw counts",
+      "CSE-CIC-IDS2018\nRow-normalized"
+    ],
+    "sha256": "5308b1c2d31c1f9f76f06aff54e90655e11a77fc88c9abc1777b573dd73f1fc4"
+  },
+  {
+    "figure": 22,
+    "path": "tmp/week4_figures/22.png",
+    "panel_titles": [
+      "Test ROC: reconstruction score",
+      "Test precision-recall"
+    ],
+    "sha256": "1da7f892cc18d9159ffb12de89b806e1f92e9ef6657e964d9e72441b29de9c27"
+  },
+  {
+    "figure": 23,
+    "path": "tmp/week4_figures/23.png",
+    "panel_titles": [
+      "UNSW-NB15: attack-category detection by binary anomaly model"
+    ],
+    "sha256": "f08a7ac20e03b6db0988ce83018909d11ad8e5e9c5e1262fe99de15f23f5c72a"
+  },
+  {
+    "figure": 24,
+    "path": "tmp/week4_figures/24.png",
+    "panel_titles": [
+      "UNSW-NB15: held-out test category reconstruction errors"
+    ],
+    "sha256": "aa52ba69c020826df92e981a05ff4052e826bf9495682044258093fdd96c07f3"
+  },
+  {
+    "figure": 25,
+    "path": "tmp/week4_figures/25.png",
+    "panel_titles": [
+      "Test ROC: reconstruction score",
+      "Test precision-recall"
+    ],
+    "sha256": "850781bd0c6a1b9110e853b0c062f8a40f9212643b785910947f76cdb23a8a50"
+  },
+  {
+    "figure": 26,
+    "path": "tmp/week4_figures/26.png",
+    "panel_titles": [
+      "CICIDS2017: attack-category detection by binary anomaly model"
+    ],
+    "sha256": "cc880fe32ef91694c30536e9785845ee23c80333a1daf9412ff861c367d507a8"
+  },
+  {
+    "figure": 27,
+    "path": "tmp/week4_figures/27.png",
+    "panel_titles": [
+      "CICIDS2017: held-out test category reconstruction errors"
+    ],
+    "sha256": "44837fe826f6f0cae9e4e0357eb6ecb3de25e742f2d7044b9ce46a7a049f48bb"
+  },
+  {
+    "figure": 28,
+    "path": "tmp/week4_figures/28.png",
+    "panel_titles": [
+      "Test ROC: reconstruction score",
+      "Test precision-recall"
+    ],
+    "sha256": "f78583171f912b2057f8ab471ced52f816c1499a97ab1a29f6ae0323fa24541e"
+  },
+  {
+    "figure": 29,
+    "path": "tmp/week4_figures/29.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: attack-category detection by binary anomaly model"
+    ],
+    "sha256": "5c3a32579957ae82d165b2f7db3b3f3c4aaa10de676b5b1028d11628da49926f"
+  },
+  {
+    "figure": 30,
+    "path": "tmp/week4_figures/30.png",
+    "panel_titles": [
+      "CSE-CIC-IDS2018: held-out test category reconstruction errors"
+    ],
+    "sha256": "39a8dbd1a439551fe0f675ea695c0c0e5e7c15c8b312ad57dfe73f40c9bcd7f1"
+  },
+  {
+    "figure": 31,
+    "path": "tmp/week4_figures/31.png",
+    "panel_titles": [
+      "Independent full-test metrics at benign P99",
+      "Model-only test inference time"
+    ],
+    "sha256": "601c26d6040a5805137fa3bdd880f629ae72940d3d3aef53281e2104134de345"
+  }
+]

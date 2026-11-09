@@ -1,6 +1,6 @@
 # AI-Based Network Security Monitoring and Intrusion Detection System
 
-The project, initialized from the included project proposal. **Status: Week 3 supervised learning completed and validated.** Reusable supervised training and evaluation are implemented. Autoencoder anomaly detection, hybrid integration, API, dashboard, database and live monitoring remain future stages.
+The project, initialized from the included project proposal. **Status: Week 4 normal-only autoencoder anomaly detection completed and validated.** Three independent dataset-specific models, frozen validation thresholds, full test evaluation, executed notebook outputs and reloadable artifacts are available. Week 5 hybrid integration and SHAP are next; API, dashboard, database and live monitoring remain later stages.
 
 Network traffic is too large to inspect manually, signature rules can miss unfamiliar attacks, and unexplained alerts are hard to investigate. The proposed system combines supervised classification of known attacks with autoencoder anomaly detection and SHAP explanations in a web monitoring platform.
 
@@ -14,7 +14,7 @@ CICIDS2017 is the primary dataset. Week 3 trains CSE-CIC-IDS2018 and UNSW-NB15 i
 
 ## Technology and layout
 
-Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 uses Random Forest and XGBoost; SHAP remains reserved for a later stage. Planned: PyTorch autoencoder, FastAPI, React, PostgreSQL and authorized traffic capture/flow extraction.
+Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 uses Random Forest and XGBoost; SHAP remains reserved for a later stage. Week 4 adds CPU PyTorch autoencoders. Planned: hybrid fusion/SHAP, FastAPI, React, PostgreSQL and authorized traffic capture/flow extraction.
 
 ```text
 Project/
@@ -24,15 +24,19 @@ Project/
   configs/               per-dataset preprocessing contracts
   reports/week2/         aggregate profiles, mappings, manifests and validation
   data/                  datasets.json, raw/, interim/, processed/ (data ignored)
-  notebooks/             three Week 2 notebooks and the primary Week 3 evaluation report
+  notebooks/             Week 2 notebooks and executed Week 3/4 evaluation reports
   src/                   module plan
     data_preprocessing/  implemented reusable Week 2 pipeline
     feature_extraction/  Weeks 2 and 7
-    models/              implemented supervised training/evaluation; later anomaly/hybrid stages
+    models/              implemented supervised training/evaluation; hybrid remains later
     evaluation/          Weeks 3-8
+    anomaly_detection/   normal-only PyTorch training, calibration, evaluation and inference
+    anomaly_detection/   normal-only PyTorch training, calibration, evaluation and inference
   tests/                 synthetic preprocessing, training, metric and artifact tests
   results/model_evaluation/  aggregate experiment/selection/metric records
-  models/supervised/     local selected models and metadata (ignored)
+  models/supervised/     local selected supervised models and metadata (ignored)
+  models/anomaly_detection/  local AE bundles and all predictions (ignored)
+  results/anomaly_detection/  tracked aggregate AE results and acceptance evidence
   scripts/               profiling, preparation, validation and report tools
   artifacts/             fitted preprocessing transformers, local only
   .venv/, .python/        local only
@@ -75,6 +79,21 @@ The primary report is [04_supervised_model_training_and_evaluation.ipynb](notebo
 
 Read [MODEL_TRAINING.md](docs/MODEL_TRAINING.md) for the experiment design, exact configurations, artifact paths, resume behavior and fresh-clone reproduction. [MODEL_EVALUATION.md](docs/MODEL_EVALUATION.md) defines metrics, averaging, timing and limitations. Selected model binaries and original preprocessors stay local under the existing storage policy; safe aggregate metadata and the Week 3 notebook's saved outputs belong in Git. The output-free notebook policy applies only to Week 2 notebooks.
 
+## Week 4 anomaly-detection workflow
+
+The primary report is [05_autoencoder_anomaly_detection.ipynb](notebooks/05_autoencoder_anomaly_detection.ipynb): **14 executed code cells, 31 saved plot outputs, zero errors**. Six full benign-population capacity fits produced three selected autoencoders. All natural validation/test records were scored. The primary threshold is the predeclared benign-validation 99th percentile; P95/P97.5, mean-plus-three-std and a separately labeled validation-F1 threshold are also compared. The complete suite has **69 passing tests**.
+
+```powershell
+.venv/Scripts/python.exe -X utf8 -u scripts/train_autoencoders.py
+.venv/Scripts/python.exe -X utf8 scripts/execute_week4_notebook.py
+.venv/Scripts/python.exe -m pytest -q --basetemp=tmp/tests-autoencoder
+.venv/Scripts/python.exe -X utf8 scripts/validate_week4.py
+```
+
+Read [the design and reproduction guide](docs/AUTOENCODER_ANOMALY_DETECTION.md), [actual results and audit](docs/WEEK4_VALIDATION.md), and [consolidated metrics](results/anomaly_detection/summary.csv). Reuse the CPU-pinned environment: CUDA encountered Windows memory/paging failures, and final experiments were rerun consistently on CPU. Local `models/anomaly_detection/<dataset>/` bundles include weights, copied benign-only preprocessing, ordered features, mappings, histories and frozen thresholds; binaries and per-record prediction files remain ignored. Safe aggregate records and executed notebook outputs are tracked. No external artifact store is configured.
+
+Week 5 can use `anomaly_detection.save_artifacts.predict_cleaned` on the matching Week 2 cleaned feature schema. It returns error, threshold and a binary anomaly flag; it does not predict an attack category. Full-test results expose weak attack detection as well as successful categories. No hybrid, SHAP, application or cross-dataset evaluation is claimed.
+
 ## Development setup
 
 From the project root on Windows, after installing uv:
@@ -106,7 +125,7 @@ Reuse the existing `.venv` on this workstation. Read [complete environment instr
 - [Week 3 metric definitions and evaluation](docs/MODEL_EVALUATION.md).
 - [Week 3 executed results and acceptance evidence](docs/WEEK3_VALIDATION.md).
 
-Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised model comparison using those saved splits. Known-category benchmark scores do not establish unseen-attack or live-network performance. Week 4 is the next stage: benign-only autoencoder training under a separately frozen withheld-attack protocol.
+Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised model comparison using those saved splits. Known-category benchmark scores do not establish unseen-attack or live-network performance. Week 4 adds the complete normal-only anomaly baseline. Week 5 hybrid integration is next. A comparative unseen-attack supervised experiment remains pending under a separately frozen withheld-attack protocol.
 
 Repository: https://github.com/AdilBokhari/AI-Based-Network-Security-Monitoring-and-IDS
 
@@ -115,3 +134,5 @@ Setup branch: `Project-environment-setup-and-datasets` (user-approved replacemen
 Week 2 branch: `Week-2-Data-Preprocessing` (spaces replaced with hyphens because Git rejects them), based on merged Week 1 work in `main`.
 
 Week 3 branch: `Week-3-Supervised-ML-Models`, based on the completed Week 2 implementation; Git rejects spaces in the requested branch title.
+
+Week 4 branch: `Week-4-Autoencoder-Anomaly-Detection`, based on verified Week 3 commit `3423a83`; spaces replaced because Git rejects them.

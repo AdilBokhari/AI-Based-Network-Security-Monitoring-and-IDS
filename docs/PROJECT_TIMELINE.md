@@ -44,7 +44,7 @@ Risks: imbalance, overfitting and misleading aggregate accuracy.
 - [x] Save/reload models with schemas, mappings and reproducible metadata; complete synthetic and full-artifact audits.
 - [x] Update documentation from measured results.
 
-**Next stage: Week 4 autoencoder anomaly detection.** Weeks 4-8 remain unimplemented. A separately frozen withheld-attack protocol is required: current Week 3 known-class models include the proposed holdout categories and cannot serve unchanged as unseen-attack baselines. Benign-only training, threshold calibration and unknown-attack evaluation are Week 4 priorities; hybrid/SHAP and application work remain later stages.
+At Week 3 completion, autoencoder training was the next stage. Its completed normal-only baseline is recorded below. Current Week 3 known-class models include proposed holdout categories and cannot serve unchanged as unseen-attack baselines; a separately frozen supervised exclusion/refit protocol remains pending.
 
 
 ## Week 4 - Anomaly detection
@@ -56,6 +56,17 @@ Deliverables: autoencoder, scaler, threshold policy, unknown-attack experiment.
 Dependencies: Weeks 2-3 splits with reserved attack category and benign partition.
 Validation: withheld category absent from supervised training; threshold fixed before final testing; detection recall and FPR documented.
 Risks: contamination of normal training data; anomalous does not necessarily mean malicious.
+
+**Execution status (2026-11-09): requested Week 4 normal-only anomaly baseline completed and audited.** All three datasets were independently verified; six full eligible-normal candidate fits produced three selected CPU autoencoders. Validation-only thresholds were frozen before full natural test evaluation. The report retains 14 executed cells, 31 plots and zero errors; all 69 tests pass. Every validation/test prediction and metric was reproduced from reloaded models. See [design/reproduction](AUTOENCODER_ANOMALY_DETECTION.md) and [measured results/acceptance](WEEK4_VALIDATION.md).
+
+- [x] Verify all datasets, labels, stable schemas and benign-only scaler fitting.
+- [x] Train independent dense models with normal validation early stopping and checkpoint selection.
+- [x] Compare normal-only percentile/statistical thresholds and separately labeled secondary calibration.
+- [x] Evaluate every natural test row, including binary metrics, false alarms, category breakdowns and timing.
+- [x] Retain complete executed notebook output, reloadable bundles, tests and independent artifact audits.
+- [ ] Complete a comparative withheld-attack supervised experiment: current Week 3 models include Bot/Exploits; group-aware exclusion and preprocessing refit are still required. The normal-only AE results do not establish this comparison.
+
+**Next stage: Week 5 hybrid detection and Explainable AI.** Preserve the original eight-week schedule. Hybrid fusion/SHAP, application/database/live capture and cross-dataset evaluation have not been implemented. CPU runtime replaced the memory-failing CUDA development attempt; final dataset experiments are complete, without sampling substitutes.
 
 ## Week 5 - Hybrid detection and Explainable AI
 

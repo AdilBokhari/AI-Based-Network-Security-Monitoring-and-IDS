@@ -1,0 +1,50 @@
+{
+  "protocol": "week4-normal-only-v1",
+  "datasets": [
+    "unsw_nb15",
+    "cicids2017",
+    "cse_cic_ids2018"
+  ],
+  "seed": 42,
+  "cpu_threads": 2,
+  "device": "cpu",
+  "batch_size": 8192,
+  "inference_batch_size": 16384,
+  "max_epochs": 30,
+  "patience": 5,
+  "min_delta": 1e-05,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "MSE",
+  "architectures": [
+    {
+      "id": "compact",
+      "hidden": [
+        48,
+        24
+      ],
+      "bottleneck": 8
+    },
+    {
+      "id": "wide",
+      "hidden": [
+        64,
+        32
+      ],
+      "bottleneck": 16
+    }
+  ],
+  "selection": "lowest benign validation MSE; declared order breaks exact ties",
+  "primary_threshold": "percentile_99",
+  "percentiles": [
+    95,
+    97.5,
+    99
+  ],
+  "statistical_k": 3,
+  "secondary_labeled_threshold": true,
+  "timing_repeats": 3,
+  "train_selection": "target_binary == 0 AND group_has_attack == 0",
+  "validation_normal_selection": "target_binary == 0 (all verified benign validation labels)",
+  "resampling": false
+}

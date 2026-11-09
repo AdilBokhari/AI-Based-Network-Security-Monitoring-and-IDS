@@ -1,0 +1,137 @@
+{
+  "thresholds": [
+    {
+      "method": "percentile_95",
+      "value": 0.88334937592179,
+      "percentile": 95,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 10381,
+      "observed_benign_validation_fpr": 0.04999518350833253,
+      "primary": false
+    },
+    {
+      "method": "percentile_97.5",
+      "value": 0.9442878282543412,
+      "percentile": 97.5,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 10381,
+      "observed_benign_validation_fpr": 0.025045756670840958,
+      "primary": false
+    },
+    {
+      "method": "percentile_99",
+      "value": 2.8118372274539682,
+      "percentile": 99,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 10381,
+      "observed_benign_validation_fpr": 0.009921972834986996,
+      "primary": true
+    },
+    {
+      "method": "mean_plus_3std",
+      "value": 3.382938661448424,
+      "k": 3,
+      "mean": 0.22930806649777727,
+      "population_std": 1.0512101983168822,
+      "uses_attack_validation_labels": false,
+      "benign_calibration_rows": 10381,
+      "observed_benign_validation_fpr": 0.008380695501396782,
+      "primary": false
+    },
+    {
+      "method": "labeled_validation_max_anomaly_f1",
+      "value": 0.05096017312704605,
+      "validation_anomaly_f1": 0.758956889463174,
+      "uses_attack_validation_labels": true,
+      "benign_calibration_rows": 10381,
+      "observed_benign_validation_fpr": 0.6288411521048068,
+      "primary": false
+    }
+  ],
+  "primary": {
+    "method": "percentile_99",
+    "value": 2.8118372274539682,
+    "percentile": 99,
+    "uses_attack_validation_labels": false,
+    "benign_calibration_rows": 10381,
+    "observed_benign_validation_fpr": 0.009921972834986996,
+    "primary": true
+  },
+  "frozen_before_test_scoring": true,
+  "calibration_split": "validation",
+  "primary_policy_predeclared": true,
+  "identity": {
+    "settings": {
+      "protocol": "week4-normal-only-v1",
+      "datasets": [
+        "unsw_nb15",
+        "cicids2017",
+        "cse_cic_ids2018"
+      ],
+      "seed": 42,
+      "cpu_threads": 2,
+      "device": "cpu",
+      "batch_size": 8192,
+      "inference_batch_size": 16384,
+      "max_epochs": 30,
+      "patience": 5,
+      "min_delta": 1e-05,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "loss": "MSE",
+      "architectures": [
+        {
+          "id": "compact",
+          "hidden": [
+            48,
+            24
+          ],
+          "bottleneck": 8
+        },
+        {
+          "id": "wide",
+          "hidden": [
+            64,
+            32
+          ],
+          "bottleneck": 16
+        }
+      ],
+      "selection": "lowest benign validation MSE; declared order breaks exact ties",
+      "primary_threshold": "percentile_99",
+      "percentiles": [
+        95,
+        97.5,
+        99
+      ],
+      "statistical_k": 3,
+      "secondary_labeled_threshold": true,
+      "timing_repeats": 3,
+      "train_selection": "target_binary == 0 AND group_has_attack == 0",
+      "validation_normal_selection": "target_binary == 0 (all verified benign validation labels)",
+      "resampling": false
+    },
+    "manifest_sha256": "f8b6ac88438bd3aa7dd79ded4ddebcc2769c5e18dbbdebc771a1fe339e5911dd",
+    "split_hashes": {
+      "train": "95c43fd3e24a2432ef9103aaa224aa8ddc352808dc47bd9e04d90a2f9ff26cd1",
+      "validation": "bbf3033ea0a35152eab6e9ead07cb73bc7882fec5829de8bea2c8d241a03e17e",
+      "test": "bc39e0486e2f40ed469fd70b1b6142535bfe497fcf1708301773c7dbbbfa7010"
+    },
+    "preprocessing": {
+      "path": "artifacts/preprocessing/unsw_nb15/autoencoder.joblib",
+      "sha256": "19b80306745a5fb5a7573361db35b7947328aa125f0e3b1bee7440b0b9836c78",
+      "fit_rows": 41744,
+      "scaled": true
+    },
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0",
+      "pyarrow": "26.0.0",
+      "matplotlib": "3.11.2",
+      "torch": "2.9.1+cpu"
+    }
+  }
+}
