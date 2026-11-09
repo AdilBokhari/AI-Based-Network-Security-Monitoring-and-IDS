@@ -61,5 +61,6 @@ for title, source in sections:
     code(source)
 notebook = n.v4.new_notebook(cells=cells, metadata={'kernelspec':{'display_name':'Week 4 project environment',
                             'language':'python','name':'week4-project'},'language_info':{'name':'python'}})
-n.write(notebook, ROOT / 'notebooks/05_autoencoder_anomaly_detection.ipynb')
+with (ROOT / 'notebooks/05_autoencoder_anomaly_detection.ipynb').open('w',encoding='utf-8',newline='\n') as handle:
+    n.write(notebook,handle)
 print('Built Week 4 notebook source; execute it and retain all outputs.')

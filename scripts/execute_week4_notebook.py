@@ -24,5 +24,6 @@ client = NotebookClient(notebook, timeout=86400, kernel_name='week4-project',
 try:
     client.execute()
 finally:
-    nbformat.write(notebook, path)
+    with path.open('w',encoding='utf-8',newline='\n') as handle:
+        nbformat.write(notebook,handle)
 print('Executed and saved all Week 4 notebook outputs:', path)

@@ -1,0 +1,2 @@
+# Preserve Week 4 executed-notebook bytes and audit hashes on Windows and Git.
+notebooks/05_autoencoder_anomaly_detection.ipynb text eol=lf
