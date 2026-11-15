@@ -1,0 +1,16 @@
+category,support,benign,ae_flagged,selected_flagged,rf_binary_flagged,rf_category_correct,rf_category_errors_flagged_by_ae,xgb_binary_flagged,xgb_category_correct,xgb_category_errors_flagged_by_ae,selected_detection_rate
+BENIGN,333264,True,3393,407,339,332970,1,1299,331367,147,0.001221254020836334
+Bot,319,False,6,116,119,112,1,82,159,1,0.36363636363636365
+DDoS,19203,False,11169,19183,19183,19175,0,19170,19160,3,0.9989584960683227
+DoS GoldenEye,1543,False,832,1516,1511,1495,2,1484,1507,7,0.9825016202203499
+DoS Hulk,36437,False,22175,36288,35997,36202,0,36355,36047,15,0.9959107500617504
+DoS Slowhttptest,802,False,269,797,796,795,1,763,326,48,0.9937655860349127
+DoS slowloris,857,False,470,852,851,843,0,845,574,8,0.9941656942823804
+FTP-Patator,1029,False,4,980,980,980,0,1029,1025,4,0.9523809523809523
+Heartbleed,2,False,2,2,2,2,0,2,1,1,1.0
+Infiltration,6,False,4,3,3,3,1,0,0,4,0.5
+PortScan,24798,False,7,24797,24792,24781,0,24719,24767,0,0.9999596741672716
+SSH-Patator,786,False,0,643,510,599,0,759,756,0,0.8180661577608143
+Web Attack - Brute Force,228,False,0,202,197,195,0,202,104,0,0.8859649122807017
+Web Attack - SQL Injection,4,False,0,2,0,0,0,3,0,0,0.5
+Web Attack - XSS,98,False,2,92,91,2,0,87,55,2,0.9387755102040817

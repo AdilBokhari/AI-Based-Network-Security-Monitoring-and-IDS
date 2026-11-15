@@ -1,0 +1,5835 @@
+[
+  {
+    "family": "random_forest",
+    "task": "binary",
+    "output_space": "probability",
+    "perturbation": "interventional",
+    "feature_names": [
+      "dur",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sload",
+      "dload",
+      "sloss",
+      "dloss",
+      "sinpkt",
+      "dinpkt",
+      "sjit",
+      "djit",
+      "swin",
+      "stcpb",
+      "dtcpb",
+      "dwin",
+      "tcprtt",
+      "synack",
+      "ackdat",
+      "smean",
+      "dmean",
+      "trans_depth",
+      "response_body_len",
+      "ct_src_dport_ltm",
+      "ct_dst_sport_ltm",
+      "is_ftp_login",
+      "ct_ftp_cmd",
+      "ct_flw_http_mthd",
+      "is_sm_ips_ports",
+      "proto_3pc",
+      "proto_a/n",
+      "proto_aes-sp3-d",
+      "proto_any",
+      "proto_argus",
+      "proto_aris",
+      "proto_arp",
+      "proto_ax.25",
+      "proto_bbn-rcc",
+      "proto_bna",
+      "proto_br-sat-mon",
+      "proto_cbt",
+      "proto_cftp",
+      "proto_chaos",
+      "proto_compaq-peer",
+      "proto_cphb",
+      "proto_cpnx",
+      "proto_crtp",
+      "proto_crudp",
+      "proto_dcn",
+      "proto_ddp",
+      "proto_ddx",
+      "proto_dgp",
+      "proto_egp",
+      "proto_eigrp",
+      "proto_emcon",
+      "proto_encap",
+      "proto_etherip",
+      "proto_fc",
+      "proto_fire",
+      "proto_ggp",
+      "proto_gmtp",
+      "proto_gre",
+      "proto_hmp",
+      "proto_i-nlsp",
+      "proto_iatp",
+      "proto_ib",
+      "proto_icmp",
+      "proto_idpr",
+      "proto_idpr-cmtp",
+      "proto_idrp",
+      "proto_ifmp",
+      "proto_igmp",
+      "proto_igp",
+      "proto_il",
+      "proto_ip",
+      "proto_ipcomp",
+      "proto_ipcv",
+      "proto_ipip",
+      "proto_iplt",
+      "proto_ipnip",
+      "proto_ippc",
+      "proto_ipv6",
+      "proto_ipv6-frag",
+      "proto_ipv6-no",
+      "proto_ipv6-opts",
+      "proto_ipv6-route",
+      "proto_ipx-n-ip",
+      "proto_irtp",
+      "proto_isis",
+      "proto_iso-ip",
+      "proto_iso-tp4",
+      "proto_kryptolan",
+      "proto_l2tp",
+      "proto_larp",
+      "proto_leaf-1",
+      "proto_leaf-2",
+      "proto_merit-inp",
+      "proto_mfe-nsp",
+      "proto_mhrp",
+      "proto_micp",
+      "proto_mobile",
+      "proto_mtp",
+      "proto_mux",
+      "proto_narp",
+      "proto_netblt",
+      "proto_nsfnet-igp",
+      "proto_nvp",
+      "proto_ospf",
+      "proto_pgm",
+      "proto_pim",
+      "proto_pipe",
+      "proto_pnni",
+      "proto_pri-enc",
+      "proto_prm",
+      "proto_ptp",
+      "proto_pup",
+      "proto_pvp",
+      "proto_qnx",
+      "proto_rdp",
+      "proto_rsvp",
+      "proto_rvd",
+      "proto_sat-expak",
+      "proto_sat-mon",
+      "proto_sccopmce",
+      "proto_scps",
+      "proto_sctp",
+      "proto_sdrp",
+      "proto_secure-vmtp",
+      "proto_sep",
+      "proto_skip",
+      "proto_sm",
+      "proto_smp",
+      "proto_snp",
+      "proto_sprite-rpc",
+      "proto_sps",
+      "proto_srp",
+      "proto_st2",
+      "proto_stp",
+      "proto_sun-nd",
+      "proto_swipe",
+      "proto_tcf",
+      "proto_tcp",
+      "proto_tlsp",
+      "proto_tp++",
+      "proto_trunk-1",
+      "proto_trunk-2",
+      "proto_ttp",
+      "proto_udp",
+      "proto_unas",
+      "proto_uti",
+      "proto_vines",
+      "proto_visa",
+      "proto_vmtp",
+      "proto_vrrp",
+      "proto_wb-expak",
+      "proto_wb-mon",
+      "proto_wsn",
+      "proto_xnet",
+      "proto_xns-idp",
+      "proto_xtp",
+      "proto_zero",
+      "service_-",
+      "service_dhcp",
+      "service_dns",
+      "service_ftp",
+      "service_ftp-data",
+      "service_http",
+      "service_irc",
+      "service_pop3",
+      "service_radius",
+      "service_smtp",
+      "service_snmp",
+      "service_ssh",
+      "service_ssl",
+      "state_CON",
+      "state_ECO",
+      "state_FIN",
+      "state_INT",
+      "state_PAR",
+      "state_REQ",
+      "state_RST",
+      "state_URN",
+      "state_no"
+    ],
+    "background_rows_used": 32,
+    "output_class_indices": [
+      0,
+      1
+    ],
+    "values_shape": [
+      132,
+      185,
+      2
+    ],
+    "base_values_shape": [
+      132,
+      2
+    ],
+    "max_abs_additivity_error": 3.96739339159069e-08,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.30931239999972604,
+    "dataset": "unsw_nb15",
+    "model_key": "rf",
+    "model_sha256": "9927116f634c033bd3acce920d27119aa9bc6e6523c7cb8b2607036d3d8d268b",
+    "class_names": [
+      "benign",
+      "malicious"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      8527,
+      8855,
+      9344,
+      12713,
+      18116,
+      19990,
+      22552,
+      36797,
+      39936,
+      42964,
+      43545,
+      44007,
+      44694,
+      44706,
+      49653,
+      50929,
+      52240,
+      54131,
+      63898,
+      64945,
+      69195,
+      71195,
+      73007,
+      75527,
+      76790,
+      77563,
+      78002,
+      81654,
+      83332,
+      85191,
+      91972,
+      96809
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      183,
+      566,
+      768,
+      865,
+      928,
+      1454,
+      1897,
+      1973,
+      2247,
+      2257,
+      2418,
+      2649,
+      2853,
+      3150,
+      3230,
+      3478,
+      3482,
+      3803,
+      3997,
+      4026,
+      4151,
+      4167,
+      4711,
+      4976,
+      5350,
+      5643,
+      5834,
+      5962,
+      5964,
+      6115,
+      6895,
+      6901,
+      7018,
+      7175,
+      7323,
+      7532,
+      7576,
+      7771,
+      8017,
+      8099,
+      8211,
+      8344,
+      8663,
+      9209,
+      9517,
+      9642,
+      10141,
+      10187,
+      10211,
+      10212,
+      10430,
+      10829,
+      10834,
+      10873,
+      10888,
+      10952,
+      11144,
+      11429,
+      11511,
+      11532,
+      11674,
+      11737,
+      11742,
+      11829,
+      12379,
+      12420,
+      12512,
+      12593,
+      12600,
+      13797,
+      13838,
+      13897,
+      13938,
+      14039,
+      14084,
+      14090,
+      14166,
+      14319,
+      15028,
+      15666,
+      15818,
+      15849,
+      16305,
+      16513,
+      16554,
+      16577,
+      16652,
+      16659,
+      16987,
+      17070,
+      17080,
+      17391,
+      17396,
+      17421,
+      17560,
+      17904,
+      18034,
+      19063,
+      19104,
+      19261,
+      19430,
+      19443,
+      19559,
+      19592,
+      19782,
+      19814,
+      19838,
+      20025,
+      20037,
+      20316,
+      20493,
+      20708,
+      20713,
+      20729,
+      20945,
+      21282,
+      21306,
+      21342,
+      22350,
+      22489,
+      22510,
+      22890,
+      23388,
+      23425,
+      24048,
+      24502,
+      24754,
+      24855
+    ],
+    "global_sample_rows": 128,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "true_negative",
+        "validation_row_index": 3,
+        "array_row": 128,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.525043908194939,
+        "model_output": 0.48235751110218644,
+        "sum_contributions": -0.0426863983169099,
+        "top_contributions": [
+          {
+            "feature": "ackdat",
+            "shap_value": 0.05803974814841695
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.03990657697659117
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.03773813597683784
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": -0.0325322914904973
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.024201785897730588
+          },
+          {
+            "feature": "stcpb",
+            "shap_value": -0.018747299309019638
+          },
+          {
+            "feature": "proto_tcp",
+            "shap_value": -0.018482066970136657
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": -0.018394597230610543
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.015056706136341802
+          },
+          {
+            "feature": "dmean",
+            "shap_value": 0.013280608849527198
+          },
+          {
+            "feature": "dtcpb",
+            "shap_value": -0.01166217858911267
+          },
+          {
+            "feature": "dloss",
+            "shap_value": -0.010513119386587277
+          },
+          {
+            "feature": "smean",
+            "shap_value": -0.009512986113691113
+          },
+          {
+            "feature": "spkts",
+            "shap_value": -0.007887705535722489
+          },
+          {
+            "feature": "sload",
+            "shap_value": -0.007240178696292787
+          }
+        ]
+      },
+      {
+        "case": "true_positive",
+        "validation_row_index": 4935,
+        "array_row": 129,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.525043908194939,
+        "model_output": 0.9994461463181306,
+        "sum_contributions": 0.47440226294536747,
+        "top_contributions": [
+          {
+            "feature": "stcpb",
+            "shap_value": 0.0419322844422787
+          },
+          {
+            "feature": "dload",
+            "shap_value": 0.03389815441528299
+          },
+          {
+            "feature": "sloss",
+            "shap_value": 0.026763782709842587
+          },
+          {
+            "feature": "state_FIN",
+            "shap_value": 0.02608832892474311
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.02595603626787124
+          },
+          {
+            "feature": "sjit",
+            "shap_value": 0.02392345002874663
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": 0.02306745931855403
+          },
+          {
+            "feature": "service_dns",
+            "shap_value": 0.022378767193004023
+          },
+          {
+            "feature": "dtcpb",
+            "shap_value": 0.021563266160143257
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.0214852672725101
+          },
+          {
+            "feature": "swin",
+            "shap_value": 0.020281283934309613
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.018011752161413597
+          },
+          {
+            "feature": "service_-",
+            "shap_value": 0.016758241014860786
+          },
+          {
+            "feature": "dmean",
+            "shap_value": 0.01639717991258749
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": 0.016205561711217342
+          }
+        ]
+      },
+      {
+        "case": "false_positive",
+        "validation_row_index": 0,
+        "array_row": 130,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.525043908194939,
+        "model_output": 0.5002340150758023,
+        "sum_contributions": -0.024809902069115708,
+        "top_contributions": [
+          {
+            "feature": "ackdat",
+            "shap_value": 0.061778831693118264
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.035494774869675894
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.033563849170121784
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": -0.02999303307842638
+          },
+          {
+            "feature": "dpkts",
+            "shap_value": 0.02901215120618872
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.02176687366988972
+          },
+          {
+            "feature": "stcpb",
+            "shap_value": -0.020620515761414993
+          },
+          {
+            "feature": "proto_tcp",
+            "shap_value": -0.018029814700184943
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.01595872536601206
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": -0.015712677265241837
+          },
+          {
+            "feature": "state_FIN",
+            "shap_value": -0.010853502014469996
+          },
+          {
+            "feature": "smean",
+            "shap_value": -0.010082371680994129
+          },
+          {
+            "feature": "dmean",
+            "shap_value": 0.009093951922523047
+          },
+          {
+            "feature": "dtcpb",
+            "shap_value": -0.007860169474732004
+          },
+          {
+            "feature": "dloss",
+            "shap_value": -0.007856707189830558
+          }
+        ]
+      },
+      {
+        "case": "false_negative",
+        "validation_row_index": 4944,
+        "array_row": 131,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.525043908194939,
+        "model_output": 0.44522548833872655,
+        "sum_contributions": -0.07981842731646793,
+        "top_contributions": [
+          {
+            "feature": "ackdat",
+            "shap_value": 0.06616129740427823
+          },
+          {
+            "feature": "dloss",
+            "shap_value": -0.042455371799178465
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.03905761741256697
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.03505568239222612
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": -0.03042715270566987
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.021380149166134288
+          },
+          {
+            "feature": "stcpb",
+            "shap_value": -0.019741761437103378
+          },
+          {
+            "feature": "dinpkt",
+            "shap_value": 0.017518798620926646
+          },
+          {
+            "feature": "spkts",
+            "shap_value": -0.017031962904543008
+          },
+          {
+            "feature": "state_FIN",
+            "shap_value": -0.016465897313082678
+          },
+          {
+            "feature": "proto_tcp",
+            "shap_value": -0.014828981050868606
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.014665659090852046
+          },
+          {
+            "feature": "djit",
+            "shap_value": -0.012854092543335582
+          },
+          {
+            "feature": "dpkts",
+            "shap_value": 0.011485989185189283
+          },
+          {
+            "feature": "dtcpb",
+            "shap_value": -0.010906922738417535
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/unsw_nb15/explanations/binary_random_forest.npz",
+    "array_sha256": "fd12cb1cad364afea0e90f5788dd2e27f0ed79d7d8e2f223589887de9ff4e869",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "ackdat",
+        "mean_abs_shap": 0.05784096703806929
+      },
+      {
+        "rank": 2,
+        "feature": "synack",
+        "mean_abs_shap": 0.04231694318150436
+      },
+      {
+        "rank": 3,
+        "feature": "state_INT",
+        "mean_abs_shap": 0.04028254452407776
+      },
+      {
+        "rank": 4,
+        "feature": "tcprtt",
+        "mean_abs_shap": 0.03237493096031807
+      },
+      {
+        "rank": 5,
+        "feature": "stcpb",
+        "mean_abs_shap": 0.026722961247357235
+      },
+      {
+        "rank": 6,
+        "feature": "state_FIN",
+        "mean_abs_shap": 0.024816768630453012
+      },
+      {
+        "rank": 7,
+        "feature": "dload",
+        "mean_abs_shap": 0.02396145478947337
+      },
+      {
+        "rank": 8,
+        "feature": "dmean",
+        "mean_abs_shap": 0.020379406689373575
+      },
+      {
+        "rank": 9,
+        "feature": "sloss",
+        "mean_abs_shap": 0.019151795237592292
+      },
+      {
+        "rank": 10,
+        "feature": "smean",
+        "mean_abs_shap": 0.017300971645830693
+      },
+      {
+        "rank": 11,
+        "feature": "dur",
+        "mean_abs_shap": 0.016949269251134408
+      },
+      {
+        "rank": 12,
+        "feature": "rate",
+        "mean_abs_shap": 0.01649145362849519
+      },
+      {
+        "rank": 13,
+        "feature": "dpkts",
+        "mean_abs_shap": 0.016354890199837963
+      },
+      {
+        "rank": 14,
+        "feature": "sbytes",
+        "mean_abs_shap": 0.016171904378554702
+      },
+      {
+        "rank": 15,
+        "feature": "proto_tcp",
+        "mean_abs_shap": 0.013687239296588771
+      },
+      {
+        "rank": 16,
+        "feature": "dbytes",
+        "mean_abs_shap": 0.01367395340487021
+      },
+      {
+        "rank": 17,
+        "feature": "service_-",
+        "mean_abs_shap": 0.01351807659483003
+      },
+      {
+        "rank": 18,
+        "feature": "sinpkt",
+        "mean_abs_shap": 0.012735640706754398
+      },
+      {
+        "rank": 19,
+        "feature": "dinpkt",
+        "mean_abs_shap": 0.012446285717787609
+      },
+      {
+        "rank": 20,
+        "feature": "spkts",
+        "mean_abs_shap": 0.01130567831798289
+      },
+      {
+        "rank": 21,
+        "feature": "dloss",
+        "mean_abs_shap": 0.011120899470900114
+      },
+      {
+        "rank": 22,
+        "feature": "proto_arp",
+        "mean_abs_shap": 0.01081475854434899
+      },
+      {
+        "rank": 23,
+        "feature": "dtcpb",
+        "mean_abs_shap": 0.010636390474442634
+      },
+      {
+        "rank": 24,
+        "feature": "djit",
+        "mean_abs_shap": 0.010522690610768687
+      },
+      {
+        "rank": 25,
+        "feature": "sjit",
+        "mean_abs_shap": 0.010205004965605419
+      },
+      {
+        "rank": 26,
+        "feature": "service_dns",
+        "mean_abs_shap": 0.008824738638919527
+      },
+      {
+        "rank": 27,
+        "feature": "proto_udp",
+        "mean_abs_shap": 0.007543705186335181
+      },
+      {
+        "rank": 28,
+        "feature": "trans_depth",
+        "mean_abs_shap": 0.007278625497902591
+      },
+      {
+        "rank": 29,
+        "feature": "swin",
+        "mean_abs_shap": 0.007024472895174716
+      },
+      {
+        "rank": 30,
+        "feature": "sload",
+        "mean_abs_shap": 0.006740118194190126
+      },
+      {
+        "rank": 31,
+        "feature": "ct_flw_http_mthd",
+        "mean_abs_shap": 0.006651806132639271
+      },
+      {
+        "rank": 32,
+        "feature": "ct_dst_sport_ltm",
+        "mean_abs_shap": 0.00654038144357752
+      },
+      {
+        "rank": 33,
+        "feature": "is_sm_ips_ports",
+        "mean_abs_shap": 0.0056090920047726645
+      },
+      {
+        "rank": 34,
+        "feature": "ct_src_dport_ltm",
+        "mean_abs_shap": 0.003995591473256524
+      },
+      {
+        "rank": 35,
+        "feature": "service_http",
+        "mean_abs_shap": 0.0035743426899497166
+      },
+      {
+        "rank": 36,
+        "feature": "proto_ospf",
+        "mean_abs_shap": 0.0017422599763463609
+      },
+      {
+        "rank": 37,
+        "feature": "dwin",
+        "mean_abs_shap": 0.0017079386411840147
+      },
+      {
+        "rank": 38,
+        "feature": "service_smtp",
+        "mean_abs_shap": 0.001404023653374331
+      },
+      {
+        "rank": 39,
+        "feature": "service_ftp-data",
+        "mean_abs_shap": 0.0011624954470210724
+      },
+      {
+        "rank": 40,
+        "feature": "state_CON",
+        "mean_abs_shap": 0.0009891274271875972
+      },
+      {
+        "rank": 41,
+        "feature": "response_body_len",
+        "mean_abs_shap": 0.0009599513228606416
+      },
+      {
+        "rank": 42,
+        "feature": "proto_icmp",
+        "mean_abs_shap": 0.0006610446404380355
+      },
+      {
+        "rank": 43,
+        "feature": "state_ECO",
+        "mean_abs_shap": 0.0004269138048584864
+      },
+      {
+        "rank": 44,
+        "feature": "state_REQ",
+        "mean_abs_shap": 0.00028715325566253114
+      },
+      {
+        "rank": 45,
+        "feature": "is_ftp_login",
+        "mean_abs_shap": 0.00025282298352680144
+      },
+      {
+        "rank": 46,
+        "feature": "service_ftp",
+        "mean_abs_shap": 0.0002520073465825945
+      },
+      {
+        "rank": 47,
+        "feature": "service_dhcp",
+        "mean_abs_shap": 0.00022421270060135612
+      },
+      {
+        "rank": 48,
+        "feature": "proto_pim",
+        "mean_abs_shap": 0.0001998352674945636
+      },
+      {
+        "rank": 49,
+        "feature": "ct_ftp_cmd",
+        "mean_abs_shap": 0.00017276551152889397
+      },
+      {
+        "rank": 50,
+        "feature": "service_pop3",
+        "mean_abs_shap": 7.702105028073447e-05
+      },
+      {
+        "rank": 51,
+        "feature": "proto_egp",
+        "mean_abs_shap": 5.198925299509938e-05
+      },
+      {
+        "rank": 52,
+        "feature": "proto_compaq-peer",
+        "mean_abs_shap": 1.3397290445027465e-05
+      },
+      {
+        "rank": 53,
+        "feature": "service_ssh",
+        "mean_abs_shap": 1.2946826330129113e-05
+      },
+      {
+        "rank": 54,
+        "feature": "proto_leaf-2",
+        "mean_abs_shap": 1.0027887421770743e-05
+      },
+      {
+        "rank": 55,
+        "feature": "proto_trunk-1",
+        "mean_abs_shap": 9.58436530140716e-06
+      },
+      {
+        "rank": 56,
+        "feature": "proto_ipv6-frag",
+        "mean_abs_shap": 4.294389555070666e-06
+      },
+      {
+        "rank": 57,
+        "feature": "proto_ddp",
+        "mean_abs_shap": 3.130480763502419e-06
+      },
+      {
+        "rank": 58,
+        "feature": "proto_mfe-nsp",
+        "mean_abs_shap": 1.6082119600469014e-06
+      },
+      {
+        "rank": 59,
+        "feature": "proto_trunk-2",
+        "mean_abs_shap": 1.2094412511487462e-06
+      },
+      {
+        "rank": 60,
+        "feature": "proto_xnet",
+        "mean_abs_shap": 3.156671937176725e-07
+      },
+      {
+        "rank": 61,
+        "feature": "proto_ipcomp",
+        "mean_abs_shap": 3.185618879797403e-08
+      },
+      {
+        "rank": 62,
+        "feature": "proto_idpr",
+        "mean_abs_shap": 2.395745468675159e-08
+      },
+      {
+        "rank": 63,
+        "feature": "proto_3pc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 64,
+        "feature": "proto_a/n",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 65,
+        "feature": "proto_aes-sp3-d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 66,
+        "feature": "proto_any",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 67,
+        "feature": "proto_argus",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 68,
+        "feature": "proto_aris",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 69,
+        "feature": "proto_ax.25",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "proto_bbn-rcc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "proto_bna",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "proto_br-sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "proto_cbt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "proto_cftp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "proto_chaos",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "proto_cphb",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "proto_cpnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "proto_crtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "proto_crudp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 80,
+        "feature": "proto_dcn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 81,
+        "feature": "proto_ddx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 82,
+        "feature": "proto_dgp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 83,
+        "feature": "proto_eigrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 84,
+        "feature": "proto_emcon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 85,
+        "feature": "proto_encap",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 86,
+        "feature": "proto_etherip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 87,
+        "feature": "proto_fc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 88,
+        "feature": "proto_fire",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 89,
+        "feature": "proto_ggp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 90,
+        "feature": "proto_gmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 91,
+        "feature": "proto_gre",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 92,
+        "feature": "proto_hmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 93,
+        "feature": "proto_i-nlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 94,
+        "feature": "proto_iatp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 95,
+        "feature": "proto_ib",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 96,
+        "feature": "proto_idpr-cmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 97,
+        "feature": "proto_idrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 98,
+        "feature": "proto_ifmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 99,
+        "feature": "proto_igmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 100,
+        "feature": "proto_igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 101,
+        "feature": "proto_il",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 102,
+        "feature": "proto_ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 103,
+        "feature": "proto_ipcv",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 104,
+        "feature": "proto_ipip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 105,
+        "feature": "proto_iplt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 106,
+        "feature": "proto_ipnip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 107,
+        "feature": "proto_ippc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 108,
+        "feature": "proto_ipv6",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 109,
+        "feature": "proto_ipv6-no",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 110,
+        "feature": "proto_ipv6-opts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 111,
+        "feature": "proto_ipv6-route",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 112,
+        "feature": "proto_ipx-n-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 113,
+        "feature": "proto_irtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 114,
+        "feature": "proto_isis",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 115,
+        "feature": "proto_iso-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 116,
+        "feature": "proto_iso-tp4",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 117,
+        "feature": "proto_kryptolan",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 118,
+        "feature": "proto_l2tp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 119,
+        "feature": "proto_larp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 120,
+        "feature": "proto_leaf-1",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 121,
+        "feature": "proto_merit-inp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 122,
+        "feature": "proto_mhrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 123,
+        "feature": "proto_micp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 124,
+        "feature": "proto_mobile",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 125,
+        "feature": "proto_mtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 126,
+        "feature": "proto_mux",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 127,
+        "feature": "proto_narp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 128,
+        "feature": "proto_netblt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 129,
+        "feature": "proto_nsfnet-igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 130,
+        "feature": "proto_nvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 131,
+        "feature": "proto_pgm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 132,
+        "feature": "proto_pipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 133,
+        "feature": "proto_pnni",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 134,
+        "feature": "proto_pri-enc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 135,
+        "feature": "proto_prm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 136,
+        "feature": "proto_ptp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 137,
+        "feature": "proto_pup",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 138,
+        "feature": "proto_pvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 139,
+        "feature": "proto_qnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 140,
+        "feature": "proto_rdp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 141,
+        "feature": "proto_rsvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 142,
+        "feature": "proto_rvd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 143,
+        "feature": "proto_sat-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 144,
+        "feature": "proto_sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 145,
+        "feature": "proto_sccopmce",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 146,
+        "feature": "proto_scps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 147,
+        "feature": "proto_sctp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 148,
+        "feature": "proto_sdrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 149,
+        "feature": "proto_secure-vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 150,
+        "feature": "proto_sep",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 151,
+        "feature": "proto_skip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 152,
+        "feature": "proto_sm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 153,
+        "feature": "proto_smp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 154,
+        "feature": "proto_snp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 155,
+        "feature": "proto_sprite-rpc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 156,
+        "feature": "proto_sps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 157,
+        "feature": "proto_srp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 158,
+        "feature": "proto_st2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 159,
+        "feature": "proto_stp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 160,
+        "feature": "proto_sun-nd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 161,
+        "feature": "proto_swipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 162,
+        "feature": "proto_tcf",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 163,
+        "feature": "proto_tlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 164,
+        "feature": "proto_tp++",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 165,
+        "feature": "proto_ttp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 166,
+        "feature": "proto_unas",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 167,
+        "feature": "proto_uti",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 168,
+        "feature": "proto_vines",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 169,
+        "feature": "proto_visa",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 170,
+        "feature": "proto_vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 171,
+        "feature": "proto_vrrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 172,
+        "feature": "proto_wb-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 173,
+        "feature": "proto_wb-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 174,
+        "feature": "proto_wsn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 175,
+        "feature": "proto_xns-idp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 176,
+        "feature": "proto_xtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 177,
+        "feature": "proto_zero",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 178,
+        "feature": "service_irc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 179,
+        "feature": "service_radius",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 180,
+        "feature": "service_snmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 181,
+        "feature": "service_ssl",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 182,
+        "feature": "state_PAR",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 183,
+        "feature": "state_RST",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 184,
+        "feature": "state_URN",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 185,
+        "feature": "state_no",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "xgboost",
+    "task": "binary",
+    "output_space": "probability",
+    "perturbation": "interventional",
+    "feature_names": [
+      "dur",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sload",
+      "dload",
+      "sloss",
+      "dloss",
+      "sinpkt",
+      "dinpkt",
+      "sjit",
+      "djit",
+      "swin",
+      "stcpb",
+      "dtcpb",
+      "dwin",
+      "tcprtt",
+      "synack",
+      "ackdat",
+      "smean",
+      "dmean",
+      "trans_depth",
+      "response_body_len",
+      "ct_src_dport_ltm",
+      "ct_dst_sport_ltm",
+      "is_ftp_login",
+      "ct_ftp_cmd",
+      "ct_flw_http_mthd",
+      "is_sm_ips_ports",
+      "proto_3pc",
+      "proto_a/n",
+      "proto_aes-sp3-d",
+      "proto_any",
+      "proto_argus",
+      "proto_aris",
+      "proto_arp",
+      "proto_ax.25",
+      "proto_bbn-rcc",
+      "proto_bna",
+      "proto_br-sat-mon",
+      "proto_cbt",
+      "proto_cftp",
+      "proto_chaos",
+      "proto_compaq-peer",
+      "proto_cphb",
+      "proto_cpnx",
+      "proto_crtp",
+      "proto_crudp",
+      "proto_dcn",
+      "proto_ddp",
+      "proto_ddx",
+      "proto_dgp",
+      "proto_egp",
+      "proto_eigrp",
+      "proto_emcon",
+      "proto_encap",
+      "proto_etherip",
+      "proto_fc",
+      "proto_fire",
+      "proto_ggp",
+      "proto_gmtp",
+      "proto_gre",
+      "proto_hmp",
+      "proto_i-nlsp",
+      "proto_iatp",
+      "proto_ib",
+      "proto_icmp",
+      "proto_idpr",
+      "proto_idpr-cmtp",
+      "proto_idrp",
+      "proto_ifmp",
+      "proto_igmp",
+      "proto_igp",
+      "proto_il",
+      "proto_ip",
+      "proto_ipcomp",
+      "proto_ipcv",
+      "proto_ipip",
+      "proto_iplt",
+      "proto_ipnip",
+      "proto_ippc",
+      "proto_ipv6",
+      "proto_ipv6-frag",
+      "proto_ipv6-no",
+      "proto_ipv6-opts",
+      "proto_ipv6-route",
+      "proto_ipx-n-ip",
+      "proto_irtp",
+      "proto_isis",
+      "proto_iso-ip",
+      "proto_iso-tp4",
+      "proto_kryptolan",
+      "proto_l2tp",
+      "proto_larp",
+      "proto_leaf-1",
+      "proto_leaf-2",
+      "proto_merit-inp",
+      "proto_mfe-nsp",
+      "proto_mhrp",
+      "proto_micp",
+      "proto_mobile",
+      "proto_mtp",
+      "proto_mux",
+      "proto_narp",
+      "proto_netblt",
+      "proto_nsfnet-igp",
+      "proto_nvp",
+      "proto_ospf",
+      "proto_pgm",
+      "proto_pim",
+      "proto_pipe",
+      "proto_pnni",
+      "proto_pri-enc",
+      "proto_prm",
+      "proto_ptp",
+      "proto_pup",
+      "proto_pvp",
+      "proto_qnx",
+      "proto_rdp",
+      "proto_rsvp",
+      "proto_rvd",
+      "proto_sat-expak",
+      "proto_sat-mon",
+      "proto_sccopmce",
+      "proto_scps",
+      "proto_sctp",
+      "proto_sdrp",
+      "proto_secure-vmtp",
+      "proto_sep",
+      "proto_skip",
+      "proto_sm",
+      "proto_smp",
+      "proto_snp",
+      "proto_sprite-rpc",
+      "proto_sps",
+      "proto_srp",
+      "proto_st2",
+      "proto_stp",
+      "proto_sun-nd",
+      "proto_swipe",
+      "proto_tcf",
+      "proto_tcp",
+      "proto_tlsp",
+      "proto_tp++",
+      "proto_trunk-1",
+      "proto_trunk-2",
+      "proto_ttp",
+      "proto_udp",
+      "proto_unas",
+      "proto_uti",
+      "proto_vines",
+      "proto_visa",
+      "proto_vmtp",
+      "proto_vrrp",
+      "proto_wb-expak",
+      "proto_wb-mon",
+      "proto_wsn",
+      "proto_xnet",
+      "proto_xns-idp",
+      "proto_xtp",
+      "proto_zero",
+      "service_-",
+      "service_dhcp",
+      "service_dns",
+      "service_ftp",
+      "service_ftp-data",
+      "service_http",
+      "service_irc",
+      "service_pop3",
+      "service_radius",
+      "service_smtp",
+      "service_snmp",
+      "service_ssh",
+      "service_ssl",
+      "state_CON",
+      "state_ECO",
+      "state_FIN",
+      "state_INT",
+      "state_PAR",
+      "state_REQ",
+      "state_RST",
+      "state_URN",
+      "state_no"
+    ],
+    "background_rows_used": 32,
+    "output_class_indices": [
+      1
+    ],
+    "values_shape": [
+      132,
+      185,
+      1
+    ],
+    "base_values_shape": [
+      132,
+      1
+    ],
+    "max_abs_additivity_error": 7.288756287415765e-08,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.02719820000038453,
+    "dataset": "unsw_nb15",
+    "model_key": "xgb",
+    "model_sha256": "39c9448947c6953cd0b0949e755d6bc035fd7a614a85c58aeaa2e2b4ca39cc70",
+    "class_names": [
+      "benign",
+      "malicious"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      8527,
+      8855,
+      9344,
+      12713,
+      18116,
+      19990,
+      22552,
+      36797,
+      39936,
+      42964,
+      43545,
+      44007,
+      44694,
+      44706,
+      49653,
+      50929,
+      52240,
+      54131,
+      63898,
+      64945,
+      69195,
+      71195,
+      73007,
+      75527,
+      76790,
+      77563,
+      78002,
+      81654,
+      83332,
+      85191,
+      91972,
+      96809
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      183,
+      566,
+      768,
+      865,
+      928,
+      1454,
+      1897,
+      1973,
+      2247,
+      2257,
+      2418,
+      2649,
+      2853,
+      3150,
+      3230,
+      3478,
+      3482,
+      3803,
+      3997,
+      4026,
+      4151,
+      4167,
+      4711,
+      4976,
+      5350,
+      5643,
+      5834,
+      5962,
+      5964,
+      6115,
+      6895,
+      6901,
+      7018,
+      7175,
+      7323,
+      7532,
+      7576,
+      7771,
+      8017,
+      8099,
+      8211,
+      8344,
+      8663,
+      9209,
+      9517,
+      9642,
+      10141,
+      10187,
+      10211,
+      10212,
+      10430,
+      10829,
+      10834,
+      10873,
+      10888,
+      10952,
+      11144,
+      11429,
+      11511,
+      11532,
+      11674,
+      11737,
+      11742,
+      11829,
+      12379,
+      12420,
+      12512,
+      12593,
+      12600,
+      13797,
+      13838,
+      13897,
+      13938,
+      14039,
+      14084,
+      14090,
+      14166,
+      14319,
+      15028,
+      15666,
+      15818,
+      15849,
+      16305,
+      16513,
+      16554,
+      16577,
+      16652,
+      16659,
+      16987,
+      17070,
+      17080,
+      17391,
+      17396,
+      17421,
+      17560,
+      17904,
+      18034,
+      19063,
+      19104,
+      19261,
+      19430,
+      19443,
+      19559,
+      19592,
+      19782,
+      19814,
+      19838,
+      20025,
+      20037,
+      20316,
+      20493,
+      20708,
+      20713,
+      20729,
+      20945,
+      21282,
+      21306,
+      21342,
+      22350,
+      22489,
+      22510,
+      22890,
+      23388,
+      23425,
+      24048,
+      24502,
+      24754,
+      24855
+    ],
+    "global_sample_rows": 128,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "true_negative",
+        "validation_row_index": 0,
+        "array_row": 128,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.5322339556037754,
+        "model_output": 0.39737972617149353,
+        "sum_contributions": -0.1348542077316478,
+        "top_contributions": [
+          {
+            "feature": "smean",
+            "shap_value": -0.07823621036051392
+          },
+          {
+            "feature": "ackdat",
+            "shap_value": 0.07034719378082141
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": -0.05050703057625073
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "shap_value": -0.04048037564268283
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.03542060249454579
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.03339393575650063
+          },
+          {
+            "feature": "sinpkt",
+            "shap_value": -0.026995353111831207
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.026164154709761876
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.02027393065071768
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.01788661206056256
+          },
+          {
+            "feature": "ct_dst_sport_ltm",
+            "shap_value": -0.016010108112589096
+          },
+          {
+            "feature": "rate",
+            "shap_value": -0.012424407879627467
+          },
+          {
+            "feature": "proto_arp",
+            "shap_value": 0.010072640609922065
+          },
+          {
+            "feature": "sload",
+            "shap_value": -0.00864343604351167
+          },
+          {
+            "feature": "dinpkt",
+            "shap_value": -0.007089889513652364
+          }
+        ]
+      },
+      {
+        "case": "true_positive",
+        "validation_row_index": 4935,
+        "array_row": 129,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.5322339556037754,
+        "model_output": 0.9436728358268738,
+        "sum_contributions": 0.4114389061132067,
+        "top_contributions": [
+          {
+            "feature": "dload",
+            "shap_value": 0.12573312941645834
+          },
+          {
+            "feature": "sloss",
+            "shap_value": 0.08351480325471337
+          },
+          {
+            "feature": "service_-",
+            "shap_value": 0.04649541584824539
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.0412404856392085
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.025538604379938632
+          },
+          {
+            "feature": "service_dns",
+            "shap_value": 0.023289093711641368
+          },
+          {
+            "feature": "dinpkt",
+            "shap_value": 0.015635048654726976
+          },
+          {
+            "feature": "proto_arp",
+            "shap_value": 0.015125536444949888
+          },
+          {
+            "feature": "proto_udp",
+            "shap_value": -0.014919512564412167
+          },
+          {
+            "feature": "dmean",
+            "shap_value": 0.014717117397995166
+          },
+          {
+            "feature": "dloss",
+            "shap_value": 0.01161109539329271
+          },
+          {
+            "feature": "ackdat",
+            "shap_value": -0.011323864910491279
+          },
+          {
+            "feature": "state_CON",
+            "shap_value": 0.010099326350961706
+          },
+          {
+            "feature": "rate",
+            "shap_value": 0.009639102603759553
+          },
+          {
+            "feature": "dpkts",
+            "shap_value": 0.008343642303091592
+          }
+        ]
+      },
+      {
+        "case": "false_positive",
+        "validation_row_index": 1,
+        "array_row": 130,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.5322339556037754,
+        "model_output": 0.7938376069068909,
+        "sum_contributions": 0.26160369218930246,
+        "top_contributions": [
+          {
+            "feature": "ackdat",
+            "shap_value": 0.12513008895592997
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.06307729535217459
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.05718027733112239
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.04054979995571693
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.025408285782092706
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "shap_value": 0.015490646127762304
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.014549856936534064
+          },
+          {
+            "feature": "proto_arp",
+            "shap_value": 0.014411518946297972
+          },
+          {
+            "feature": "dbytes",
+            "shap_value": -0.01174415220502876
+          },
+          {
+            "feature": "dinpkt",
+            "shap_value": -0.01084749870957331
+          },
+          {
+            "feature": "dloss",
+            "shap_value": 0.010552388067331588
+          },
+          {
+            "feature": "state_CON",
+            "shap_value": 0.009145103650954705
+          },
+          {
+            "feature": "smean",
+            "shap_value": -0.00810558293295084
+          },
+          {
+            "feature": "proto_udp",
+            "shap_value": 0.0074046122081784255
+          },
+          {
+            "feature": "dload",
+            "shap_value": 0.007154948292365967
+          }
+        ]
+      },
+      {
+        "case": "false_negative",
+        "validation_row_index": 4944,
+        "array_row": 131,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.5322339556037754,
+        "model_output": 0.4681047201156616,
+        "sum_contributions": -0.06412922799533495,
+        "top_contributions": [
+          {
+            "feature": "ackdat",
+            "shap_value": 0.1238080365681477
+          },
+          {
+            "feature": "dloss",
+            "shap_value": -0.07353382710205987
+          },
+          {
+            "feature": "sloss",
+            "shap_value": -0.06463927245062286
+          },
+          {
+            "feature": "sinpkt",
+            "shap_value": -0.046837204071344576
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": 0.04568421556811755
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.03614346521511029
+          },
+          {
+            "feature": "dmean",
+            "shap_value": -0.034061695308700395
+          },
+          {
+            "feature": "rate",
+            "shap_value": -0.02454140866445987
+          },
+          {
+            "feature": "synack",
+            "shap_value": 0.018291195208074824
+          },
+          {
+            "feature": "service_-",
+            "shap_value": -0.017049276425957396
+          },
+          {
+            "feature": "dinpkt",
+            "shap_value": -0.014348881576194152
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "shap_value": 0.01211253592643682
+          },
+          {
+            "feature": "proto_arp",
+            "shap_value": 0.012009958268580465
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": -0.010861133914260433
+          },
+          {
+            "feature": "dload",
+            "shap_value": -0.01083784197276861
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/unsw_nb15/explanations/binary_xgboost.npz",
+    "array_sha256": "a74606d0e3482c054ea37ecfcd7ed8b2c83800d25b8fa6f7de86dffc31ffae94",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "dload",
+        "mean_abs_shap": 0.08858385029487112
+      },
+      {
+        "rank": 2,
+        "feature": "ackdat",
+        "mean_abs_shap": 0.07253188418878903
+      },
+      {
+        "rank": 3,
+        "feature": "sloss",
+        "mean_abs_shap": 0.03709385808635725
+      },
+      {
+        "rank": 4,
+        "feature": "sinpkt",
+        "mean_abs_shap": 0.03315793548787516
+      },
+      {
+        "rank": 5,
+        "feature": "synack",
+        "mean_abs_shap": 0.03287601812353686
+      },
+      {
+        "rank": 6,
+        "feature": "tcprtt",
+        "mean_abs_shap": 0.03202446716942021
+      },
+      {
+        "rank": 7,
+        "feature": "smean",
+        "mean_abs_shap": 0.02501350070789136
+      },
+      {
+        "rank": 8,
+        "feature": "service_-",
+        "mean_abs_shap": 0.02012823307896766
+      },
+      {
+        "rank": 9,
+        "feature": "sbytes",
+        "mean_abs_shap": 0.019083328685190915
+      },
+      {
+        "rank": 10,
+        "feature": "spkts",
+        "mean_abs_shap": 0.017827849273834434
+      },
+      {
+        "rank": 11,
+        "feature": "rate",
+        "mean_abs_shap": 0.017187807269499703
+      },
+      {
+        "rank": 12,
+        "feature": "ct_dst_sport_ltm",
+        "mean_abs_shap": 0.016736753555647965
+      },
+      {
+        "rank": 13,
+        "feature": "proto_arp",
+        "mean_abs_shap": 0.012914035052187026
+      },
+      {
+        "rank": 14,
+        "feature": "dloss",
+        "mean_abs_shap": 0.012411185945532081
+      },
+      {
+        "rank": 15,
+        "feature": "ct_src_dport_ltm",
+        "mean_abs_shap": 0.010662707539138075
+      },
+      {
+        "rank": 16,
+        "feature": "sload",
+        "mean_abs_shap": 0.010201965512648003
+      },
+      {
+        "rank": 17,
+        "feature": "dinpkt",
+        "mean_abs_shap": 0.00980163048861901
+      },
+      {
+        "rank": 18,
+        "feature": "dbytes",
+        "mean_abs_shap": 0.007460348778119954
+      },
+      {
+        "rank": 19,
+        "feature": "dmean",
+        "mean_abs_shap": 0.006701771016618554
+      },
+      {
+        "rank": 20,
+        "feature": "djit",
+        "mean_abs_shap": 0.0051557964592806975
+      },
+      {
+        "rank": 21,
+        "feature": "trans_depth",
+        "mean_abs_shap": 0.004522778641171454
+      },
+      {
+        "rank": 22,
+        "feature": "is_sm_ips_ports",
+        "mean_abs_shap": 0.004315059064094048
+      },
+      {
+        "rank": 23,
+        "feature": "proto_udp",
+        "mean_abs_shap": 0.004281230039214813
+      },
+      {
+        "rank": 24,
+        "feature": "state_CON",
+        "mean_abs_shap": 0.004250374843330196
+      },
+      {
+        "rank": 25,
+        "feature": "dpkts",
+        "mean_abs_shap": 0.0036923973328503138
+      },
+      {
+        "rank": 26,
+        "feature": "sjit",
+        "mean_abs_shap": 0.0031627096543939957
+      },
+      {
+        "rank": 27,
+        "feature": "state_INT",
+        "mean_abs_shap": 0.0030369463978590764
+      },
+      {
+        "rank": 28,
+        "feature": "service_http",
+        "mean_abs_shap": 0.002688525264041914
+      },
+      {
+        "rank": 29,
+        "feature": "proto_icmp",
+        "mean_abs_shap": 0.0020783721647180137
+      },
+      {
+        "rank": 30,
+        "feature": "stcpb",
+        "mean_abs_shap": 0.001995712085394182
+      },
+      {
+        "rank": 31,
+        "feature": "dur",
+        "mean_abs_shap": 0.0017381360947770937
+      },
+      {
+        "rank": 32,
+        "feature": "service_dns",
+        "mean_abs_shap": 0.0016192511587909174
+      },
+      {
+        "rank": 33,
+        "feature": "service_smtp",
+        "mean_abs_shap": 0.0011556181557716638
+      },
+      {
+        "rank": 34,
+        "feature": "response_body_len",
+        "mean_abs_shap": 0.0009358772480800575
+      },
+      {
+        "rank": 35,
+        "feature": "dtcpb",
+        "mean_abs_shap": 0.00030446846831518065
+      },
+      {
+        "rank": 36,
+        "feature": "service_dhcp",
+        "mean_abs_shap": 0.0001455255794118202
+      },
+      {
+        "rank": 37,
+        "feature": "swin",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 38,
+        "feature": "dwin",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 39,
+        "feature": "is_ftp_login",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 40,
+        "feature": "ct_ftp_cmd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 41,
+        "feature": "ct_flw_http_mthd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 42,
+        "feature": "proto_3pc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 43,
+        "feature": "proto_a/n",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 44,
+        "feature": "proto_aes-sp3-d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 45,
+        "feature": "proto_any",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 46,
+        "feature": "proto_argus",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 47,
+        "feature": "proto_aris",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 48,
+        "feature": "proto_ax.25",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 49,
+        "feature": "proto_bbn-rcc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 50,
+        "feature": "proto_bna",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 51,
+        "feature": "proto_br-sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 52,
+        "feature": "proto_cbt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 53,
+        "feature": "proto_cftp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 54,
+        "feature": "proto_chaos",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 55,
+        "feature": "proto_compaq-peer",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 56,
+        "feature": "proto_cphb",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 57,
+        "feature": "proto_cpnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 58,
+        "feature": "proto_crtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 59,
+        "feature": "proto_crudp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 60,
+        "feature": "proto_dcn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 61,
+        "feature": "proto_ddp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 62,
+        "feature": "proto_ddx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 63,
+        "feature": "proto_dgp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 64,
+        "feature": "proto_egp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 65,
+        "feature": "proto_eigrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 66,
+        "feature": "proto_emcon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 67,
+        "feature": "proto_encap",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 68,
+        "feature": "proto_etherip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 69,
+        "feature": "proto_fc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "proto_fire",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "proto_ggp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "proto_gmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "proto_gre",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "proto_hmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "proto_i-nlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "proto_iatp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "proto_ib",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "proto_idpr",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "proto_idpr-cmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 80,
+        "feature": "proto_idrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 81,
+        "feature": "proto_ifmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 82,
+        "feature": "proto_igmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 83,
+        "feature": "proto_igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 84,
+        "feature": "proto_il",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 85,
+        "feature": "proto_ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 86,
+        "feature": "proto_ipcomp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 87,
+        "feature": "proto_ipcv",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 88,
+        "feature": "proto_ipip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 89,
+        "feature": "proto_iplt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 90,
+        "feature": "proto_ipnip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 91,
+        "feature": "proto_ippc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 92,
+        "feature": "proto_ipv6",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 93,
+        "feature": "proto_ipv6-frag",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 94,
+        "feature": "proto_ipv6-no",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 95,
+        "feature": "proto_ipv6-opts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 96,
+        "feature": "proto_ipv6-route",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 97,
+        "feature": "proto_ipx-n-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 98,
+        "feature": "proto_irtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 99,
+        "feature": "proto_isis",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 100,
+        "feature": "proto_iso-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 101,
+        "feature": "proto_iso-tp4",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 102,
+        "feature": "proto_kryptolan",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 103,
+        "feature": "proto_l2tp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 104,
+        "feature": "proto_larp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 105,
+        "feature": "proto_leaf-1",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 106,
+        "feature": "proto_leaf-2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 107,
+        "feature": "proto_merit-inp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 108,
+        "feature": "proto_mfe-nsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 109,
+        "feature": "proto_mhrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 110,
+        "feature": "proto_micp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 111,
+        "feature": "proto_mobile",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 112,
+        "feature": "proto_mtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 113,
+        "feature": "proto_mux",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 114,
+        "feature": "proto_narp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 115,
+        "feature": "proto_netblt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 116,
+        "feature": "proto_nsfnet-igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 117,
+        "feature": "proto_nvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 118,
+        "feature": "proto_ospf",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 119,
+        "feature": "proto_pgm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 120,
+        "feature": "proto_pim",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 121,
+        "feature": "proto_pipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 122,
+        "feature": "proto_pnni",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 123,
+        "feature": "proto_pri-enc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 124,
+        "feature": "proto_prm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 125,
+        "feature": "proto_ptp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 126,
+        "feature": "proto_pup",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 127,
+        "feature": "proto_pvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 128,
+        "feature": "proto_qnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 129,
+        "feature": "proto_rdp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 130,
+        "feature": "proto_rsvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 131,
+        "feature": "proto_rvd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 132,
+        "feature": "proto_sat-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 133,
+        "feature": "proto_sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 134,
+        "feature": "proto_sccopmce",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 135,
+        "feature": "proto_scps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 136,
+        "feature": "proto_sctp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 137,
+        "feature": "proto_sdrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 138,
+        "feature": "proto_secure-vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 139,
+        "feature": "proto_sep",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 140,
+        "feature": "proto_skip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 141,
+        "feature": "proto_sm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 142,
+        "feature": "proto_smp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 143,
+        "feature": "proto_snp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 144,
+        "feature": "proto_sprite-rpc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 145,
+        "feature": "proto_sps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 146,
+        "feature": "proto_srp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 147,
+        "feature": "proto_st2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 148,
+        "feature": "proto_stp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 149,
+        "feature": "proto_sun-nd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 150,
+        "feature": "proto_swipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 151,
+        "feature": "proto_tcf",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 152,
+        "feature": "proto_tcp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 153,
+        "feature": "proto_tlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 154,
+        "feature": "proto_tp++",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 155,
+        "feature": "proto_trunk-1",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 156,
+        "feature": "proto_trunk-2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 157,
+        "feature": "proto_ttp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 158,
+        "feature": "proto_unas",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 159,
+        "feature": "proto_uti",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 160,
+        "feature": "proto_vines",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 161,
+        "feature": "proto_visa",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 162,
+        "feature": "proto_vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 163,
+        "feature": "proto_vrrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 164,
+        "feature": "proto_wb-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 165,
+        "feature": "proto_wb-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 166,
+        "feature": "proto_wsn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 167,
+        "feature": "proto_xnet",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 168,
+        "feature": "proto_xns-idp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 169,
+        "feature": "proto_xtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 170,
+        "feature": "proto_zero",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 171,
+        "feature": "service_ftp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 172,
+        "feature": "service_ftp-data",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 173,
+        "feature": "service_irc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 174,
+        "feature": "service_pop3",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 175,
+        "feature": "service_radius",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 176,
+        "feature": "service_snmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 177,
+        "feature": "service_ssh",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 178,
+        "feature": "service_ssl",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 179,
+        "feature": "state_ECO",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 180,
+        "feature": "state_FIN",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 181,
+        "feature": "state_PAR",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 182,
+        "feature": "state_REQ",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 183,
+        "feature": "state_RST",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 184,
+        "feature": "state_URN",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 185,
+        "feature": "state_no",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "random_forest",
+    "task": "multiclass",
+    "output_space": "probability",
+    "perturbation": "tree_path_dependent",
+    "feature_names": [
+      "dur",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sload",
+      "dload",
+      "sloss",
+      "dloss",
+      "sinpkt",
+      "dinpkt",
+      "sjit",
+      "djit",
+      "swin",
+      "stcpb",
+      "dtcpb",
+      "dwin",
+      "tcprtt",
+      "synack",
+      "ackdat",
+      "smean",
+      "dmean",
+      "trans_depth",
+      "response_body_len",
+      "ct_src_dport_ltm",
+      "ct_dst_sport_ltm",
+      "is_ftp_login",
+      "ct_ftp_cmd",
+      "ct_flw_http_mthd",
+      "is_sm_ips_ports",
+      "proto_3pc",
+      "proto_a/n",
+      "proto_aes-sp3-d",
+      "proto_any",
+      "proto_argus",
+      "proto_aris",
+      "proto_arp",
+      "proto_ax.25",
+      "proto_bbn-rcc",
+      "proto_bna",
+      "proto_br-sat-mon",
+      "proto_cbt",
+      "proto_cftp",
+      "proto_chaos",
+      "proto_compaq-peer",
+      "proto_cphb",
+      "proto_cpnx",
+      "proto_crtp",
+      "proto_crudp",
+      "proto_dcn",
+      "proto_ddp",
+      "proto_ddx",
+      "proto_dgp",
+      "proto_egp",
+      "proto_eigrp",
+      "proto_emcon",
+      "proto_encap",
+      "proto_etherip",
+      "proto_fc",
+      "proto_fire",
+      "proto_ggp",
+      "proto_gmtp",
+      "proto_gre",
+      "proto_hmp",
+      "proto_i-nlsp",
+      "proto_iatp",
+      "proto_ib",
+      "proto_icmp",
+      "proto_idpr",
+      "proto_idpr-cmtp",
+      "proto_idrp",
+      "proto_ifmp",
+      "proto_igmp",
+      "proto_igp",
+      "proto_il",
+      "proto_ip",
+      "proto_ipcomp",
+      "proto_ipcv",
+      "proto_ipip",
+      "proto_iplt",
+      "proto_ipnip",
+      "proto_ippc",
+      "proto_ipv6",
+      "proto_ipv6-frag",
+      "proto_ipv6-no",
+      "proto_ipv6-opts",
+      "proto_ipv6-route",
+      "proto_ipx-n-ip",
+      "proto_irtp",
+      "proto_isis",
+      "proto_iso-ip",
+      "proto_iso-tp4",
+      "proto_kryptolan",
+      "proto_l2tp",
+      "proto_larp",
+      "proto_leaf-1",
+      "proto_leaf-2",
+      "proto_merit-inp",
+      "proto_mfe-nsp",
+      "proto_mhrp",
+      "proto_micp",
+      "proto_mobile",
+      "proto_mtp",
+      "proto_mux",
+      "proto_narp",
+      "proto_netblt",
+      "proto_nsfnet-igp",
+      "proto_nvp",
+      "proto_ospf",
+      "proto_pgm",
+      "proto_pim",
+      "proto_pipe",
+      "proto_pnni",
+      "proto_pri-enc",
+      "proto_prm",
+      "proto_ptp",
+      "proto_pup",
+      "proto_pvp",
+      "proto_qnx",
+      "proto_rdp",
+      "proto_rsvp",
+      "proto_rvd",
+      "proto_sat-expak",
+      "proto_sat-mon",
+      "proto_sccopmce",
+      "proto_scps",
+      "proto_sctp",
+      "proto_sdrp",
+      "proto_secure-vmtp",
+      "proto_sep",
+      "proto_skip",
+      "proto_sm",
+      "proto_smp",
+      "proto_snp",
+      "proto_sprite-rpc",
+      "proto_sps",
+      "proto_srp",
+      "proto_st2",
+      "proto_stp",
+      "proto_sun-nd",
+      "proto_swipe",
+      "proto_tcf",
+      "proto_tcp",
+      "proto_tlsp",
+      "proto_tp++",
+      "proto_trunk-1",
+      "proto_trunk-2",
+      "proto_ttp",
+      "proto_udp",
+      "proto_unas",
+      "proto_uti",
+      "proto_vines",
+      "proto_visa",
+      "proto_vmtp",
+      "proto_vrrp",
+      "proto_wb-expak",
+      "proto_wb-mon",
+      "proto_wsn",
+      "proto_xnet",
+      "proto_xns-idp",
+      "proto_xtp",
+      "proto_zero",
+      "service_-",
+      "service_dhcp",
+      "service_dns",
+      "service_ftp",
+      "service_ftp-data",
+      "service_http",
+      "service_irc",
+      "service_pop3",
+      "service_radius",
+      "service_smtp",
+      "service_snmp",
+      "service_ssh",
+      "service_ssl",
+      "state_CON",
+      "state_ECO",
+      "state_FIN",
+      "state_INT",
+      "state_PAR",
+      "state_REQ",
+      "state_RST",
+      "state_URN",
+      "state_no"
+    ],
+    "background_rows_used": 0,
+    "output_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "values_shape": [
+      17,
+      185,
+      10
+    ],
+    "base_values_shape": [
+      17,
+      10
+    ],
+    "max_abs_additivity_error": 7.238654120556021e-14,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.23731130000032863,
+    "dataset": "unsw_nb15",
+    "model_key": "rf_multiclass",
+    "model_sha256": "ffec47f20bc41a8be07a40b6421b5f22887c78a00082ca5eb5cb807fe9dc29c4",
+    "class_names": [
+      "Analysis",
+      "Backdoor",
+      "DoS",
+      "Exploits",
+      "Fuzzers",
+      "Generic",
+      "Normal",
+      "Reconnaissance",
+      "Shellcode",
+      "Worms"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      8527,
+      8855,
+      9344,
+      12713,
+      18116,
+      19990,
+      22552,
+      36797,
+      39936,
+      42964,
+      43545,
+      44007,
+      44694,
+      44706,
+      49653,
+      50929,
+      52240,
+      54131,
+      63898,
+      64945,
+      69195,
+      71195,
+      73007,
+      75527,
+      76790,
+      77563,
+      78002,
+      81654,
+      83332,
+      85191,
+      91972,
+      96809
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      934,
+      2690,
+      3528,
+      5749,
+      5905,
+      7743,
+      8007,
+      9266,
+      13659,
+      13859,
+      15348,
+      19192,
+      20730,
+      22875,
+      23438,
+      24353
+    ],
+    "global_sample_rows": 16,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "representative_predicted_class",
+        "validation_row_index": 934,
+        "array_row": 16,
+        "explained_class_id": 6,
+        "explained_class_name": "Normal",
+        "actual_class_id": 6,
+        "base_value": 0.09999999999999379,
+        "model_output": 0.7978032663850666,
+        "sum_contributions": 0.6978032663850309,
+        "top_contributions": [
+          {
+            "feature": "dinpkt",
+            "shap_value": 0.11646470321004493
+          },
+          {
+            "feature": "ct_src_dport_ltm",
+            "shap_value": 0.052867998701516074
+          },
+          {
+            "feature": "sinpkt",
+            "shap_value": 0.0449668875870084
+          },
+          {
+            "feature": "djit",
+            "shap_value": 0.04474360060478432
+          },
+          {
+            "feature": "state_FIN",
+            "shap_value": 0.041982917808743615
+          },
+          {
+            "feature": "trans_depth",
+            "shap_value": 0.03170413091198835
+          },
+          {
+            "feature": "dbytes",
+            "shap_value": 0.027338258842010712
+          },
+          {
+            "feature": "service_-",
+            "shap_value": 0.026769174324425243
+          },
+          {
+            "feature": "dmean",
+            "shap_value": 0.02593977601636449
+          },
+          {
+            "feature": "ackdat",
+            "shap_value": 0.02282442737544896
+          },
+          {
+            "feature": "dpkts",
+            "shap_value": 0.02246392586981148
+          },
+          {
+            "feature": "proto_tcp",
+            "shap_value": 0.022199634017266077
+          },
+          {
+            "feature": "service_http",
+            "shap_value": 0.021840311301026913
+          },
+          {
+            "feature": "sloss",
+            "shap_value": 0.021461749213830116
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": 0.021017045380835618
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/unsw_nb15/explanations/multiclass_random_forest.npz",
+    "array_sha256": "5a80bfd1680b95a2dbd9fc82e74de6525f68730db22237e81bcef5073c71d047",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "sbytes",
+        "mean_abs_shap": 0.016317985466421443
+      },
+      {
+        "rank": 2,
+        "feature": "ct_src_dport_ltm",
+        "mean_abs_shap": 0.014168106866768873
+      },
+      {
+        "rank": 3,
+        "feature": "dmean",
+        "mean_abs_shap": 0.011624901152647846
+      },
+      {
+        "rank": 4,
+        "feature": "service_-",
+        "mean_abs_shap": 0.011377788678097111
+      },
+      {
+        "rank": 5,
+        "feature": "ackdat",
+        "mean_abs_shap": 0.01082342441003888
+      },
+      {
+        "rank": 6,
+        "feature": "dbytes",
+        "mean_abs_shap": 0.009589912694891085
+      },
+      {
+        "rank": 7,
+        "feature": "service_http",
+        "mean_abs_shap": 0.00865822663361382
+      },
+      {
+        "rank": 8,
+        "feature": "synack",
+        "mean_abs_shap": 0.008324097615814804
+      },
+      {
+        "rank": 9,
+        "feature": "smean",
+        "mean_abs_shap": 0.008211494451296649
+      },
+      {
+        "rank": 10,
+        "feature": "proto_udp",
+        "mean_abs_shap": 0.008071688564947086
+      },
+      {
+        "rank": 11,
+        "feature": "dinpkt",
+        "mean_abs_shap": 0.007313295459965868
+      },
+      {
+        "rank": 12,
+        "feature": "service_dns",
+        "mean_abs_shap": 0.006908841095960803
+      },
+      {
+        "rank": 13,
+        "feature": "dpkts",
+        "mean_abs_shap": 0.0064332577365385805
+      },
+      {
+        "rank": 14,
+        "feature": "ct_dst_sport_ltm",
+        "mean_abs_shap": 0.005934250900013547
+      },
+      {
+        "rank": 15,
+        "feature": "djit",
+        "mean_abs_shap": 0.005380364302437573
+      },
+      {
+        "rank": 16,
+        "feature": "sloss",
+        "mean_abs_shap": 0.005296630787658156
+      },
+      {
+        "rank": 17,
+        "feature": "sinpkt",
+        "mean_abs_shap": 0.004412012020493484
+      },
+      {
+        "rank": 18,
+        "feature": "dur",
+        "mean_abs_shap": 0.00432841668491178
+      },
+      {
+        "rank": 19,
+        "feature": "stcpb",
+        "mean_abs_shap": 0.004323881034800355
+      },
+      {
+        "rank": 20,
+        "feature": "dloss",
+        "mean_abs_shap": 0.004322556570906193
+      },
+      {
+        "rank": 21,
+        "feature": "rate",
+        "mean_abs_shap": 0.004315341023521958
+      },
+      {
+        "rank": 22,
+        "feature": "sload",
+        "mean_abs_shap": 0.004186768242966625
+      },
+      {
+        "rank": 23,
+        "feature": "tcprtt",
+        "mean_abs_shap": 0.004124730318195968
+      },
+      {
+        "rank": 24,
+        "feature": "dload",
+        "mean_abs_shap": 0.004116780650389064
+      },
+      {
+        "rank": 25,
+        "feature": "sjit",
+        "mean_abs_shap": 0.003999923404364654
+      },
+      {
+        "rank": 26,
+        "feature": "trans_depth",
+        "mean_abs_shap": 0.003998144940805317
+      },
+      {
+        "rank": 27,
+        "feature": "dwin",
+        "mean_abs_shap": 0.003929033789632862
+      },
+      {
+        "rank": 28,
+        "feature": "proto_tcp",
+        "mean_abs_shap": 0.00376519916155792
+      },
+      {
+        "rank": 29,
+        "feature": "response_body_len",
+        "mean_abs_shap": 0.00315545735810832
+      },
+      {
+        "rank": 30,
+        "feature": "state_FIN",
+        "mean_abs_shap": 0.0028896612151171844
+      },
+      {
+        "rank": 31,
+        "feature": "spkts",
+        "mean_abs_shap": 0.002717528424494146
+      },
+      {
+        "rank": 32,
+        "feature": "state_INT",
+        "mean_abs_shap": 0.00265467785841131
+      },
+      {
+        "rank": 33,
+        "feature": "ct_flw_http_mthd",
+        "mean_abs_shap": 0.002343966720131121
+      },
+      {
+        "rank": 34,
+        "feature": "state_CON",
+        "mean_abs_shap": 0.0017056912244090964
+      },
+      {
+        "rank": 35,
+        "feature": "dtcpb",
+        "mean_abs_shap": 0.0011981924846989828
+      },
+      {
+        "rank": 36,
+        "feature": "swin",
+        "mean_abs_shap": 0.0008277560909696316
+      },
+      {
+        "rank": 37,
+        "feature": "proto_ospf",
+        "mean_abs_shap": 0.0006870364800701108
+      },
+      {
+        "rank": 38,
+        "feature": "service_smtp",
+        "mean_abs_shap": 0.0004825768971206664
+      },
+      {
+        "rank": 39,
+        "feature": "proto_sctp",
+        "mean_abs_shap": 0.0003589339391953406
+      },
+      {
+        "rank": 40,
+        "feature": "service_snmp",
+        "mean_abs_shap": 0.0002817201240308826
+      },
+      {
+        "rank": 41,
+        "feature": "proto_unas",
+        "mean_abs_shap": 0.00026114985063098277
+      },
+      {
+        "rank": 42,
+        "feature": "state_RST",
+        "mean_abs_shap": 0.0002594192215135284
+      },
+      {
+        "rank": 43,
+        "feature": "state_REQ",
+        "mean_abs_shap": 0.00018114562780092034
+      },
+      {
+        "rank": 44,
+        "feature": "service_ftp-data",
+        "mean_abs_shap": 0.00015216410871517932
+      },
+      {
+        "rank": 45,
+        "feature": "service_ftp",
+        "mean_abs_shap": 0.00013852936077946414
+      },
+      {
+        "rank": 46,
+        "feature": "is_ftp_login",
+        "mean_abs_shap": 0.00011830091073737933
+      },
+      {
+        "rank": 47,
+        "feature": "is_sm_ips_ports",
+        "mean_abs_shap": 0.00010673290923013187
+      },
+      {
+        "rank": 48,
+        "feature": "ct_ftp_cmd",
+        "mean_abs_shap": 8.168012591026116e-05
+      },
+      {
+        "rank": 49,
+        "feature": "service_pop3",
+        "mean_abs_shap": 7.947491685103947e-05
+      },
+      {
+        "rank": 50,
+        "feature": "proto_gre",
+        "mean_abs_shap": 5.8225630112152904e-05
+      },
+      {
+        "rank": 51,
+        "feature": "proto_arp",
+        "mean_abs_shap": 4.536134430617853e-05
+      },
+      {
+        "rank": 52,
+        "feature": "service_dhcp",
+        "mean_abs_shap": 4.0692923498643025e-05
+      },
+      {
+        "rank": 53,
+        "feature": "proto_swipe",
+        "mean_abs_shap": 3.5649953687172816e-05
+      },
+      {
+        "rank": 54,
+        "feature": "service_irc",
+        "mean_abs_shap": 3.389156383288774e-05
+      },
+      {
+        "rank": 55,
+        "feature": "proto_rvd",
+        "mean_abs_shap": 2.6530667193277638e-05
+      },
+      {
+        "rank": 56,
+        "feature": "proto_st2",
+        "mean_abs_shap": 2.502377491118136e-05
+      },
+      {
+        "rank": 57,
+        "feature": "proto_any",
+        "mean_abs_shap": 2.370260397907743e-05
+      },
+      {
+        "rank": 58,
+        "feature": "proto_ipv6",
+        "mean_abs_shap": 2.280485455178929e-05
+      },
+      {
+        "rank": 59,
+        "feature": "proto_mux",
+        "mean_abs_shap": 2.1647243137332524e-05
+      },
+      {
+        "rank": 60,
+        "feature": "proto_sep",
+        "mean_abs_shap": 1.6576924135315126e-05
+      },
+      {
+        "rank": 61,
+        "feature": "proto_nvp",
+        "mean_abs_shap": 1.6364393868193585e-05
+      },
+      {
+        "rank": 62,
+        "feature": "proto_rsvp",
+        "mean_abs_shap": 1.3680617547070863e-05
+      },
+      {
+        "rank": 63,
+        "feature": "proto_sun-nd",
+        "mean_abs_shap": 1.2042515369798921e-05
+      },
+      {
+        "rank": 64,
+        "feature": "proto_fire",
+        "mean_abs_shap": 1.1907436204823955e-05
+      },
+      {
+        "rank": 65,
+        "feature": "proto_ib",
+        "mean_abs_shap": 1.137216421577731e-05
+      },
+      {
+        "rank": 66,
+        "feature": "proto_secure-vmtp",
+        "mean_abs_shap": 9.577997567433298e-06
+      },
+      {
+        "rank": 67,
+        "feature": "proto_crudp",
+        "mean_abs_shap": 8.822534040449168e-06
+      },
+      {
+        "rank": 68,
+        "feature": "proto_iso-tp4",
+        "mean_abs_shap": 6.343847678696466e-06
+      },
+      {
+        "rank": 69,
+        "feature": "proto_tp++",
+        "mean_abs_shap": 5.922822600919957e-06
+      },
+      {
+        "rank": 70,
+        "feature": "proto_visa",
+        "mean_abs_shap": 5.906210056554303e-06
+      },
+      {
+        "rank": 71,
+        "feature": "proto_idpr-cmtp",
+        "mean_abs_shap": 5.790950967137263e-06
+      },
+      {
+        "rank": 72,
+        "feature": "proto_il",
+        "mean_abs_shap": 5.715441235097967e-06
+      },
+      {
+        "rank": 73,
+        "feature": "proto_ip",
+        "mean_abs_shap": 5.688513975305942e-06
+      },
+      {
+        "rank": 74,
+        "feature": "proto_fc",
+        "mean_abs_shap": 4.893915769022212e-06
+      },
+      {
+        "rank": 75,
+        "feature": "proto_trunk-2",
+        "mean_abs_shap": 4.79957720758004e-06
+      },
+      {
+        "rank": 76,
+        "feature": "proto_netblt",
+        "mean_abs_shap": 4.484166168809358e-06
+      },
+      {
+        "rank": 77,
+        "feature": "proto_wsn",
+        "mean_abs_shap": 3.9425476109220695e-06
+      },
+      {
+        "rank": 78,
+        "feature": "proto_cbt",
+        "mean_abs_shap": 3.678610264588094e-06
+      },
+      {
+        "rank": 79,
+        "feature": "proto_a/n",
+        "mean_abs_shap": 3.6564328869440533e-06
+      },
+      {
+        "rank": 80,
+        "feature": "proto_igp",
+        "mean_abs_shap": 3.6223241513245276e-06
+      },
+      {
+        "rank": 81,
+        "feature": "proto_pim",
+        "mean_abs_shap": 3.5187754017778038e-06
+      },
+      {
+        "rank": 82,
+        "feature": "proto_argus",
+        "mean_abs_shap": 3.297179134562825e-06
+      },
+      {
+        "rank": 83,
+        "feature": "proto_ax.25",
+        "mean_abs_shap": 3.0683102860281136e-06
+      },
+      {
+        "rank": 84,
+        "feature": "service_radius",
+        "mean_abs_shap": 3.0342789831007482e-06
+      },
+      {
+        "rank": 85,
+        "feature": "proto_isis",
+        "mean_abs_shap": 2.935733799248872e-06
+      },
+      {
+        "rank": 86,
+        "feature": "proto_aris",
+        "mean_abs_shap": 2.918112656657549e-06
+      },
+      {
+        "rank": 87,
+        "feature": "proto_kryptolan",
+        "mean_abs_shap": 2.8718576452746542e-06
+      },
+      {
+        "rank": 88,
+        "feature": "proto_trunk-1",
+        "mean_abs_shap": 2.7941506328311294e-06
+      },
+      {
+        "rank": 89,
+        "feature": "proto_xnet",
+        "mean_abs_shap": 2.779488523357943e-06
+      },
+      {
+        "rank": 90,
+        "feature": "proto_mhrp",
+        "mean_abs_shap": 2.5837109224210075e-06
+      },
+      {
+        "rank": 91,
+        "feature": "proto_leaf-1",
+        "mean_abs_shap": 2.495467809957649e-06
+      },
+      {
+        "rank": 92,
+        "feature": "proto_ipcv",
+        "mean_abs_shap": 2.4945748751262615e-06
+      },
+      {
+        "rank": 93,
+        "feature": "proto_iplt",
+        "mean_abs_shap": 2.27348155850903e-06
+      },
+      {
+        "rank": 94,
+        "feature": "proto_smp",
+        "mean_abs_shap": 2.190393613479121e-06
+      },
+      {
+        "rank": 95,
+        "feature": "proto_larp",
+        "mean_abs_shap": 2.134404103736482e-06
+      },
+      {
+        "rank": 96,
+        "feature": "proto_srp",
+        "mean_abs_shap": 2.044218081728613e-06
+      },
+      {
+        "rank": 97,
+        "feature": "proto_ifmp",
+        "mean_abs_shap": 1.9506940229272448e-06
+      },
+      {
+        "rank": 98,
+        "feature": "service_ssl",
+        "mean_abs_shap": 1.9184052677995464e-06
+      },
+      {
+        "rank": 99,
+        "feature": "proto_pvp",
+        "mean_abs_shap": 1.8920968852034263e-06
+      },
+      {
+        "rank": 100,
+        "feature": "proto_aes-sp3-d",
+        "mean_abs_shap": 1.8576501596553277e-06
+      },
+      {
+        "rank": 101,
+        "feature": "service_ssh",
+        "mean_abs_shap": 1.8336149535102667e-06
+      },
+      {
+        "rank": 102,
+        "feature": "proto_pnni",
+        "mean_abs_shap": 1.5808942329373318e-06
+      },
+      {
+        "rank": 103,
+        "feature": "proto_dgp",
+        "mean_abs_shap": 1.5593184530907341e-06
+      },
+      {
+        "rank": 104,
+        "feature": "proto_narp",
+        "mean_abs_shap": 1.3791041444746748e-06
+      },
+      {
+        "rank": 105,
+        "feature": "proto_wb-mon",
+        "mean_abs_shap": 1.3752770844991939e-06
+      },
+      {
+        "rank": 106,
+        "feature": "proto_zero",
+        "mean_abs_shap": 1.2754920284729326e-06
+      },
+      {
+        "rank": 107,
+        "feature": "proto_sat-expak",
+        "mean_abs_shap": 1.2119186398880437e-06
+      },
+      {
+        "rank": 108,
+        "feature": "proto_rdp",
+        "mean_abs_shap": 1.2061940768703982e-06
+      },
+      {
+        "rank": 109,
+        "feature": "proto_cphb",
+        "mean_abs_shap": 1.1949605128390485e-06
+      },
+      {
+        "rank": 110,
+        "feature": "proto_sat-mon",
+        "mean_abs_shap": 1.1648516744048918e-06
+      },
+      {
+        "rank": 111,
+        "feature": "proto_gmtp",
+        "mean_abs_shap": 1.0989066117813844e-06
+      },
+      {
+        "rank": 112,
+        "feature": "proto_micp",
+        "mean_abs_shap": 1.092832577329358e-06
+      },
+      {
+        "rank": 113,
+        "feature": "proto_xtp",
+        "mean_abs_shap": 1.0515765848970854e-06
+      },
+      {
+        "rank": 114,
+        "feature": "proto_qnx",
+        "mean_abs_shap": 1.0255306233516523e-06
+      },
+      {
+        "rank": 115,
+        "feature": "proto_ipv6-route",
+        "mean_abs_shap": 9.907195521958748e-07
+      },
+      {
+        "rank": 116,
+        "feature": "proto_scps",
+        "mean_abs_shap": 9.694767262866942e-07
+      },
+      {
+        "rank": 117,
+        "feature": "proto_snp",
+        "mean_abs_shap": 9.337103428549053e-07
+      },
+      {
+        "rank": 118,
+        "feature": "proto_encap",
+        "mean_abs_shap": 9.336278099537693e-07
+      },
+      {
+        "rank": 119,
+        "feature": "proto_mobile",
+        "mean_abs_shap": 9.284021962890093e-07
+      },
+      {
+        "rank": 120,
+        "feature": "proto_sdrp",
+        "mean_abs_shap": 9.203727450000138e-07
+      },
+      {
+        "rank": 121,
+        "feature": "proto_xns-idp",
+        "mean_abs_shap": 8.9940088086868e-07
+      },
+      {
+        "rank": 122,
+        "feature": "proto_igmp",
+        "mean_abs_shap": 8.80928431695846e-07
+      },
+      {
+        "rank": 123,
+        "feature": "proto_l2tp",
+        "mean_abs_shap": 8.589601548838072e-07
+      },
+      {
+        "rank": 124,
+        "feature": "proto_compaq-peer",
+        "mean_abs_shap": 8.501551318119128e-07
+      },
+      {
+        "rank": 125,
+        "feature": "proto_vines",
+        "mean_abs_shap": 8.478049123050056e-07
+      },
+      {
+        "rank": 126,
+        "feature": "proto_cpnx",
+        "mean_abs_shap": 8.25782638221114e-07
+      },
+      {
+        "rank": 127,
+        "feature": "proto_ddp",
+        "mean_abs_shap": 8.113427613089409e-07
+      },
+      {
+        "rank": 128,
+        "feature": "proto_idrp",
+        "mean_abs_shap": 7.890528464234956e-07
+      },
+      {
+        "rank": 129,
+        "feature": "proto_eigrp",
+        "mean_abs_shap": 7.237104658668208e-07
+      },
+      {
+        "rank": 130,
+        "feature": "proto_tcf",
+        "mean_abs_shap": 6.556849208981412e-07
+      },
+      {
+        "rank": 131,
+        "feature": "proto_uti",
+        "mean_abs_shap": 5.697670386235847e-07
+      },
+      {
+        "rank": 132,
+        "feature": "proto_icmp",
+        "mean_abs_shap": 5.300848376684433e-07
+      },
+      {
+        "rank": 133,
+        "feature": "proto_ttp",
+        "mean_abs_shap": 5.207561502612811e-07
+      },
+      {
+        "rank": 134,
+        "feature": "proto_i-nlsp",
+        "mean_abs_shap": 5.052077291013302e-07
+      },
+      {
+        "rank": 135,
+        "feature": "proto_iatp",
+        "mean_abs_shap": 4.7636699148353565e-07
+      },
+      {
+        "rank": 136,
+        "feature": "proto_chaos",
+        "mean_abs_shap": 4.602197792598043e-07
+      },
+      {
+        "rank": 137,
+        "feature": "proto_egp",
+        "mean_abs_shap": 4.5425996378956204e-07
+      },
+      {
+        "rank": 138,
+        "feature": "proto_sm",
+        "mean_abs_shap": 3.6713178392009773e-07
+      },
+      {
+        "rank": 139,
+        "feature": "proto_ggp",
+        "mean_abs_shap": 2.90774731383805e-07
+      },
+      {
+        "rank": 140,
+        "feature": "proto_pipe",
+        "mean_abs_shap": 2.1170821542734775e-07
+      },
+      {
+        "rank": 141,
+        "feature": "proto_vrrp",
+        "mean_abs_shap": 1.752463173671992e-07
+      },
+      {
+        "rank": 142,
+        "feature": "proto_3pc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 143,
+        "feature": "proto_bbn-rcc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 144,
+        "feature": "proto_bna",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 145,
+        "feature": "proto_br-sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 146,
+        "feature": "proto_cftp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 147,
+        "feature": "proto_crtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 148,
+        "feature": "proto_dcn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 149,
+        "feature": "proto_ddx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 150,
+        "feature": "proto_emcon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 151,
+        "feature": "proto_etherip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 152,
+        "feature": "proto_hmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 153,
+        "feature": "proto_idpr",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 154,
+        "feature": "proto_ipcomp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 155,
+        "feature": "proto_ipip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 156,
+        "feature": "proto_ipnip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 157,
+        "feature": "proto_ippc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 158,
+        "feature": "proto_ipv6-frag",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 159,
+        "feature": "proto_ipv6-no",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 160,
+        "feature": "proto_ipv6-opts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 161,
+        "feature": "proto_ipx-n-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 162,
+        "feature": "proto_irtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 163,
+        "feature": "proto_iso-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 164,
+        "feature": "proto_leaf-2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 165,
+        "feature": "proto_merit-inp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 166,
+        "feature": "proto_mfe-nsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 167,
+        "feature": "proto_mtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 168,
+        "feature": "proto_nsfnet-igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 169,
+        "feature": "proto_pgm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 170,
+        "feature": "proto_pri-enc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 171,
+        "feature": "proto_prm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 172,
+        "feature": "proto_ptp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 173,
+        "feature": "proto_pup",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 174,
+        "feature": "proto_sccopmce",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 175,
+        "feature": "proto_skip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 176,
+        "feature": "proto_sprite-rpc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 177,
+        "feature": "proto_sps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 178,
+        "feature": "proto_stp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 179,
+        "feature": "proto_tlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 180,
+        "feature": "proto_vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 181,
+        "feature": "proto_wb-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 182,
+        "feature": "state_ECO",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 183,
+        "feature": "state_PAR",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 184,
+        "feature": "state_URN",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 185,
+        "feature": "state_no",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "xgboost",
+    "task": "multiclass",
+    "output_space": "raw_margin",
+    "perturbation": "tree_path_dependent",
+    "feature_names": [
+      "dur",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sload",
+      "dload",
+      "sloss",
+      "dloss",
+      "sinpkt",
+      "dinpkt",
+      "sjit",
+      "djit",
+      "swin",
+      "stcpb",
+      "dtcpb",
+      "dwin",
+      "tcprtt",
+      "synack",
+      "ackdat",
+      "smean",
+      "dmean",
+      "trans_depth",
+      "response_body_len",
+      "ct_src_dport_ltm",
+      "ct_dst_sport_ltm",
+      "is_ftp_login",
+      "ct_ftp_cmd",
+      "ct_flw_http_mthd",
+      "is_sm_ips_ports",
+      "proto_3pc",
+      "proto_a/n",
+      "proto_aes-sp3-d",
+      "proto_any",
+      "proto_argus",
+      "proto_aris",
+      "proto_arp",
+      "proto_ax.25",
+      "proto_bbn-rcc",
+      "proto_bna",
+      "proto_br-sat-mon",
+      "proto_cbt",
+      "proto_cftp",
+      "proto_chaos",
+      "proto_compaq-peer",
+      "proto_cphb",
+      "proto_cpnx",
+      "proto_crtp",
+      "proto_crudp",
+      "proto_dcn",
+      "proto_ddp",
+      "proto_ddx",
+      "proto_dgp",
+      "proto_egp",
+      "proto_eigrp",
+      "proto_emcon",
+      "proto_encap",
+      "proto_etherip",
+      "proto_fc",
+      "proto_fire",
+      "proto_ggp",
+      "proto_gmtp",
+      "proto_gre",
+      "proto_hmp",
+      "proto_i-nlsp",
+      "proto_iatp",
+      "proto_ib",
+      "proto_icmp",
+      "proto_idpr",
+      "proto_idpr-cmtp",
+      "proto_idrp",
+      "proto_ifmp",
+      "proto_igmp",
+      "proto_igp",
+      "proto_il",
+      "proto_ip",
+      "proto_ipcomp",
+      "proto_ipcv",
+      "proto_ipip",
+      "proto_iplt",
+      "proto_ipnip",
+      "proto_ippc",
+      "proto_ipv6",
+      "proto_ipv6-frag",
+      "proto_ipv6-no",
+      "proto_ipv6-opts",
+      "proto_ipv6-route",
+      "proto_ipx-n-ip",
+      "proto_irtp",
+      "proto_isis",
+      "proto_iso-ip",
+      "proto_iso-tp4",
+      "proto_kryptolan",
+      "proto_l2tp",
+      "proto_larp",
+      "proto_leaf-1",
+      "proto_leaf-2",
+      "proto_merit-inp",
+      "proto_mfe-nsp",
+      "proto_mhrp",
+      "proto_micp",
+      "proto_mobile",
+      "proto_mtp",
+      "proto_mux",
+      "proto_narp",
+      "proto_netblt",
+      "proto_nsfnet-igp",
+      "proto_nvp",
+      "proto_ospf",
+      "proto_pgm",
+      "proto_pim",
+      "proto_pipe",
+      "proto_pnni",
+      "proto_pri-enc",
+      "proto_prm",
+      "proto_ptp",
+      "proto_pup",
+      "proto_pvp",
+      "proto_qnx",
+      "proto_rdp",
+      "proto_rsvp",
+      "proto_rvd",
+      "proto_sat-expak",
+      "proto_sat-mon",
+      "proto_sccopmce",
+      "proto_scps",
+      "proto_sctp",
+      "proto_sdrp",
+      "proto_secure-vmtp",
+      "proto_sep",
+      "proto_skip",
+      "proto_sm",
+      "proto_smp",
+      "proto_snp",
+      "proto_sprite-rpc",
+      "proto_sps",
+      "proto_srp",
+      "proto_st2",
+      "proto_stp",
+      "proto_sun-nd",
+      "proto_swipe",
+      "proto_tcf",
+      "proto_tcp",
+      "proto_tlsp",
+      "proto_tp++",
+      "proto_trunk-1",
+      "proto_trunk-2",
+      "proto_ttp",
+      "proto_udp",
+      "proto_unas",
+      "proto_uti",
+      "proto_vines",
+      "proto_visa",
+      "proto_vmtp",
+      "proto_vrrp",
+      "proto_wb-expak",
+      "proto_wb-mon",
+      "proto_wsn",
+      "proto_xnet",
+      "proto_xns-idp",
+      "proto_xtp",
+      "proto_zero",
+      "service_-",
+      "service_dhcp",
+      "service_dns",
+      "service_ftp",
+      "service_ftp-data",
+      "service_http",
+      "service_irc",
+      "service_pop3",
+      "service_radius",
+      "service_smtp",
+      "service_snmp",
+      "service_ssh",
+      "service_ssl",
+      "state_CON",
+      "state_ECO",
+      "state_FIN",
+      "state_INT",
+      "state_PAR",
+      "state_REQ",
+      "state_RST",
+      "state_URN",
+      "state_no"
+    ],
+    "background_rows_used": 0,
+    "output_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "values_shape": [
+      17,
+      185,
+      10
+    ],
+    "base_values_shape": [
+      17,
+      10
+    ],
+    "max_abs_additivity_error": 7.059970812406391e-07,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.03596499999957814,
+    "dataset": "unsw_nb15",
+    "model_key": "xgb_multiclass",
+    "model_sha256": "f570eafda0e182b63aedb510ff9b70fde0379de886115e72a816246926b0c28f",
+    "class_names": [
+      "Analysis",
+      "Backdoor",
+      "DoS",
+      "Exploits",
+      "Fuzzers",
+      "Generic",
+      "Normal",
+      "Reconnaissance",
+      "Shellcode",
+      "Worms"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      8527,
+      8855,
+      9344,
+      12713,
+      18116,
+      19990,
+      22552,
+      36797,
+      39936,
+      42964,
+      43545,
+      44007,
+      44694,
+      44706,
+      49653,
+      50929,
+      52240,
+      54131,
+      63898,
+      64945,
+      69195,
+      71195,
+      73007,
+      75527,
+      76790,
+      77563,
+      78002,
+      81654,
+      83332,
+      85191,
+      91972,
+      96809
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      934,
+      2690,
+      3528,
+      5749,
+      5905,
+      7743,
+      8007,
+      9266,
+      13659,
+      13859,
+      15348,
+      19192,
+      20730,
+      22875,
+      23438,
+      24353
+    ],
+    "global_sample_rows": 16,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "representative_predicted_class",
+        "validation_row_index": 934,
+        "array_row": 16,
+        "explained_class_id": 6,
+        "explained_class_name": "Normal",
+        "actual_class_id": 6,
+        "base_value": -0.07535993307828903,
+        "model_output": 1.7306556701660156,
+        "sum_contributions": 1.8060159503108935,
+        "top_contributions": [
+          {
+            "feature": "ct_src_dport_ltm",
+            "shap_value": 0.8567932844161987
+          },
+          {
+            "feature": "spkts",
+            "shap_value": 0.5656075477600098
+          },
+          {
+            "feature": "synack",
+            "shap_value": -0.3550129532814026
+          },
+          {
+            "feature": "state_INT",
+            "shap_value": 0.33289438486099243
+          },
+          {
+            "feature": "sinpkt",
+            "shap_value": 0.20540481805801392
+          },
+          {
+            "feature": "ackdat",
+            "shap_value": -0.1972099095582962
+          },
+          {
+            "feature": "smean",
+            "shap_value": 0.14232885837554932
+          },
+          {
+            "feature": "sloss",
+            "shap_value": 0.1405920535326004
+          },
+          {
+            "feature": "trans_depth",
+            "shap_value": 0.10660487413406372
+          },
+          {
+            "feature": "tcprtt",
+            "shap_value": -0.10329896956682205
+          },
+          {
+            "feature": "sjit",
+            "shap_value": -0.09653393179178238
+          },
+          {
+            "feature": "dload",
+            "shap_value": 0.09292713552713394
+          },
+          {
+            "feature": "sbytes",
+            "shap_value": 0.08322302997112274
+          },
+          {
+            "feature": "service_-",
+            "shap_value": 0.07073678076267242
+          },
+          {
+            "feature": "service_http",
+            "shap_value": 0.0650598481297493
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/unsw_nb15/explanations/multiclass_xgboost.npz",
+    "array_sha256": "32cf2791f718d266b09b9036c829e12176942e8dc7a6cce0ae9a9b64838e0a36",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "sbytes",
+        "mean_abs_shap": 0.26749443222070113
+      },
+      {
+        "rank": 2,
+        "feature": "ct_src_dport_ltm",
+        "mean_abs_shap": 0.24588068588418538
+      },
+      {
+        "rank": 3,
+        "feature": "smean",
+        "mean_abs_shap": 0.2259897275129333
+      },
+      {
+        "rank": 4,
+        "feature": "proto_udp",
+        "mean_abs_shap": 0.19108041579893326
+      },
+      {
+        "rank": 5,
+        "feature": "service_-",
+        "mean_abs_shap": 0.1739484729765536
+      },
+      {
+        "rank": 6,
+        "feature": "service_http",
+        "mean_abs_shap": 0.1511142994360853
+      },
+      {
+        "rank": 7,
+        "feature": "dmean",
+        "mean_abs_shap": 0.13540133555416106
+      },
+      {
+        "rank": 8,
+        "feature": "dbytes",
+        "mean_abs_shap": 0.12579094993016043
+      },
+      {
+        "rank": 9,
+        "feature": "dload",
+        "mean_abs_shap": 0.11053744823984743
+      },
+      {
+        "rank": 10,
+        "feature": "sloss",
+        "mean_abs_shap": 0.10908107406867203
+      },
+      {
+        "rank": 11,
+        "feature": "synack",
+        "mean_abs_shap": 0.09014439003622102
+      },
+      {
+        "rank": 12,
+        "feature": "service_dns",
+        "mean_abs_shap": 0.0820821318692424
+      },
+      {
+        "rank": 13,
+        "feature": "tcprtt",
+        "mean_abs_shap": 0.0723443789332805
+      },
+      {
+        "rank": 14,
+        "feature": "state_INT",
+        "mean_abs_shap": 0.06535097520390991
+      },
+      {
+        "rank": 15,
+        "feature": "response_body_len",
+        "mean_abs_shap": 0.06123663375938122
+      },
+      {
+        "rank": 16,
+        "feature": "spkts",
+        "mean_abs_shap": 0.04818697607588547
+      },
+      {
+        "rank": 17,
+        "feature": "sinpkt",
+        "mean_abs_shap": 0.045630180680245755
+      },
+      {
+        "rank": 18,
+        "feature": "sload",
+        "mean_abs_shap": 0.041986808926913
+      },
+      {
+        "rank": 19,
+        "feature": "sjit",
+        "mean_abs_shap": 0.04086034839669992
+      },
+      {
+        "rank": 20,
+        "feature": "ackdat",
+        "mean_abs_shap": 0.03757442458511377
+      },
+      {
+        "rank": 21,
+        "feature": "dinpkt",
+        "mean_abs_shap": 0.03560146756535687
+      },
+      {
+        "rank": 22,
+        "feature": "dpkts",
+        "mean_abs_shap": 0.030596446142772037
+      },
+      {
+        "rank": 23,
+        "feature": "dloss",
+        "mean_abs_shap": 0.02952046830596373
+      },
+      {
+        "rank": 24,
+        "feature": "swin",
+        "mean_abs_shap": 0.02059942730811599
+      },
+      {
+        "rank": 25,
+        "feature": "rate",
+        "mean_abs_shap": 0.02059254087616864
+      },
+      {
+        "rank": 26,
+        "feature": "ct_dst_sport_ltm",
+        "mean_abs_shap": 0.020018454656747054
+      },
+      {
+        "rank": 27,
+        "feature": "djit",
+        "mean_abs_shap": 0.019672178580003676
+      },
+      {
+        "rank": 28,
+        "feature": "dur",
+        "mean_abs_shap": 0.017081694327544028
+      },
+      {
+        "rank": 29,
+        "feature": "proto_ospf",
+        "mean_abs_shap": 0.016889483274098893
+      },
+      {
+        "rank": 30,
+        "feature": "trans_depth",
+        "mean_abs_shap": 0.01524762168774032
+      },
+      {
+        "rank": 31,
+        "feature": "dtcpb",
+        "mean_abs_shap": 0.014648932987972785
+      },
+      {
+        "rank": 32,
+        "feature": "stcpb",
+        "mean_abs_shap": 0.011301953468310444
+      },
+      {
+        "rank": 33,
+        "feature": "ct_flw_http_mthd",
+        "mean_abs_shap": 0.008149152012083504
+      },
+      {
+        "rank": 34,
+        "feature": "state_FIN",
+        "mean_abs_shap": 0.004175973096789676
+      },
+      {
+        "rank": 35,
+        "feature": "proto_sctp",
+        "mean_abs_shap": 0.0028648679553953116
+      },
+      {
+        "rank": 36,
+        "feature": "proto_arp",
+        "mean_abs_shap": 0.0028514387400718987
+      },
+      {
+        "rank": 37,
+        "feature": "service_smtp",
+        "mean_abs_shap": 0.0024535178614314645
+      },
+      {
+        "rank": 38,
+        "feature": "is_sm_ips_ports",
+        "mean_abs_shap": 0.002350673236105649
+      },
+      {
+        "rank": 39,
+        "feature": "proto_unas",
+        "mean_abs_shap": 0.0023295734065868602
+      },
+      {
+        "rank": 40,
+        "feature": "service_ftp-data",
+        "mean_abs_shap": 0.002057000988861546
+      },
+      {
+        "rank": 41,
+        "feature": "state_CON",
+        "mean_abs_shap": 0.00203692765451251
+      },
+      {
+        "rank": 42,
+        "feature": "service_ftp",
+        "mean_abs_shap": 0.0007840132475621431
+      },
+      {
+        "rank": 43,
+        "feature": "service_snmp",
+        "mean_abs_shap": 0.0006857056869193912
+      },
+      {
+        "rank": 44,
+        "feature": "service_irc",
+        "mean_abs_shap": 0.0005978507295367308
+      },
+      {
+        "rank": 45,
+        "feature": "proto_pim",
+        "mean_abs_shap": 0.00041245981919928453
+      },
+      {
+        "rank": 46,
+        "feature": "is_ftp_login",
+        "mean_abs_shap": 0.000408853830094813
+      },
+      {
+        "rank": 47,
+        "feature": "service_dhcp",
+        "mean_abs_shap": 0.00020776932875037345
+      },
+      {
+        "rank": 48,
+        "feature": "proto_sep",
+        "mean_abs_shap": 0.00011960903357248754
+      },
+      {
+        "rank": 49,
+        "feature": "service_ssl",
+        "mean_abs_shap": 9.298507302446524e-05
+      },
+      {
+        "rank": 50,
+        "feature": "state_REQ",
+        "mean_abs_shap": 7.486170379706891e-05
+      },
+      {
+        "rank": 51,
+        "feature": "proto_rvd",
+        "mean_abs_shap": 7.46307985536987e-05
+      },
+      {
+        "rank": 52,
+        "feature": "service_radius",
+        "mean_abs_shap": 4.7615320818295e-05
+      },
+      {
+        "rank": 53,
+        "feature": "service_pop3",
+        "mean_abs_shap": 2.9942939454485896e-05
+      },
+      {
+        "rank": 54,
+        "feature": "proto_ipv6",
+        "mean_abs_shap": 1.1086200765930699e-05
+      },
+      {
+        "rank": 55,
+        "feature": "dwin",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 56,
+        "feature": "ct_ftp_cmd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 57,
+        "feature": "proto_3pc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 58,
+        "feature": "proto_a/n",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 59,
+        "feature": "proto_aes-sp3-d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 60,
+        "feature": "proto_any",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 61,
+        "feature": "proto_argus",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 62,
+        "feature": "proto_aris",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 63,
+        "feature": "proto_ax.25",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 64,
+        "feature": "proto_bbn-rcc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 65,
+        "feature": "proto_bna",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 66,
+        "feature": "proto_br-sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 67,
+        "feature": "proto_cbt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 68,
+        "feature": "proto_cftp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 69,
+        "feature": "proto_chaos",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "proto_compaq-peer",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "proto_cphb",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "proto_cpnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "proto_crtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "proto_crudp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "proto_dcn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "proto_ddp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "proto_ddx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "proto_dgp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "proto_egp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 80,
+        "feature": "proto_eigrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 81,
+        "feature": "proto_emcon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 82,
+        "feature": "proto_encap",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 83,
+        "feature": "proto_etherip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 84,
+        "feature": "proto_fc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 85,
+        "feature": "proto_fire",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 86,
+        "feature": "proto_ggp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 87,
+        "feature": "proto_gmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 88,
+        "feature": "proto_gre",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 89,
+        "feature": "proto_hmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 90,
+        "feature": "proto_i-nlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 91,
+        "feature": "proto_iatp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 92,
+        "feature": "proto_ib",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 93,
+        "feature": "proto_icmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 94,
+        "feature": "proto_idpr",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 95,
+        "feature": "proto_idpr-cmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 96,
+        "feature": "proto_idrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 97,
+        "feature": "proto_ifmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 98,
+        "feature": "proto_igmp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 99,
+        "feature": "proto_igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 100,
+        "feature": "proto_il",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 101,
+        "feature": "proto_ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 102,
+        "feature": "proto_ipcomp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 103,
+        "feature": "proto_ipcv",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 104,
+        "feature": "proto_ipip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 105,
+        "feature": "proto_iplt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 106,
+        "feature": "proto_ipnip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 107,
+        "feature": "proto_ippc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 108,
+        "feature": "proto_ipv6-frag",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 109,
+        "feature": "proto_ipv6-no",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 110,
+        "feature": "proto_ipv6-opts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 111,
+        "feature": "proto_ipv6-route",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 112,
+        "feature": "proto_ipx-n-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 113,
+        "feature": "proto_irtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 114,
+        "feature": "proto_isis",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 115,
+        "feature": "proto_iso-ip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 116,
+        "feature": "proto_iso-tp4",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 117,
+        "feature": "proto_kryptolan",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 118,
+        "feature": "proto_l2tp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 119,
+        "feature": "proto_larp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 120,
+        "feature": "proto_leaf-1",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 121,
+        "feature": "proto_leaf-2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 122,
+        "feature": "proto_merit-inp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 123,
+        "feature": "proto_mfe-nsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 124,
+        "feature": "proto_mhrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 125,
+        "feature": "proto_micp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 126,
+        "feature": "proto_mobile",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 127,
+        "feature": "proto_mtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 128,
+        "feature": "proto_mux",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 129,
+        "feature": "proto_narp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 130,
+        "feature": "proto_netblt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 131,
+        "feature": "proto_nsfnet-igp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 132,
+        "feature": "proto_nvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 133,
+        "feature": "proto_pgm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 134,
+        "feature": "proto_pipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 135,
+        "feature": "proto_pnni",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 136,
+        "feature": "proto_pri-enc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 137,
+        "feature": "proto_prm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 138,
+        "feature": "proto_ptp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 139,
+        "feature": "proto_pup",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 140,
+        "feature": "proto_pvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 141,
+        "feature": "proto_qnx",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 142,
+        "feature": "proto_rdp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 143,
+        "feature": "proto_rsvp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 144,
+        "feature": "proto_sat-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 145,
+        "feature": "proto_sat-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 146,
+        "feature": "proto_sccopmce",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 147,
+        "feature": "proto_scps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 148,
+        "feature": "proto_sdrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 149,
+        "feature": "proto_secure-vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 150,
+        "feature": "proto_skip",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 151,
+        "feature": "proto_sm",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 152,
+        "feature": "proto_smp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 153,
+        "feature": "proto_snp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 154,
+        "feature": "proto_sprite-rpc",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 155,
+        "feature": "proto_sps",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 156,
+        "feature": "proto_srp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 157,
+        "feature": "proto_st2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 158,
+        "feature": "proto_stp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 159,
+        "feature": "proto_sun-nd",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 160,
+        "feature": "proto_swipe",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 161,
+        "feature": "proto_tcf",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 162,
+        "feature": "proto_tcp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 163,
+        "feature": "proto_tlsp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 164,
+        "feature": "proto_tp++",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 165,
+        "feature": "proto_trunk-1",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 166,
+        "feature": "proto_trunk-2",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 167,
+        "feature": "proto_ttp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 168,
+        "feature": "proto_uti",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 169,
+        "feature": "proto_vines",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 170,
+        "feature": "proto_visa",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 171,
+        "feature": "proto_vmtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 172,
+        "feature": "proto_vrrp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 173,
+        "feature": "proto_wb-expak",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 174,
+        "feature": "proto_wb-mon",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 175,
+        "feature": "proto_wsn",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 176,
+        "feature": "proto_xnet",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 177,
+        "feature": "proto_xns-idp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 178,
+        "feature": "proto_xtp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 179,
+        "feature": "proto_zero",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 180,
+        "feature": "service_ssh",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 181,
+        "feature": "state_ECO",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 182,
+        "feature": "state_PAR",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 183,
+        "feature": "state_RST",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 184,
+        "feature": "state_URN",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 185,
+        "feature": "state_no",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  }
+]

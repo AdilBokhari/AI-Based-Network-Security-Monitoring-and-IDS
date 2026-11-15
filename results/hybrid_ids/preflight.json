@@ -1,0 +1,405 @@
+{
+  "environment": {
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_total_bytes": 16483872768,
+    "ram_available_bytes_at_start": 599498752,
+    "disk_free_bytes_at_start": 488307154944,
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "joblib": "1.6.0",
+      "pyarrow": "26.0.0",
+      "matplotlib": "3.11.2",
+      "torch": "2.9.1+cpu",
+      "shap": "0.54.1"
+    },
+    "cuda_available_in_final_runtime": false
+  },
+  "raw_files": [
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Monday-WorkingHours.pcap_ISCX.csv",
+      "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851"
+    },
+    {
+      "dataset": "cicids2017",
+      "path": "Network Intrusion dataset(CIC-IDS- 2017)/Wednesday-workingHours.pcap_ISCX.csv",
+      "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/Bot.csv",
+      "sha256": "a8d6319db91465ac8464801c4b27a6697032b29fbb9428a6299a96862cc2ee11"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/Brute Force -Web.csv",
+      "sha256": "7a7b59b0fb1eebcec634b46abe2c20f4fd9a4d2a691545f666e39afeecf9c286"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/Brute Force -XSS.csv",
+      "sha256": "31f75796800b30661718ca9e5e245043201b605efd72d6365bad7de9f81f9def"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DDOS attack-HOIC.csv",
+      "sha256": "e33d32f5a30eac954d873a12ec8db2009d59a1b9575ecd52574dbde67f78d1bc"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DDOS attack-LOIC-UDP.csv",
+      "sha256": "12424e00a4dfb7c445fd177f3f7934e36a8453518a9601d75f5fc3d2783ec12f"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DDoS attacks-LOIC-HTTP.csv",
+      "sha256": "37fb5de5610f76ce4d601f14def746e82013ec391e31c5a329f611e462712e31"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DoS attacks-GoldenEye.csv",
+      "sha256": "4da1c5cfc244a58338565db8fbcfc1f318deaf1fd75c19535cb4aacf449e7093"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DoS attacks-Hulk.csv",
+      "sha256": "3f23bdccdcba785cc43e7d71817daab18d68578c65ebe9bd56a58ca322749207"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DoS attacks-SlowHTTPTest.csv",
+      "sha256": "474d9333b74afe70dd536b17e2d76767882924b529463a1a1c85e90e875e5f3e"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/DoS attacks-Slowloris.csv",
+      "sha256": "570e390a2a9ac44629171da60fb078c0b59987a934ff6e762d026535316cb1c7"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/FTP-BruteForce.csv",
+      "sha256": "806d3d58316b7e3c1900a44f8122cab208e70bb8885431c8336b9b8511002530"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/Infilteration.csv",
+      "sha256": "13eae2976ed12736faa0fcd4ddfe7adbc6f41a194d4edc243e8ae9be116c473e"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/SQL Injection.csv",
+      "sha256": "00c96227ec4c71894f8697a1ecd3dea38d3c0f099975351a9efa6dc9b4eb6920"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "path": "CSE-CIC-IDS2018/SSH-Bruteforce.csv",
+      "sha256": "0b05e7364685feb0960cfad3d0fdf03f78b54c258495b8c3e700830865c29c7c"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "path": "UNSW-NB15/UNSW_NB15_testing-set.parquet",
+      "sha256": "a0270aeb2219aaa686551cdf6d4f94c4478b69f819225176149606cd1492d5e1"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "path": "UNSW-NB15/UNSW_NB15_training-set.parquet",
+      "sha256": "f6989e65032e75770f37a5fa64d1d556effd6ac6240c99b0ab4df73b490c1918"
+    }
+  ],
+  "prior_supervised_models": [
+    {
+      "directory": "models/supervised/cicids2017/binary/random_forest/balanced",
+      "model_sha256": "ff6ce7c991299a4ccdc8d145f123ec2f902615d2c23c07fea730f0b28a5dc6c3"
+    },
+    {
+      "directory": "models/supervised/cicids2017/binary/random_forest/unweighted",
+      "model_sha256": "f76f3d73e4ed63a47a6efbc89f8943afa49dc59f1da304e57db6a15c35a2047f"
+    },
+    {
+      "directory": "models/supervised/cicids2017/binary/xgboost/balanced",
+      "model_sha256": "eb85188dd297ac26d9d00b9c9da4272abd4909f361635ccd1ea1fce3bca1ce6e"
+    },
+    {
+      "directory": "models/supervised/cicids2017/binary/xgboost/unweighted",
+      "model_sha256": "2060a1d5a75325ab3b7b53993bfc0f55ff4f01d1072c4cdd88de48561a351822"
+    },
+    {
+      "directory": "models/supervised/cicids2017/multiclass/random_forest/balanced",
+      "model_sha256": "ffcb137b53e3650aeb294f4ecef9fada36461449a8e17bef2df22953215456f7"
+    },
+    {
+      "directory": "models/supervised/cicids2017/multiclass/random_forest/unweighted",
+      "model_sha256": "aab7dbcbc4541b92e023fc0c923d3249e4664ddc966e428e6cafe1299ac6a0a3"
+    },
+    {
+      "directory": "models/supervised/cicids2017/multiclass/xgboost/balanced",
+      "model_sha256": "bf30600cf810e7b6e2677868e998be37ee21f9e13e352e10e05a975b0e0ca102"
+    },
+    {
+      "directory": "models/supervised/cicids2017/multiclass/xgboost/unweighted",
+      "model_sha256": "e3340a83f46cf985999e990b7ac64f798b5d572a2336445de23294e4526a62a0"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/binary/random_forest/balanced",
+      "model_sha256": "f4c504a14e5b60db5f932163e253190257502a3b81b6bb320901ed3c68cae3a4"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/binary/random_forest/unweighted",
+      "model_sha256": "ec48de7069d607442d28454be9a4cccd594363f04f1aff66bfe3e2841b1e2385"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/binary/xgboost/balanced",
+      "model_sha256": "d2f835cf1ea6499b5a8267d8401f18c94f16506a9ffb3a6534095f54b23f847d"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/binary/xgboost/unweighted",
+      "model_sha256": "1745f9592831bc6af227de4e1ad37ac88a737861a8881543e92e32eba03fce2d"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/multiclass/random_forest/balanced",
+      "model_sha256": "ede354390ca9e52b0a81e8906d4bbaff48aaac678e0ee9171995e62edc08cd73"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/multiclass/random_forest/unweighted",
+      "model_sha256": "e7b6b0e14b7a1feb3cf7f089821eb4f5d3c63d800e489ee88395a4226daa718c"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/multiclass/xgboost/balanced",
+      "model_sha256": "574933813d97086749cf2c7fb860587f1d286d639384cd347b6b45b3d08db464"
+    },
+    {
+      "directory": "models/supervised/cse_cic_ids2018/multiclass/xgboost/unweighted",
+      "model_sha256": "2d0c6ed89f4e1b85cab32e1f15651adac740f77ee9a751d6f9b06e1dd9f8cacf"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/binary/random_forest/balanced",
+      "model_sha256": "9927116f634c033bd3acce920d27119aa9bc6e6523c7cb8b2607036d3d8d268b"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/binary/random_forest/unweighted",
+      "model_sha256": "d707a1cbc567e48233330d66994383fa976ff73fc827b0b7eede35b42a9d764c"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/binary/xgboost/balanced",
+      "model_sha256": "39c9448947c6953cd0b0949e755d6bc035fd7a614a85c58aeaa2e2b4ca39cc70"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/binary/xgboost/unweighted",
+      "model_sha256": "eb0db18917d7e058c566e27ab9cb6453789bee1bddb493d91a9d05abb62ce61c"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/multiclass/random_forest/balanced",
+      "model_sha256": "ffec47f20bc41a8be07a40b6421b5f22887c78a00082ca5eb5cb807fe9dc29c4"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/multiclass/random_forest/unweighted",
+      "model_sha256": "b95dab8331f1362119a4616efd0b4ede326c91b6510e95a7a47c9d813a99c303"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/multiclass/xgboost/balanced",
+      "model_sha256": "f570eafda0e182b63aedb510ff9b70fde0379de886115e72a816246926b0c28f"
+    },
+    {
+      "directory": "models/supervised/unsw_nb15/multiclass/xgboost/unweighted",
+      "model_sha256": "f002c3931fe157430f9959010d422a1284313cd81b345f369b62ebe813767f3f"
+    }
+  ],
+  "notebooks": [
+    {
+      "path": "notebooks/04_supervised_model_training_and_evaluation.ipynb",
+      "sha256": "d2a0cf11fffc2369d256d34c5fab8e54ff6c2479e465a1c6b25fb0e1ec5e366c",
+      "executed_code_cells": 13,
+      "png_outputs": 96
+    },
+    {
+      "path": "notebooks/05_autoencoder_anomaly_detection.ipynb",
+      "sha256": "39fd4f34fe45f19264991088013c2573e40e6f1cb073922b6b0f5c2de218f398",
+      "executed_code_cells": 14,
+      "png_outputs": 31
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "unsw_nb15",
+      "split_rows": {
+        "train": 99248,
+        "validation": 24983,
+        "test": 82332
+      },
+      "binary_classes": [
+        "benign",
+        "malicious"
+      ],
+      "supervised_features": 185,
+      "ae_features": 56,
+      "components": {
+        "rf": {
+          "directory": "models/supervised/unsw_nb15/binary/random_forest/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.9298670891823374
+        },
+        "xgb": {
+          "directory": "models/supervised/unsw_nb15/binary/xgboost/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.9222626776606089
+        },
+        "rf_multiclass": {
+          "directory": "models/supervised/unsw_nb15/multiclass/random_forest/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.5200376145632373
+        },
+        "xgb_multiclass": {
+          "directory": "models/supervised/unsw_nb15/multiclass/xgboost/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.521924160811321
+        },
+        "autoencoder": {
+          "directory": "models/anomaly_detection/unsw_nb15",
+          "threshold": {
+            "method": "percentile_99",
+            "value": 2.8118372274539682,
+            "percentile": 99,
+            "uses_attack_validation_labels": false,
+            "benign_calibration_rows": 10381,
+            "observed_benign_validation_fpr": 0.009921972834986996,
+            "primary": true
+          }
+        }
+      }
+    },
+    {
+      "dataset": "cicids2017",
+      "split_rows": {
+        "train": 1981489,
+        "validation": 429878,
+        "test": 419376
+      },
+      "binary_classes": [
+        "benign",
+        "malicious"
+      ],
+      "supervised_features": 76,
+      "ae_features": 76,
+      "components": {
+        "rf": {
+          "directory": "models/supervised/cicids2017/binary/random_forest/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.993337710489529
+        },
+        "xgb": {
+          "directory": "models/supervised/cicids2017/binary/xgboost/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.9916520260826066
+        },
+        "rf_multiclass": {
+          "directory": "models/supervised/cicids2017/multiclass/random_forest/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.7786051311722489
+        },
+        "xgb_multiclass": {
+          "directory": "models/supervised/cicids2017/multiclass/xgboost/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.7370167038834929
+        },
+        "autoencoder": {
+          "directory": "models/anomaly_detection/cicids2017",
+          "threshold": {
+            "method": "percentile_99",
+            "value": 0.38230543210489526,
+            "percentile": 99,
+            "uses_attack_validation_labels": false,
+            "benign_calibration_rows": 343653,
+            "observed_benign_validation_fpr": 0.01000136765865568,
+            "primary": true
+          }
+        }
+      }
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "split_rows": {
+        "train": 6623747,
+        "validation": 1577379,
+        "test": 1424022
+      },
+      "binary_classes": [
+        "benign",
+        "malicious"
+      ],
+      "supervised_features": 79,
+      "ae_features": 79,
+      "components": {
+        "rf": {
+          "directory": "models/supervised/cse_cic_ids2018/binary/random_forest/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.9791767587372986
+        },
+        "xgb": {
+          "directory": "models/supervised/cse_cic_ids2018/binary/xgboost/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.9797479751670246
+        },
+        "rf_multiclass": {
+          "directory": "models/supervised/cse_cic_ids2018/multiclass/random_forest/unweighted",
+          "weighting": "unweighted",
+          "validation_macro_f1": 0.7523043193584195
+        },
+        "xgb_multiclass": {
+          "directory": "models/supervised/cse_cic_ids2018/multiclass/xgboost/balanced",
+          "weighting": "balanced",
+          "validation_macro_f1": 0.6301929736579532
+        },
+        "autoencoder": {
+          "directory": "models/anomaly_detection/cse_cic_ids2018",
+          "threshold": {
+            "method": "percentile_99",
+            "value": 0.20659109342036786,
+            "percentile": 99,
+            "uses_attack_validation_labels": false,
+            "benign_calibration_rows": 1028823,
+            "observed_benign_validation_fpr": 0.010000748428058082,
+            "primary": true
+          }
+        }
+      }
+    }
+  ],
+  "frozen_component_models": 15,
+  "retrained_models": 0
+}

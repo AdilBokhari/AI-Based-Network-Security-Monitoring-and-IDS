@@ -1,0 +1,676 @@
+[
+  {
+    "figure": 1,
+    "path": "tmp/week5_figures/001.png",
+    "titles": [
+      "Dataset-specific frozen-component hybrid IDS"
+    ],
+    "sha256": "e45c9d541b419615d15193951e5b10fd61627652f74650d0796d55078649a06e"
+  },
+  {
+    "figure": 2,
+    "path": "tmp/week5_figures/002.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "bd4726c004f36c49aadd71aa9df86d946470224762f616d7ba369c761451106c"
+  },
+  {
+    "figure": 3,
+    "path": "tmp/week5_figures/003.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "c5d4106788d6d92341685f65688114f97dac8bf1d4c6395e63759ac77d566126"
+  },
+  {
+    "figure": 4,
+    "path": "tmp/week5_figures/004.png",
+    "titles": [
+      "UNSW-NB15 rf_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "cbe52c84d12b1a80fe9613d2faf432226e7996ddf21be71bb31aa72eff0a39f0"
+  },
+  {
+    "figure": 5,
+    "path": "tmp/week5_figures/005.png",
+    "titles": [
+      "UNSW-NB15 xgb_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "937b884d3c52d10f68182b886acd73d04d44f1242a977366317bbf5fcd3a2ac6"
+  },
+  {
+    "figure": 6,
+    "path": "tmp/week5_figures/006.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "daaf00eaddd34fbd68cf25a459b3760be90c1fa31a03147e7fac0cfa1d0a0ddc"
+  },
+  {
+    "figure": 7,
+    "path": "tmp/week5_figures/007.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "69f352424e8fa08260606195652c407a1367c91b0bf5d0c8c4d1f986678dfa0f"
+  },
+  {
+    "figure": 8,
+    "path": "tmp/week5_figures/008.png",
+    "titles": [
+      "CICIDS2017 rf_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "cc0320cdfb4e2108597b9747194f000b5a6510688182ac755ee682f11cd3f52b"
+  },
+  {
+    "figure": 9,
+    "path": "tmp/week5_figures/009.png",
+    "titles": [
+      "CICIDS2017 xgb_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "98f256ed63a209bd2d05c112519f841409149f3f9ce3cbf5ae913035ba99585f"
+  },
+  {
+    "figure": 10,
+    "path": "tmp/week5_figures/010.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "648b754576b9f847159ae54b535f9113b2813a76b88a54e153fd214d280e8d28"
+  },
+  {
+    "figure": 11,
+    "path": "tmp/week5_figures/011.png",
+    "titles": [
+      "random_forest",
+      "xgboost",
+      "autoencoder",
+      "rf_or_ae",
+      "rf_and_ae",
+      "xgb_or_ae",
+      "xgb_and_ae",
+      "vote_tie_benign",
+      "vote_tie_alert",
+      "soft_vote",
+      "soft_or_ae",
+      "soft_and_ae",
+      "majority_three",
+      "confidence_aware"
+    ],
+    "sha256": "b61cfc43de055a940d0d13ec36ac99ca16d93c4be14a63fa5cde41606465c63c"
+  },
+  {
+    "figure": 12,
+    "path": "tmp/week5_figures/012.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "98d0ab51672f7198f932d44d66c739e73354e6805e9abb46492e2fdd04d34cdd"
+  },
+  {
+    "figure": 13,
+    "path": "tmp/week5_figures/013.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb_multiclass: full-test category confusion\ncounts annotated; color = log(1+count)"
+    ],
+    "sha256": "40a04216302bea455e065411a3d365c8423c9f5e756ff3e0494960aace29fdac"
+  },
+  {
+    "figure": 14,
+    "path": "tmp/week5_figures/014.png",
+    "titles": [
+      "Accuracy and F1",
+      "Detection and false alarms",
+      "Continuous-score ranking"
+    ],
+    "sha256": "22b9cae2876349d7b4a12a5ca71257698d99da1ed0afb2b89db6deae9ff88033"
+  },
+  {
+    "figure": 15,
+    "path": "tmp/week5_figures/015.png",
+    "titles": [
+      "UNSW-NB15: ROC",
+      "Precision-recall (all records)"
+    ],
+    "sha256": "71d506706f3e9bf78736fb0711b347cfb7ecca273302897b122c270996216920"
+  },
+  {
+    "figure": 16,
+    "path": "tmp/week5_figures/016.png",
+    "titles": [
+      "UNSW-NB15: false alarms versus detection"
+    ],
+    "sha256": "ef23489cc5dd57e963335e6c052cb977fd42eef000ae49281ecfc1c6699806b7"
+  },
+  {
+    "figure": 17,
+    "path": "tmp/week5_figures/017.png",
+    "titles": [
+      "Isolated measured component stages",
+      "Shared diagnostic interface plus each decision rule"
+    ],
+    "sha256": "9b04314ac1a383c5578c85b6ce3e67a1ee06a8bdcdcc5e105e744c8c06306f9b"
+  },
+  {
+    "figure": 18,
+    "path": "tmp/week5_figures/018.png",
+    "titles": [
+      "Accuracy and F1",
+      "Detection and false alarms",
+      "Continuous-score ranking"
+    ],
+    "sha256": "4fdb6a7c30d99201f38e8f6469839373eeb55996831df467e2e314f635a98db0"
+  },
+  {
+    "figure": 19,
+    "path": "tmp/week5_figures/019.png",
+    "titles": [
+      "CICIDS2017: ROC",
+      "Precision-recall (all records)"
+    ],
+    "sha256": "a9fb457b8f3f40f2a4bbbbcc153fa42b83ac9601e8127deabf89a78126fb7beb"
+  },
+  {
+    "figure": 20,
+    "path": "tmp/week5_figures/020.png",
+    "titles": [
+      "CICIDS2017: false alarms versus detection"
+    ],
+    "sha256": "eb95ebf233d81db5016d58fc70891b9138a31bbb3ea926111a5d56102a60c912"
+  },
+  {
+    "figure": 21,
+    "path": "tmp/week5_figures/021.png",
+    "titles": [
+      "Isolated measured component stages",
+      "Shared diagnostic interface plus each decision rule"
+    ],
+    "sha256": "5d5dc0f30ed83c2b653ade1495587e259cdc140451071a7f0f39732182965b94"
+  },
+  {
+    "figure": 22,
+    "path": "tmp/week5_figures/022.png",
+    "titles": [
+      "Accuracy and F1",
+      "Detection and false alarms",
+      "Continuous-score ranking"
+    ],
+    "sha256": "ade76ee4d49f3678602edfb75b3b102a175c56dabfdf00b6cd78428b4ef18e97"
+  },
+  {
+    "figure": 23,
+    "path": "tmp/week5_figures/023.png",
+    "titles": [
+      "CSE-CIC-IDS2018: ROC",
+      "Precision-recall (all records)"
+    ],
+    "sha256": "839c9f75a87419816c57d78a87fb128d65d764b06e7822fed471aa25b16f86c4"
+  },
+  {
+    "figure": 24,
+    "path": "tmp/week5_figures/024.png",
+    "titles": [
+      "CSE-CIC-IDS2018: false alarms versus detection"
+    ],
+    "sha256": "397c654d870da0e30e95ee8ebfc75c464d32ea06ea45aa0397e08d373a371cf6"
+  },
+  {
+    "figure": 25,
+    "path": "tmp/week5_figures/025.png",
+    "titles": [
+      "Isolated measured component stages",
+      "Shared diagnostic interface plus each decision rule"
+    ],
+    "sha256": "4c51a86f1dd5e0c71961016677d5b8aa9623f35dd24b0e2a5b260a037020c855"
+  },
+  {
+    "figure": 26,
+    "path": "tmp/week5_figures/026.png",
+    "titles": [
+      "UNSW-NB15 rf: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "cdc8b4a929384846dc4b651e073a4decaa6249f71842151478b7d39fbd28e2e6"
+  },
+  {
+    "figure": 27,
+    "path": "tmp/week5_figures/027.png",
+    "titles": [
+      "UNSW-NB15 rf: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "34c7a408eef99ddc390736b84257fe3c3a59e6bd68f4758e9f19ca8afc3ed681"
+  },
+  {
+    "figure": 28,
+    "path": "tmp/week5_figures/028.png",
+    "titles": [
+      "UNSW-NB15 rf true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "a5c5637c536834d482efc43164c0dd5a692ea507ad03e36ed4593f927b32d2cb"
+  },
+  {
+    "figure": 29,
+    "path": "tmp/week5_figures/029.png",
+    "titles": [
+      "UNSW-NB15 rf true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "86e04d3f38c6951b826af02e9f8f9450a425a99d068fbdd8b6c5a316ceb2e308"
+  },
+  {
+    "figure": 30,
+    "path": "tmp/week5_figures/030.png",
+    "titles": [
+      "UNSW-NB15 rf false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "70b98cefa23e24167cdc351e743f6766dbe27c14affc78183982c740163625ac"
+  },
+  {
+    "figure": 31,
+    "path": "tmp/week5_figures/031.png",
+    "titles": [
+      "UNSW-NB15 rf false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "adbef3edbe1c25c80a3759c267c217cde394a7f7738738b9f49afd0e064ec334"
+  },
+  {
+    "figure": 32,
+    "path": "tmp/week5_figures/032.png",
+    "titles": [
+      "UNSW-NB15 xgb: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "f86dcc90ccdde0b3c33fe1707be404c891ec62d053f62bdf1c611d901aee26aa"
+  },
+  {
+    "figure": 33,
+    "path": "tmp/week5_figures/033.png",
+    "titles": [
+      "UNSW-NB15 xgb: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "4a3bbb9cee4a37b5e6c5ba719970d4cfe2c1518ee7b825498ba0b733063e0509"
+  },
+  {
+    "figure": 34,
+    "path": "tmp/week5_figures/034.png",
+    "titles": [
+      "UNSW-NB15 xgb true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "908d90ce084b1ca0f0dea430a63a21fd7dafbcf950d91b6bcccb8ef9aecbed5a"
+  },
+  {
+    "figure": 35,
+    "path": "tmp/week5_figures/035.png",
+    "titles": [
+      "UNSW-NB15 xgb true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "2e647ebe609943e14fa268d1fba8b76541783ee2045aeabdf93bcf6185aca243"
+  },
+  {
+    "figure": 36,
+    "path": "tmp/week5_figures/036.png",
+    "titles": [
+      "UNSW-NB15 xgb false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "8d876b828e604bc700987a9cc6de4d4ec1dd044a6cad50bb15670971e67a0f8b"
+  },
+  {
+    "figure": 37,
+    "path": "tmp/week5_figures/037.png",
+    "titles": [
+      "UNSW-NB15 xgb false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "3516185ddde772625f73b15dd0b374fe9a2d5e37f3e7573eb6e0d34948d9d067"
+  },
+  {
+    "figure": 38,
+    "path": "tmp/week5_figures/038.png",
+    "titles": [
+      "UNSW-NB15 rf_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "0b5dbf3512962fec6c3ea9646a5ca2a2fb5ff2a202a502859bb17ac7d29f3539"
+  },
+  {
+    "figure": 39,
+    "path": "tmp/week5_figures/039.png",
+    "titles": [
+      "UNSW-NB15 rf_multiclass representative_predicted_class\nexplained class: Normal; probability"
+    ],
+    "sha256": "5887085d7b9af567c4590731ccb782069315f26d649392ac4a2a366730d14842"
+  },
+  {
+    "figure": 40,
+    "path": "tmp/week5_figures/040.png",
+    "titles": [
+      "UNSW-NB15 xgb_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "d926a76dce1b30674886af23f6f57b028069649fbf69efc5ea8d35c132d65bb7"
+  },
+  {
+    "figure": 41,
+    "path": "tmp/week5_figures/041.png",
+    "titles": [
+      "UNSW-NB15 xgb_multiclass representative_predicted_class\nexplained class: Normal; raw_margin"
+    ],
+    "sha256": "b90549ba081c85dfeab9a95558a6cf024d504c9990ae9d56ffb0f019fc1f0119"
+  },
+  {
+    "figure": 42,
+    "path": "tmp/week5_figures/042.png",
+    "titles": [
+      "CICIDS2017 rf: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "03602fd0986e4225ea1138120579758f1485f8e27c8de6b50fa7acefb7cbe0e4"
+  },
+  {
+    "figure": 43,
+    "path": "tmp/week5_figures/043.png",
+    "titles": [
+      "CICIDS2017 rf: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "ab731b2b2da04f0d23e805cae853edd876ba58d6a5eae43209a0592acf88b99b"
+  },
+  {
+    "figure": 44,
+    "path": "tmp/week5_figures/044.png",
+    "titles": [
+      "CICIDS2017 rf true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "ce8cc2d168243e4894cdbed4071e2d5540121fbdef2424bc783f9ef8d3c2ce36"
+  },
+  {
+    "figure": 45,
+    "path": "tmp/week5_figures/045.png",
+    "titles": [
+      "CICIDS2017 rf true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "493f430196f8122f6c696d71e77464ee41d0e1d8647d09a1aa9941a69c492344"
+  },
+  {
+    "figure": 46,
+    "path": "tmp/week5_figures/046.png",
+    "titles": [
+      "CICIDS2017 rf false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "edfab8a20cb9bac14522681295ff915782a52f92f244aa1499e239e9a8fecd50"
+  },
+  {
+    "figure": 47,
+    "path": "tmp/week5_figures/047.png",
+    "titles": [
+      "CICIDS2017 rf false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "fe859aafadc7f1caf431593c7e8cb49dfe64518a5efb49199e0689673af78093"
+  },
+  {
+    "figure": 48,
+    "path": "tmp/week5_figures/048.png",
+    "titles": [
+      "CICIDS2017 xgb: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "517475a4df32ad38381ab85ea7595b32e95f9279129f879a5b8b1d6173453b76"
+  },
+  {
+    "figure": 49,
+    "path": "tmp/week5_figures/049.png",
+    "titles": [
+      "CICIDS2017 xgb: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "db88551cd33ae1bf5782b39ca3a95c810771bef10a554722013b537a70c183a2"
+  },
+  {
+    "figure": 50,
+    "path": "tmp/week5_figures/050.png",
+    "titles": [
+      "CICIDS2017 xgb true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "4e2465fb99c136e4b11f52299cdb5e71c5833c7c8c30ef84acd9591219f7afff"
+  },
+  {
+    "figure": 51,
+    "path": "tmp/week5_figures/051.png",
+    "titles": [
+      "CICIDS2017 xgb true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "c7f579725bed9285f2302754aa356ec370751a369f58909e22373ed71a618c6c"
+  },
+  {
+    "figure": 52,
+    "path": "tmp/week5_figures/052.png",
+    "titles": [
+      "CICIDS2017 xgb false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "da17b6a0c1b747338c386da34ecf7c0af06982066a788aff85662f2de773e013"
+  },
+  {
+    "figure": 53,
+    "path": "tmp/week5_figures/053.png",
+    "titles": [
+      "CICIDS2017 xgb false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "d3603d2dd701ec9a74b27f1b1fffae61747cd14a1351ed6b28207b8a7aee703c"
+  },
+  {
+    "figure": 54,
+    "path": "tmp/week5_figures/054.png",
+    "titles": [
+      "CICIDS2017 rf_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "5ba6dceea872f3ac47bcc046637262a7558f5d6ccd6f0e267595bfd7daf927d4"
+  },
+  {
+    "figure": 55,
+    "path": "tmp/week5_figures/055.png",
+    "titles": [
+      "CICIDS2017 rf_multiclass representative_predicted_class\nexplained class: BENIGN; probability"
+    ],
+    "sha256": "430ce764c0c185ddaa0038a6ca2909ba533796674f80583ad5fab299d41c7aa7"
+  },
+  {
+    "figure": 56,
+    "path": "tmp/week5_figures/056.png",
+    "titles": [
+      "CICIDS2017 xgb_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "6d0b536e51778f3b841e51dc3dd2cd9960e02ad945de69c0e05e01f568f1ff7b"
+  },
+  {
+    "figure": 57,
+    "path": "tmp/week5_figures/057.png",
+    "titles": [
+      "CICIDS2017 xgb_multiclass representative_predicted_class\nexplained class: BENIGN; raw_margin"
+    ],
+    "sha256": "e05f75f501314f30d8381082f54b8d21e0bd6e16d6b6bda83ad893538a4fbafb"
+  },
+  {
+    "figure": 58,
+    "path": "tmp/week5_figures/058.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "04aec49813ada2adf70e739e796b28c330a841b7d1152237226b29f85e5b22cc"
+  },
+  {
+    "figure": 59,
+    "path": "tmp/week5_figures/059.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "89dadeeb24eeee4289d1c4b1799710103380375a32899147d20ec6bf2a4c0503"
+  },
+  {
+    "figure": 60,
+    "path": "tmp/week5_figures/060.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "54a70176762a1e5a538de812ab2a5525c1971ff45eb9243e56ce2cbd62673dad"
+  },
+  {
+    "figure": 61,
+    "path": "tmp/week5_figures/061.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "05ceee9962f253bc6a668ca1fc0a09508c9b451857c72e22c98b1a62f9c0cf75"
+  },
+  {
+    "figure": 62,
+    "path": "tmp/week5_figures/062.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "cb59a2c91ac9f298b647c05ac94309aaaff3fea6d85e3f1117546803f668d91f"
+  },
+  {
+    "figure": 63,
+    "path": "tmp/week5_figures/063.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "01c32a4a8765c99d5303b82a89306c21b1e8b827110afa452243c4e4da4c0953"
+  },
+  {
+    "figure": 64,
+    "path": "tmp/week5_figures/064.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb: sampled validation SHAP summary/beeswarm\nmalicious class 1, probability"
+    ],
+    "sha256": "6f903730c5ae89a1126b9eb1fcb4c16aac6708dc92009e0bb6ce4e883d1ef8c0"
+  },
+  {
+    "figure": 65,
+    "path": "tmp/week5_figures/065.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb: mean absolute SHAP\n128 validation rows; probability units"
+    ],
+    "sha256": "a596c97799060e2a16679f7f6cc3e429f72f3a93c16bd6eeb905d4aa0affd6ba"
+  },
+  {
+    "figure": 66,
+    "path": "tmp/week5_figures/066.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb true_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "8278e47eff972896ffa9c48ff278075d476b6dd467f28692f3bfb0f2a3b54bdf"
+  },
+  {
+    "figure": 67,
+    "path": "tmp/week5_figures/067.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb true_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "3623ece94b0ec9c6b95a384c013bef6112d434ad6e37e1c3d458529d82d97535"
+  },
+  {
+    "figure": 68,
+    "path": "tmp/week5_figures/068.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb false_positive\nexplained class: malicious; probability"
+    ],
+    "sha256": "2c3f77954595116de4fab8e83649dfb631ed48589a6580463fa10f4e19b3af36"
+  },
+  {
+    "figure": 69,
+    "path": "tmp/week5_figures/069.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb false_negative\nexplained class: malicious; probability"
+    ],
+    "sha256": "ca482d05c765dd99bcbcd49829dd9cf9f15d77d88730b65a3c7a3a68d3daa93d"
+  },
+  {
+    "figure": 70,
+    "path": "tmp/week5_figures/070.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "f729b05ba84cadab2953b9a6316f3ca8dfad44e15e3de7cb6040a0de48ad31f7"
+  },
+  {
+    "figure": 71,
+    "path": "tmp/week5_figures/071.png",
+    "titles": [
+      "CSE-CIC-IDS2018 rf_multiclass representative_predicted_class\nexplained class: Benign; probability"
+    ],
+    "sha256": "5064453d09d4b2c5a9d3b1a5d6c06232e23fc953ed3c99f47a74a51bdf1ef8e1"
+  },
+  {
+    "figure": 72,
+    "path": "tmp/week5_figures/072.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb_multiclass: sampled multiclass importance"
+    ],
+    "sha256": "0a423fe5d6c7cdd1c511f1d2ebced7b96e65ab3ce36483b31bac880e74796f4b"
+  },
+  {
+    "figure": 73,
+    "path": "tmp/week5_figures/073.png",
+    "titles": [
+      "CSE-CIC-IDS2018 xgb_multiclass representative_predicted_class\nexplained class: Infiltration; raw_margin"
+    ],
+    "sha256": "5f4996c465e1cf8ddc24f393d9e265d16d37692aa0f62a8b66ee01f8da706eeb"
+  }
+]

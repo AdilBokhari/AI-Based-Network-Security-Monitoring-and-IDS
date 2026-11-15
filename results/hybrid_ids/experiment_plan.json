@@ -1,0 +1,66 @@
+{
+  "protocol": "week5-frozen-components-v1",
+  "datasets": [
+    "unsw_nb15",
+    "cicids2017",
+    "cse_cic_ids2018"
+  ],
+  "seed": 42,
+  "cpu_threads": 2,
+  "device": "cpu",
+  "batch_size": 8192,
+  "timing_repeats": 3,
+  "selection_metric": "validation binary macro_f1",
+  "tie_break": "first candidate in declared order",
+  "component_selection": "highest Week 3 validation macro-F1 within each target/family; unweighted precedes balanced on exact ties",
+  "strategy_order": [
+    "random_forest",
+    "xgboost",
+    "autoencoder",
+    "rf_or_ae",
+    "rf_and_ae",
+    "xgb_or_ae",
+    "xgb_and_ae",
+    "vote_tie_benign",
+    "vote_tie_alert",
+    "soft_vote",
+    "soft_or_ae",
+    "soft_and_ae",
+    "majority_three",
+    "confidence_aware"
+  ],
+  "rf_soft_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "anomaly_weights": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "confidence_boundaries": [
+    0.35,
+    0.5,
+    0.65
+  ],
+  "anomaly_normalization": "a=E/(E+T), using the frozen Week 4 benign-validation P99 threshold T; a>0.5 iff E>T",
+  "primary_selection": "best validation macro-F1 across all standalone/fusion group winners; also report best fusion separately",
+  "resampling": false,
+  "shap": {
+    "seed": 42,
+    "background_rows": 32,
+    "binary_global_validation_rows": 128,
+    "multiclass_validation_rows": 16,
+    "local_cases": [
+      "true_negative",
+      "true_positive",
+      "false_positive",
+      "false_negative"
+    ],
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "binary_output": "malicious class 1 probability, interventional TreeExplainer with uniform training background",
+    "multiclass_output": "predicted-class tree-path-dependent SHAP; RF probability, XGBoost raw margin",
+    "max_display": 15
+  }
+}

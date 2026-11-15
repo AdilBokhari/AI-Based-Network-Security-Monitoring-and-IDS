@@ -1,0 +1,145 @@
+{
+  "audited_utc": "2026-11-15T14:42:59.011383+00:00",
+  "datasets": [
+    {
+      "dataset": "unsw_nb15",
+      "recomputed_records": {
+        "validation": 24983,
+        "test": 82332
+      },
+      "frozen_selection_reproduced": true,
+      "all_predictions_metrics_and_categories_reproduced": true,
+      "prior_standalone_metrics_reproduced": true,
+      "reloaded_reordered_frame_verified": true,
+      "shap": [
+        {
+          "model_key": "rf",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "rf_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "raw_margin",
+          "source_inputs_and_additivity_verified": true
+        }
+      ],
+      "full_test_timing_repetitions": 3
+    },
+    {
+      "dataset": "cicids2017",
+      "recomputed_records": {
+        "validation": 429878,
+        "test": 419376
+      },
+      "frozen_selection_reproduced": true,
+      "all_predictions_metrics_and_categories_reproduced": true,
+      "prior_standalone_metrics_reproduced": true,
+      "reloaded_reordered_frame_verified": true,
+      "shap": [
+        {
+          "model_key": "rf",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "rf_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "raw_margin",
+          "source_inputs_and_additivity_verified": true
+        }
+      ],
+      "full_test_timing_repetitions": 3
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "recomputed_records": {
+        "validation": 1577379,
+        "test": 1424022
+      },
+      "frozen_selection_reproduced": true,
+      "all_predictions_metrics_and_categories_reproduced": true,
+      "prior_standalone_metrics_reproduced": true,
+      "reloaded_reordered_frame_verified": true,
+      "shap": [
+        {
+          "model_key": "rf",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb",
+          "global_rows": 128,
+          "local_cases": 4,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "rf_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "probability",
+          "source_inputs_and_additivity_verified": true
+        },
+        {
+          "model_key": "xgb_multiclass",
+          "global_rows": 16,
+          "local_cases": 1,
+          "output_space": "raw_margin",
+          "source_inputs_and_additivity_verified": true
+        }
+      ],
+      "full_test_timing_repetitions": 3
+    }
+  ],
+  "raw_sources_unchanged": 24,
+  "prior_supervised_models_unchanged": 24,
+  "prior_autoencoder_bundles_unchanged": 3,
+  "prior_notebook_checksums_unchanged": true,
+  "retrained_models": 0,
+  "binary_test_strategy_evaluations": 42,
+  "multiclass_test_evaluations": 6,
+  "shap_model_explanations": 12,
+  "summary_rows": 42,
+  "automated_tests_passed": 97,
+  "notebook_executed_code_cells": 13,
+  "notebook_png_outputs": 73,
+  "notebook_error_outputs": 0,
+  "notebook_sha256": "024597a2f0e35d08538bcaa2bde2827d544eee1fac4a4bef6de3101e78eba174"
+}

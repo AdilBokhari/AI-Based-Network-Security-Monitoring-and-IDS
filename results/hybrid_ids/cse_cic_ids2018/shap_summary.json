@@ -1,0 +1,3311 @@
+[
+  {
+    "family": "random_forest",
+    "task": "binary",
+    "output_space": "probability",
+    "perturbation": "interventional",
+    "feature_names": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min",
+      "protocol_0",
+      "protocol_17",
+      "protocol_6"
+    ],
+    "background_rows_used": 32,
+    "output_class_indices": [
+      0,
+      1
+    ],
+    "values_shape": [
+      132,
+      79,
+      2
+    ],
+    "base_values_shape": [
+      132,
+      2
+    ],
+    "max_abs_additivity_error": 4.199486969280741e-08,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.6856084999999439,
+    "dataset": "cse_cic_ids2018",
+    "model_key": "rf",
+    "model_sha256": "ec48de7069d607442d28454be9a4cccd594363f04f1aff66bfe3e2841b1e2385",
+    "class_names": [
+      "benign",
+      "malicious"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      569280,
+      591172,
+      623804,
+      848590,
+      1209160,
+      1334478,
+      1505171,
+      2456068,
+      2665488,
+      2868171,
+      2907007,
+      2937062,
+      2983237,
+      2983729,
+      3314198,
+      3399475,
+      3487252,
+      3612782,
+      4264795,
+      4335697,
+      4619172,
+      4752375,
+      4873423,
+      5041583,
+      5126465,
+      5176899,
+      5206678,
+      5449761,
+      5562268,
+      5687113,
+      6138649,
+      6462256
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      11612,
+      35825,
+      48609,
+      54722,
+      58774,
+      91963,
+      120412,
+      124919,
+      142037,
+      142852,
+      153353,
+      167424,
+      180649,
+      199188,
+      204920,
+      220429,
+      220502,
+      240252,
+      253448,
+      254384,
+      262181,
+      263375,
+      298845,
+      315313,
+      338470,
+      357896,
+      369001,
+      376624,
+      377850,
+      387199,
+      436208,
+      437103,
+      443838,
+      454775,
+      463097,
+      475598,
+      479427,
+      492688,
+      506671,
+      513909,
+      520807,
+      527296,
+      548119,
+      584309,
+      601013,
+      611162,
+      641015,
+      644385,
+      645430,
+      648014,
+      659268,
+      685066,
+      686458,
+      688846,
+      689506,
+      693406,
+      703755,
+      723848,
+      728548,
+      730178,
+      740610,
+      743065,
+      743801,
+      750312,
+      781786,
+      784474,
+      790331,
+      796584,
+      797494,
+      873171,
+      876422,
+      878632,
+      882049,
+      890367,
+      891554,
+      891774,
+      897077,
+      906327,
+      950871,
+      993310,
+      1001152,
+      1004356,
+      1032237,
+      1044070,
+      1047854,
+      1048666,
+      1054278,
+      1056476,
+      1076490,
+      1078455,
+      1082756,
+      1098356,
+      1099060,
+      1104509,
+      1112255,
+      1131063,
+      1139422,
+      1206644,
+      1211102,
+      1217016,
+      1230864,
+      1231443,
+      1236480,
+      1241211,
+      1253833,
+      1254993,
+      1256854,
+      1269338,
+      1269560,
+      1283998,
+      1296057,
+      1312705,
+      1313360,
+      1313466,
+      1327584,
+      1346101,
+      1348728,
+      1349683,
+      1416538,
+      1420610,
+      1428260,
+      1447450,
+      1479653,
+      1483115,
+      1526006,
+      1550101,
+      1565764,
+      1571208
+    ],
+    "global_sample_rows": 128,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "true_negative",
+        "validation_row_index": 0,
+        "array_row": 128,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.19679629186304293,
+        "model_output": 5.7505300237512016e-05,
+        "sum_contributions": -0.19673878916787696,
+        "top_contributions": [
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.021651940909474865
+          },
+          {
+            "feature": "subflow_fwd_byts",
+            "shap_value": -0.018649894794368294
+          },
+          {
+            "feature": "bwd_pkt_len_max",
+            "shap_value": -0.01701111636006125
+          },
+          {
+            "feature": "bwd_pkt_len_mean",
+            "shap_value": -0.014786308276082849
+          },
+          {
+            "feature": "init_bwd_win_byts",
+            "shap_value": -0.011214112267564857
+          },
+          {
+            "feature": "totlen_bwd_pkts",
+            "shap_value": -0.011020161014884788
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.0109710351137835
+          },
+          {
+            "feature": "pkt_size_avg",
+            "shap_value": -0.010521454447310674
+          },
+          {
+            "feature": "tot_bwd_pkts",
+            "shap_value": -0.010506458921381245
+          },
+          {
+            "feature": "pkt_len_var",
+            "shap_value": -0.009746146843958803
+          },
+          {
+            "feature": "ack_flag_cnt",
+            "shap_value": -0.009631479215634897
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.008943996722512892
+          },
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": -0.008428483255120689
+          },
+          {
+            "feature": "fwd_seg_size_avg",
+            "shap_value": -0.007292194127554552
+          },
+          {
+            "feature": "bwd_pkt_len_std",
+            "shap_value": -0.00720185924864758
+          }
+        ]
+      },
+      {
+        "case": "true_positive",
+        "validation_row_index": 3612,
+        "array_row": 129,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.19679629186304293,
+        "model_output": 0.9668104545031634,
+        "sum_contributions": 0.7700141843174866,
+        "top_contributions": [
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.07588406872354758
+          },
+          {
+            "feature": "ack_flag_cnt",
+            "shap_value": 0.05648968648209163
+          },
+          {
+            "feature": "subflow_fwd_byts",
+            "shap_value": 0.050676611494324675
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.03253172349997868
+          },
+          {
+            "feature": "flow_iat_std",
+            "shap_value": 0.03078687281418846
+          },
+          {
+            "feature": "flow_iat_mean",
+            "shap_value": 0.0295720646751656
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": 0.027102359202896054
+          },
+          {
+            "feature": "fwd_iat_tot",
+            "shap_value": 0.027002436257502982
+          },
+          {
+            "feature": "fwd_iat_mean",
+            "shap_value": 0.02692233546146916
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": 0.02581849799951552
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.025528190910009574
+          },
+          {
+            "feature": "flow_byts_s",
+            "shap_value": 0.024575579257892777
+          },
+          {
+            "feature": "flow_duration",
+            "shap_value": 0.02174671507647119
+          },
+          {
+            "feature": "flow_iat_max",
+            "shap_value": 0.021666466883344115
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.020324530390708473
+          }
+        ]
+      },
+      {
+        "case": "false_positive",
+        "validation_row_index": 46,
+        "array_row": 130,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.19679629186304293,
+        "model_output": 0.6528353217539951,
+        "sum_contributions": 0.4560390335269384,
+        "top_contributions": [
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.06690948026854704
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.04968936593432005
+          },
+          {
+            "feature": "ack_flag_cnt",
+            "shap_value": 0.04542870294392287
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.02819925424890002
+          },
+          {
+            "feature": "subflow_fwd_byts",
+            "shap_value": 0.028136625101613078
+          },
+          {
+            "feature": "flow_iat_mean",
+            "shap_value": 0.02536168677733386
+          },
+          {
+            "feature": "flow_iat_std",
+            "shap_value": 0.02472875545738873
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.023919831354363374
+          },
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.020906974473892337
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": 0.02054558523939587
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.020457483208546234
+          },
+          {
+            "feature": "fwd_iat_max",
+            "shap_value": 0.018482686714512475
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.01626615310312296
+          },
+          {
+            "feature": "pkt_len_mean",
+            "shap_value": 0.016105298344132546
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.0150496752086835
+          }
+        ]
+      },
+      {
+        "case": "false_negative",
+        "validation_row_index": 4702,
+        "array_row": 131,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.19679629186304293,
+        "model_output": 0.2295838893873412,
+        "sum_contributions": 0.032787598463112105,
+        "top_contributions": [
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.03572801687546523
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.028127858451548526
+          },
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.021563802869047688
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.020417767195850756
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.017973607562364435
+          },
+          {
+            "feature": "fwd_iat_mean",
+            "shap_value": -0.01716125738580132
+          },
+          {
+            "feature": "fwd_pkts_s",
+            "shap_value": -0.011841690921318482
+          },
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.010962953117161778
+          },
+          {
+            "feature": "pkt_len_mean",
+            "shap_value": 0.01054174700510968
+          },
+          {
+            "feature": "ack_flag_cnt",
+            "shap_value": 0.010274520644983909
+          },
+          {
+            "feature": "subflow_fwd_byts",
+            "shap_value": 0.010208554510345635
+          },
+          {
+            "feature": "fwd_header_len",
+            "shap_value": -0.009929763266943503
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": 0.008596675344569427
+          },
+          {
+            "feature": "flow_pkts_s",
+            "shap_value": -0.00821284926470689
+          },
+          {
+            "feature": "tot_bwd_pkts",
+            "shap_value": 0.007988600586504191
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/cse_cic_ids2018/explanations/binary_random_forest.npz",
+    "array_sha256": "f634e837a08488d8523c4e9609af4398cf4e85ce44abe9ef9e49005caa4b3e49",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "fwd_seg_size_min",
+        "mean_abs_shap": 0.028876333723014284
+      },
+      {
+        "rank": 2,
+        "feature": "init_fwd_win_byts",
+        "mean_abs_shap": 0.020567998301386736
+      },
+      {
+        "rank": 3,
+        "feature": "totlen_fwd_pkts",
+        "mean_abs_shap": 0.018609123998091844
+      },
+      {
+        "rank": 4,
+        "feature": "init_bwd_win_byts",
+        "mean_abs_shap": 0.01629133020468239
+      },
+      {
+        "rank": 5,
+        "feature": "fwd_pkt_len_max",
+        "mean_abs_shap": 0.015458449429792779
+      },
+      {
+        "rank": 6,
+        "feature": "subflow_fwd_byts",
+        "mean_abs_shap": 0.01466706679146911
+      },
+      {
+        "rank": 7,
+        "feature": "ece_flag_cnt",
+        "mean_abs_shap": 0.013574332591146099
+      },
+      {
+        "rank": 8,
+        "feature": "ack_flag_cnt",
+        "mean_abs_shap": 0.013357747534034268
+      },
+      {
+        "rank": 9,
+        "feature": "fwd_header_len",
+        "mean_abs_shap": 0.011990375215387226
+      },
+      {
+        "rank": 10,
+        "feature": "fwd_iat_std",
+        "mean_abs_shap": 0.011940686573058404
+      },
+      {
+        "rank": 11,
+        "feature": "rst_flag_cnt",
+        "mean_abs_shap": 0.011638485888864143
+      },
+      {
+        "rank": 12,
+        "feature": "flow_iat_mean",
+        "mean_abs_shap": 0.011502889193430298
+      },
+      {
+        "rank": 13,
+        "feature": "bwd_pkt_len_max",
+        "mean_abs_shap": 0.011469731615866148
+      },
+      {
+        "rank": 14,
+        "feature": "flow_iat_min",
+        "mean_abs_shap": 0.011174838633489635
+      },
+      {
+        "rank": 15,
+        "feature": "bwd_header_len",
+        "mean_abs_shap": 0.009325480101419734
+      },
+      {
+        "rank": 16,
+        "feature": "flow_pkts_s",
+        "mean_abs_shap": 0.009078888383423347
+      },
+      {
+        "rank": 17,
+        "feature": "tot_bwd_pkts",
+        "mean_abs_shap": 0.008692382951303246
+      },
+      {
+        "rank": 18,
+        "feature": "bwd_pkt_len_mean",
+        "mean_abs_shap": 0.008637477662735161
+      },
+      {
+        "rank": 19,
+        "feature": "pkt_len_max",
+        "mean_abs_shap": 0.008513098046269466
+      },
+      {
+        "rank": 20,
+        "feature": "flow_duration",
+        "mean_abs_shap": 0.00824504842692715
+      },
+      {
+        "rank": 21,
+        "feature": "flow_iat_max",
+        "mean_abs_shap": 0.007832230084634711
+      },
+      {
+        "rank": 22,
+        "feature": "subflow_bwd_byts",
+        "mean_abs_shap": 0.007639624852188392
+      },
+      {
+        "rank": 23,
+        "feature": "fwd_iat_mean",
+        "mean_abs_shap": 0.007621489564711082
+      },
+      {
+        "rank": 24,
+        "feature": "bwd_pkts_s",
+        "mean_abs_shap": 0.007583581012395682
+      },
+      {
+        "rank": 25,
+        "feature": "psh_flag_cnt",
+        "mean_abs_shap": 0.007570437990417603
+      },
+      {
+        "rank": 26,
+        "feature": "fwd_iat_tot",
+        "mean_abs_shap": 0.007524691369155689
+      },
+      {
+        "rank": 27,
+        "feature": "fwd_pkt_len_std",
+        "mean_abs_shap": 0.007430884507147531
+      },
+      {
+        "rank": 28,
+        "feature": "flow_byts_s",
+        "mean_abs_shap": 0.007250914471409452
+      },
+      {
+        "rank": 29,
+        "feature": "bwd_pkt_len_std",
+        "mean_abs_shap": 0.006995531126817586
+      },
+      {
+        "rank": 30,
+        "feature": "fwd_pkt_len_mean",
+        "mean_abs_shap": 0.0068573959064376295
+      },
+      {
+        "rank": 31,
+        "feature": "pkt_size_avg",
+        "mean_abs_shap": 0.006792718144370784
+      },
+      {
+        "rank": 32,
+        "feature": "tot_fwd_pkts",
+        "mean_abs_shap": 0.006416749856452853
+      },
+      {
+        "rank": 33,
+        "feature": "flow_iat_std",
+        "mean_abs_shap": 0.00633104712463965
+      },
+      {
+        "rank": 34,
+        "feature": "fwd_iat_max",
+        "mean_abs_shap": 0.006323338695536258
+      },
+      {
+        "rank": 35,
+        "feature": "fwd_pkts_s",
+        "mean_abs_shap": 0.0062196288932401065
+      },
+      {
+        "rank": 36,
+        "feature": "pkt_len_mean",
+        "mean_abs_shap": 0.006088541501625989
+      },
+      {
+        "rank": 37,
+        "feature": "fwd_iat_min",
+        "mean_abs_shap": 0.006018638361833088
+      },
+      {
+        "rank": 38,
+        "feature": "fwd_seg_size_avg",
+        "mean_abs_shap": 0.005398265213981408
+      },
+      {
+        "rank": 39,
+        "feature": "idle_min",
+        "mean_abs_shap": 0.005327040664877217
+      },
+      {
+        "rank": 40,
+        "feature": "pkt_len_var",
+        "mean_abs_shap": 0.0052060055641685605
+      },
+      {
+        "rank": 41,
+        "feature": "bwd_iat_tot",
+        "mean_abs_shap": 0.004996083117376504
+      },
+      {
+        "rank": 42,
+        "feature": "pkt_len_std",
+        "mean_abs_shap": 0.0048555176590134265
+      },
+      {
+        "rank": 43,
+        "feature": "subflow_bwd_pkts",
+        "mean_abs_shap": 0.0045997930296322685
+      },
+      {
+        "rank": 44,
+        "feature": "totlen_bwd_pkts",
+        "mean_abs_shap": 0.004357414390161715
+      },
+      {
+        "rank": 45,
+        "feature": "bwd_iat_std",
+        "mean_abs_shap": 0.003989055664050499
+      },
+      {
+        "rank": 46,
+        "feature": "protocol_6",
+        "mean_abs_shap": 0.0037296661337253567
+      },
+      {
+        "rank": 47,
+        "feature": "bwd_iat_min",
+        "mean_abs_shap": 0.0031113016289519803
+      },
+      {
+        "rank": 48,
+        "feature": "bwd_seg_size_avg",
+        "mean_abs_shap": 0.003003660326697858
+      },
+      {
+        "rank": 49,
+        "feature": "subflow_fwd_pkts",
+        "mean_abs_shap": 0.0028277229515372045
+      },
+      {
+        "rank": 50,
+        "feature": "bwd_pkt_len_min",
+        "mean_abs_shap": 0.002820304822448978
+      },
+      {
+        "rank": 51,
+        "feature": "fwd_act_data_pkts",
+        "mean_abs_shap": 0.002663655825239822
+      },
+      {
+        "rank": 52,
+        "feature": "idle_mean",
+        "mean_abs_shap": 0.0024919599854053556
+      },
+      {
+        "rank": 53,
+        "feature": "down_up_ratio",
+        "mean_abs_shap": 0.001964379691246682
+      },
+      {
+        "rank": 54,
+        "feature": "idle_max",
+        "mean_abs_shap": 0.001961274993815012
+      },
+      {
+        "rank": 55,
+        "feature": "fwd_pkt_len_min",
+        "mean_abs_shap": 0.001798722916607931
+      },
+      {
+        "rank": 56,
+        "feature": "bwd_iat_mean",
+        "mean_abs_shap": 0.0014995442272710687
+      },
+      {
+        "rank": 57,
+        "feature": "active_mean",
+        "mean_abs_shap": 0.0013089100575082186
+      },
+      {
+        "rank": 58,
+        "feature": "syn_flag_cnt",
+        "mean_abs_shap": 0.0012704524149030408
+      },
+      {
+        "rank": 59,
+        "feature": "bwd_iat_max",
+        "mean_abs_shap": 0.001155402661034012
+      },
+      {
+        "rank": 60,
+        "feature": "pkt_len_min",
+        "mean_abs_shap": 0.0007037489370085026
+      },
+      {
+        "rank": 61,
+        "feature": "active_min",
+        "mean_abs_shap": 0.0004902921648327636
+      },
+      {
+        "rank": 62,
+        "feature": "protocol_17",
+        "mean_abs_shap": 0.000434301734759307
+      },
+      {
+        "rank": 63,
+        "feature": "protocol_0",
+        "mean_abs_shap": 0.000257401885926975
+      },
+      {
+        "rank": 64,
+        "feature": "urg_flag_cnt",
+        "mean_abs_shap": 0.00023570662128053615
+      },
+      {
+        "rank": 65,
+        "feature": "active_max",
+        "mean_abs_shap": 0.0002334408178178149
+      },
+      {
+        "rank": 66,
+        "feature": "idle_std",
+        "mean_abs_shap": 0.00019543678231981505
+      },
+      {
+        "rank": 67,
+        "feature": "fwd_psh_flags",
+        "mean_abs_shap": 0.00016804794713981552
+      },
+      {
+        "rank": 68,
+        "feature": "active_std",
+        "mean_abs_shap": 6.714798521744586e-05
+      },
+      {
+        "rank": 69,
+        "feature": "bwd_psh_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "fwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "bwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "fin_flag_cnt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "cwe_flag_count",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "fwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "fwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "fwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "bwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "bwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "bwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "xgboost",
+    "task": "binary",
+    "output_space": "probability",
+    "perturbation": "interventional",
+    "feature_names": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min",
+      "protocol_0",
+      "protocol_17",
+      "protocol_6"
+    ],
+    "background_rows_used": 32,
+    "output_class_indices": [
+      1
+    ],
+    "values_shape": [
+      132,
+      79,
+      1
+    ],
+    "base_values_shape": [
+      132,
+      1
+    ],
+    "max_abs_additivity_error": 6.904356086856467e-08,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.034473199999865756,
+    "dataset": "cse_cic_ids2018",
+    "model_key": "xgb",
+    "model_sha256": "1745f9592831bc6af227de4e1ad37ac88a737861a8881543e92e32eba03fce2d",
+    "class_names": [
+      "benign",
+      "malicious"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      569280,
+      591172,
+      623804,
+      848590,
+      1209160,
+      1334478,
+      1505171,
+      2456068,
+      2665488,
+      2868171,
+      2907007,
+      2937062,
+      2983237,
+      2983729,
+      3314198,
+      3399475,
+      3487252,
+      3612782,
+      4264795,
+      4335697,
+      4619172,
+      4752375,
+      4873423,
+      5041583,
+      5126465,
+      5176899,
+      5206678,
+      5449761,
+      5562268,
+      5687113,
+      6138649,
+      6462256
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      11612,
+      35825,
+      48609,
+      54722,
+      58774,
+      91963,
+      120412,
+      124919,
+      142037,
+      142852,
+      153353,
+      167424,
+      180649,
+      199188,
+      204920,
+      220429,
+      220502,
+      240252,
+      253448,
+      254384,
+      262181,
+      263375,
+      298845,
+      315313,
+      338470,
+      357896,
+      369001,
+      376624,
+      377850,
+      387199,
+      436208,
+      437103,
+      443838,
+      454775,
+      463097,
+      475598,
+      479427,
+      492688,
+      506671,
+      513909,
+      520807,
+      527296,
+      548119,
+      584309,
+      601013,
+      611162,
+      641015,
+      644385,
+      645430,
+      648014,
+      659268,
+      685066,
+      686458,
+      688846,
+      689506,
+      693406,
+      703755,
+      723848,
+      728548,
+      730178,
+      740610,
+      743065,
+      743801,
+      750312,
+      781786,
+      784474,
+      790331,
+      796584,
+      797494,
+      873171,
+      876422,
+      878632,
+      882049,
+      890367,
+      891554,
+      891774,
+      897077,
+      906327,
+      950871,
+      993310,
+      1001152,
+      1004356,
+      1032237,
+      1044070,
+      1047854,
+      1048666,
+      1054278,
+      1056476,
+      1076490,
+      1078455,
+      1082756,
+      1098356,
+      1099060,
+      1104509,
+      1112255,
+      1131063,
+      1139422,
+      1206644,
+      1211102,
+      1217016,
+      1230864,
+      1231443,
+      1236480,
+      1241211,
+      1253833,
+      1254993,
+      1256854,
+      1269338,
+      1269560,
+      1283998,
+      1296057,
+      1312705,
+      1313360,
+      1313466,
+      1327584,
+      1346101,
+      1348728,
+      1349683,
+      1416538,
+      1420610,
+      1428260,
+      1447450,
+      1479653,
+      1483115,
+      1526006,
+      1550101,
+      1565764,
+      1571208
+    ],
+    "global_sample_rows": 128,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "true_negative",
+        "validation_row_index": 0,
+        "array_row": 128,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.20339427142101907,
+        "model_output": 0.010845337994396687,
+        "sum_contributions": -0.19254894072524753,
+        "top_contributions": [
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": -0.057296619010445686
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.03807545955183933
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.03528388820336895
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": -0.014228081134709155
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": -0.013980998073973598
+          },
+          {
+            "feature": "bwd_pkt_len_std",
+            "shap_value": -0.007903614387717325
+          },
+          {
+            "feature": "flow_iat_min",
+            "shap_value": -0.00543276084400215
+          },
+          {
+            "feature": "idle_min",
+            "shap_value": -0.004987784369259826
+          },
+          {
+            "feature": "psh_flag_cnt",
+            "shap_value": -0.00464259563945617
+          },
+          {
+            "feature": "flow_iat_mean",
+            "shap_value": -0.003907336041021866
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": -0.0037838855269543936
+          },
+          {
+            "feature": "pkt_len_mean",
+            "shap_value": -0.0036231218444500416
+          },
+          {
+            "feature": "fwd_iat_max",
+            "shap_value": 0.003574248498028541
+          },
+          {
+            "feature": "rst_flag_cnt",
+            "shap_value": -0.002653791064460415
+          },
+          {
+            "feature": "bwd_pkt_len_mean",
+            "shap_value": -0.002289607936662897
+          }
+        ]
+      },
+      {
+        "case": "true_positive",
+        "validation_row_index": 3612,
+        "array_row": 129,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.20339427142101907,
+        "model_output": 0.9455870389938354,
+        "sum_contributions": 0.7421927793147544,
+        "top_contributions": [
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.2578098934132206
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": 0.10263209451648614
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.08925383754933892
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.07686390738728305
+          },
+          {
+            "feature": "fwd_iat_max",
+            "shap_value": 0.064295189736158
+          },
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.024436325676093648
+          },
+          {
+            "feature": "fwd_header_len",
+            "shap_value": 0.0231614656804958
+          },
+          {
+            "feature": "bwd_iat_min",
+            "shap_value": 0.019756938143282703
+          },
+          {
+            "feature": "fwd_iat_tot",
+            "shap_value": 0.017619001651808932
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.01595249279387495
+          },
+          {
+            "feature": "flow_iat_mean",
+            "shap_value": 0.015395707836380322
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.01522649032173746
+          },
+          {
+            "feature": "ece_flag_cnt",
+            "shap_value": -0.014039741762783683
+          },
+          {
+            "feature": "rst_flag_cnt",
+            "shap_value": -0.013687911402470422
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.013007268462652887
+          }
+        ]
+      },
+      {
+        "case": "false_positive",
+        "validation_row_index": 33,
+        "array_row": 130,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 0,
+        "base_value": 0.20339427142101907,
+        "model_output": 0.8215869069099426,
+        "sum_contributions": 0.6181926623097183,
+        "top_contributions": [
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.22822357572424795
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": 0.14352064431141143
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.09346547716404906
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.0690179978251089
+          },
+          {
+            "feature": "fwd_header_len",
+            "shap_value": 0.0246345194991956
+          },
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.023603105362829932
+          },
+          {
+            "feature": "idle_min",
+            "shap_value": -0.02196483817231802
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.016957452056306253
+          },
+          {
+            "feature": "bwd_pkt_len_std",
+            "shap_value": 0.01205031565051553
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.01172181207528989
+          },
+          {
+            "feature": "rst_flag_cnt",
+            "shap_value": -0.010269327418285238
+          },
+          {
+            "feature": "init_bwd_win_byts",
+            "shap_value": 0.009938429340298708
+          },
+          {
+            "feature": "bwd_pkt_len_mean",
+            "shap_value": 0.009650634513605203
+          },
+          {
+            "feature": "flow_iat_max",
+            "shap_value": 0.008937670826879232
+          },
+          {
+            "feature": "ack_flag_cnt",
+            "shap_value": 0.008566552693947493
+          }
+        ]
+      },
+      {
+        "case": "false_negative",
+        "validation_row_index": 3613,
+        "array_row": 131,
+        "explained_class_id": 1,
+        "explained_class_name": "malicious",
+        "actual_class_id": 1,
+        "base_value": 0.20339427142101907,
+        "model_output": 0.3913554847240448,
+        "sum_contributions": 0.1879612366637381,
+        "top_contributions": [
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.13544283991196224
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.08914774838250927
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": -0.07306509772475027
+          },
+          {
+            "feature": "fwd_iat_max",
+            "shap_value": 0.0662093302008727
+          },
+          {
+            "feature": "fwd_iat_std",
+            "shap_value": 0.032361310355515954
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.026718265713824987
+          },
+          {
+            "feature": "idle_max",
+            "shap_value": -0.02356250131511022
+          },
+          {
+            "feature": "idle_min",
+            "shap_value": -0.016154744308488556
+          },
+          {
+            "feature": "flow_iat_min",
+            "shap_value": 0.013330057950871178
+          },
+          {
+            "feature": "bwd_iat_min",
+            "shap_value": 0.013161395751375114
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.01168769144862582
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": 0.011376133931600483
+          },
+          {
+            "feature": "fwd_header_len",
+            "shap_value": 0.011366051882757591
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.011299530777634287
+          },
+          {
+            "feature": "fwd_iat_tot",
+            "shap_value": 0.010858220944631628
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/cse_cic_ids2018/explanations/binary_xgboost.npz",
+    "array_sha256": "1f0e91d8dbb2b7f030f3abe7e970fc5fdb95e879d112aad59a94335e38048861",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "fwd_pkt_len_max",
+        "mean_abs_shap": 0.06626744810320721
+      },
+      {
+        "rank": 2,
+        "feature": "init_fwd_win_byts",
+        "mean_abs_shap": 0.06512848535765701
+      },
+      {
+        "rank": 3,
+        "feature": "fwd_seg_size_min",
+        "mean_abs_shap": 0.048186127126255314
+      },
+      {
+        "rank": 4,
+        "feature": "fwd_iat_std",
+        "mean_abs_shap": 0.020251871415269348
+      },
+      {
+        "rank": 5,
+        "feature": "init_bwd_win_byts",
+        "mean_abs_shap": 0.017467173585531248
+      },
+      {
+        "rank": 6,
+        "feature": "totlen_fwd_pkts",
+        "mean_abs_shap": 0.017022458757619298
+      },
+      {
+        "rank": 7,
+        "feature": "ece_flag_cnt",
+        "mean_abs_shap": 0.015009561741842673
+      },
+      {
+        "rank": 8,
+        "feature": "rst_flag_cnt",
+        "mean_abs_shap": 0.014824589319453295
+      },
+      {
+        "rank": 9,
+        "feature": "fwd_iat_max",
+        "mean_abs_shap": 0.014444231584129772
+      },
+      {
+        "rank": 10,
+        "feature": "bwd_header_len",
+        "mean_abs_shap": 0.013952724227342964
+      },
+      {
+        "rank": 11,
+        "feature": "fwd_pkts_s",
+        "mean_abs_shap": 0.012124840334977278
+      },
+      {
+        "rank": 12,
+        "feature": "flow_iat_min",
+        "mean_abs_shap": 0.010991366231184747
+      },
+      {
+        "rank": 13,
+        "feature": "fwd_header_len",
+        "mean_abs_shap": 0.010874551024320233
+      },
+      {
+        "rank": 14,
+        "feature": "bwd_pkt_len_mean",
+        "mean_abs_shap": 0.009015512602402662
+      },
+      {
+        "rank": 15,
+        "feature": "idle_min",
+        "mean_abs_shap": 0.006911788334959263
+      },
+      {
+        "rank": 16,
+        "feature": "bwd_iat_min",
+        "mean_abs_shap": 0.006408987151919727
+      },
+      {
+        "rank": 17,
+        "feature": "fwd_iat_tot",
+        "mean_abs_shap": 0.006054554793193402
+      },
+      {
+        "rank": 18,
+        "feature": "bwd_pkt_len_std",
+        "mean_abs_shap": 0.0060472061484589295
+      },
+      {
+        "rank": 19,
+        "feature": "pkt_len_mean",
+        "mean_abs_shap": 0.004999634599329972
+      },
+      {
+        "rank": 20,
+        "feature": "fwd_iat_min",
+        "mean_abs_shap": 0.0046731567460683915
+      },
+      {
+        "rank": 21,
+        "feature": "fwd_iat_mean",
+        "mean_abs_shap": 0.004387057654744547
+      },
+      {
+        "rank": 22,
+        "feature": "pkt_len_max",
+        "mean_abs_shap": 0.003201727437964116
+      },
+      {
+        "rank": 23,
+        "feature": "flow_iat_max",
+        "mean_abs_shap": 0.0030921081422459608
+      },
+      {
+        "rank": 24,
+        "feature": "idle_max",
+        "mean_abs_shap": 0.003017291653918566
+      },
+      {
+        "rank": 25,
+        "feature": "bwd_pkts_s",
+        "mean_abs_shap": 0.0026440022856465597
+      },
+      {
+        "rank": 26,
+        "feature": "psh_flag_cnt",
+        "mean_abs_shap": 0.0024972305374396835
+      },
+      {
+        "rank": 27,
+        "feature": "flow_iat_mean",
+        "mean_abs_shap": 0.0023265439326138537
+      },
+      {
+        "rank": 28,
+        "feature": "totlen_bwd_pkts",
+        "mean_abs_shap": 0.002229410772819512
+      },
+      {
+        "rank": 29,
+        "feature": "fwd_act_data_pkts",
+        "mean_abs_shap": 0.002227571042925278
+      },
+      {
+        "rank": 30,
+        "feature": "tot_bwd_pkts",
+        "mean_abs_shap": 0.002101679712326099
+      },
+      {
+        "rank": 31,
+        "feature": "fwd_pkt_len_std",
+        "mean_abs_shap": 0.0020500328546562783
+      },
+      {
+        "rank": 32,
+        "feature": "ack_flag_cnt",
+        "mean_abs_shap": 0.0020037581728212872
+      },
+      {
+        "rank": 33,
+        "feature": "pkt_len_std",
+        "mean_abs_shap": 0.0018982017879510679
+      },
+      {
+        "rank": 34,
+        "feature": "flow_duration",
+        "mean_abs_shap": 0.0017483039913512148
+      },
+      {
+        "rank": 35,
+        "feature": "flow_pkts_s",
+        "mean_abs_shap": 0.0015565095072285209
+      },
+      {
+        "rank": 36,
+        "feature": "pkt_size_avg",
+        "mean_abs_shap": 0.001394020712900528
+      },
+      {
+        "rank": 37,
+        "feature": "flow_byts_s",
+        "mean_abs_shap": 0.0009394454084432417
+      },
+      {
+        "rank": 38,
+        "feature": "flow_iat_std",
+        "mean_abs_shap": 0.0009288588625540831
+      },
+      {
+        "rank": 39,
+        "feature": "bwd_iat_mean",
+        "mean_abs_shap": 0.0006815089126713198
+      },
+      {
+        "rank": 40,
+        "feature": "bwd_pkt_len_min",
+        "mean_abs_shap": 0.000680714755259235
+      },
+      {
+        "rank": 41,
+        "feature": "fwd_pkt_len_mean",
+        "mean_abs_shap": 0.0006373066398695743
+      },
+      {
+        "rank": 42,
+        "feature": "bwd_pkt_len_max",
+        "mean_abs_shap": 0.0005472739917166861
+      },
+      {
+        "rank": 43,
+        "feature": "urg_flag_cnt",
+        "mean_abs_shap": 0.000492707488417728
+      },
+      {
+        "rank": 44,
+        "feature": "fwd_psh_flags",
+        "mean_abs_shap": 0.00032200746832905384
+      },
+      {
+        "rank": 45,
+        "feature": "tot_fwd_pkts",
+        "mean_abs_shap": 0.000288839404578473
+      },
+      {
+        "rank": 46,
+        "feature": "bwd_iat_max",
+        "mean_abs_shap": 0.00025877294756078986
+      },
+      {
+        "rank": 47,
+        "feature": "idle_mean",
+        "mean_abs_shap": 0.00016977497749643647
+      },
+      {
+        "rank": 48,
+        "feature": "active_mean",
+        "mean_abs_shap": 0.00016303151501347577
+      },
+      {
+        "rank": 49,
+        "feature": "fwd_pkt_len_min",
+        "mean_abs_shap": 0.00013843931890881753
+      },
+      {
+        "rank": 50,
+        "feature": "active_min",
+        "mean_abs_shap": 4.269848936183469e-05
+      },
+      {
+        "rank": 51,
+        "feature": "active_std",
+        "mean_abs_shap": 3.2513442800083755e-05
+      },
+      {
+        "rank": 52,
+        "feature": "bwd_iat_tot",
+        "mean_abs_shap": 3.097600513035889e-05
+      },
+      {
+        "rank": 53,
+        "feature": "bwd_iat_std",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 54,
+        "feature": "bwd_psh_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 55,
+        "feature": "fwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 56,
+        "feature": "bwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 57,
+        "feature": "pkt_len_min",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 58,
+        "feature": "pkt_len_var",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 59,
+        "feature": "fin_flag_cnt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 60,
+        "feature": "syn_flag_cnt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 61,
+        "feature": "cwe_flag_count",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 62,
+        "feature": "down_up_ratio",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 63,
+        "feature": "fwd_seg_size_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 64,
+        "feature": "bwd_seg_size_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 65,
+        "feature": "fwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 66,
+        "feature": "fwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 67,
+        "feature": "fwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 68,
+        "feature": "bwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 69,
+        "feature": "bwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "bwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "subflow_fwd_pkts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "subflow_fwd_byts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "subflow_bwd_pkts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "subflow_bwd_byts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "active_max",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "idle_std",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "protocol_0",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "protocol_17",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "protocol_6",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "random_forest",
+    "task": "multiclass",
+    "output_space": "probability",
+    "perturbation": "tree_path_dependent",
+    "feature_names": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min",
+      "protocol_0",
+      "protocol_17",
+      "protocol_6"
+    ],
+    "background_rows_used": 0,
+    "output_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "values_shape": [
+      17,
+      79,
+      15
+    ],
+    "base_values_shape": [
+      17,
+      15
+    ],
+    "max_abs_additivity_error": 1.5543122344752192e-15,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.5266073999996479,
+    "dataset": "cse_cic_ids2018",
+    "model_key": "rf_multiclass",
+    "model_sha256": "e7b6b0e14b7a1feb3cf7f089821eb4f5d3c63d800e489ee88395a4226daa718c",
+    "class_names": [
+      "Benign",
+      "Bot",
+      "Brute Force -Web",
+      "Brute Force -XSS",
+      "DDOS attack-HOIC",
+      "DDOS attack-LOIC-UDP",
+      "DDoS attacks-LOIC-HTTP",
+      "DoS attacks-GoldenEye",
+      "DoS attacks-Hulk",
+      "DoS attacks-SlowHTTPTest",
+      "DoS attacks-Slowloris",
+      "FTP-BruteForce",
+      "Infiltration",
+      "SQL Injection",
+      "SSH-Bruteforce"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      569280,
+      591172,
+      623804,
+      848590,
+      1209160,
+      1334478,
+      1505171,
+      2456068,
+      2665488,
+      2868171,
+      2907007,
+      2937062,
+      2983237,
+      2983729,
+      3314198,
+      3399475,
+      3487252,
+      3612782,
+      4264795,
+      4335697,
+      4619172,
+      4752375,
+      4873423,
+      5041583,
+      5126465,
+      5176899,
+      5206678,
+      5449761,
+      5562268,
+      5687113,
+      6138649,
+      6462256
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      59013,
+      169947,
+      222823,
+      363132,
+      372978,
+      488916,
+      505828,
+      585084,
+      862514,
+      875210,
+      969517,
+      1212437,
+      1308892,
+      1444888,
+      1480768,
+      1538180
+    ],
+    "global_sample_rows": 16,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "representative_predicted_class",
+        "validation_row_index": 59013,
+        "array_row": 16,
+        "explained_class_id": 0,
+        "explained_class_name": "Benign",
+        "actual_class_id": 0,
+        "base_value": 0.7243593392078534,
+        "model_output": 0.9792574978607804,
+        "sum_contributions": 0.25489815865292664,
+        "top_contributions": [
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": 0.0268408612922782
+          },
+          {
+            "feature": "ece_flag_cnt",
+            "shap_value": 0.02325535754048318
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": 0.022405014986202475
+          },
+          {
+            "feature": "bwd_pkt_len_mean",
+            "shap_value": 0.018759149648731956
+          },
+          {
+            "feature": "fwd_pkt_len_max",
+            "shap_value": 0.015823004256902425
+          },
+          {
+            "feature": "init_bwd_win_byts",
+            "shap_value": 0.014276445602698602
+          },
+          {
+            "feature": "bwd_pkt_len_std",
+            "shap_value": 0.01383731579632154
+          },
+          {
+            "feature": "totlen_bwd_pkts",
+            "shap_value": 0.013621197618548906
+          },
+          {
+            "feature": "subflow_fwd_byts",
+            "shap_value": 0.011641543902197383
+          },
+          {
+            "feature": "fwd_header_len",
+            "shap_value": 0.011232605072540192
+          },
+          {
+            "feature": "rst_flag_cnt",
+            "shap_value": 0.010573183485970196
+          },
+          {
+            "feature": "pkt_len_var",
+            "shap_value": 0.010276688172749371
+          },
+          {
+            "feature": "fwd_pkt_len_min",
+            "shap_value": 0.008501444023286299
+          },
+          {
+            "feature": "pkt_len_mean",
+            "shap_value": 0.00808424047212625
+          },
+          {
+            "feature": "fwd_iat_min",
+            "shap_value": 0.007585152182808884
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/cse_cic_ids2018/explanations/multiclass_random_forest.npz",
+    "array_sha256": "667b6a2e2bda65df45b24ebab6e31de6caacab4ab05bc9b5412254e88b5ccd00",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "init_fwd_win_byts",
+        "mean_abs_shap": 0.006569791197598351
+      },
+      {
+        "rank": 2,
+        "feature": "fwd_seg_size_min",
+        "mean_abs_shap": 0.005753236692409794
+      },
+      {
+        "rank": 3,
+        "feature": "subflow_fwd_byts",
+        "mean_abs_shap": 0.003861598696629423
+      },
+      {
+        "rank": 4,
+        "feature": "fwd_header_len",
+        "mean_abs_shap": 0.003118724590589354
+      },
+      {
+        "rank": 5,
+        "feature": "ece_flag_cnt",
+        "mean_abs_shap": 0.002937783562693886
+      },
+      {
+        "rank": 6,
+        "feature": "bwd_pkt_len_mean",
+        "mean_abs_shap": 0.0027520642908644578
+      },
+      {
+        "rank": 7,
+        "feature": "bwd_pkt_len_std",
+        "mean_abs_shap": 0.0027143974891832645
+      },
+      {
+        "rank": 8,
+        "feature": "tot_bwd_pkts",
+        "mean_abs_shap": 0.002464977159954205
+      },
+      {
+        "rank": 9,
+        "feature": "rst_flag_cnt",
+        "mean_abs_shap": 0.0023837698900037187
+      },
+      {
+        "rank": 10,
+        "feature": "fwd_pkt_len_max",
+        "mean_abs_shap": 0.0023639900900677573
+      },
+      {
+        "rank": 11,
+        "feature": "fwd_iat_min",
+        "mean_abs_shap": 0.002148939587469278
+      },
+      {
+        "rank": 12,
+        "feature": "init_bwd_win_byts",
+        "mean_abs_shap": 0.0020785322119569105
+      },
+      {
+        "rank": 13,
+        "feature": "fwd_iat_tot",
+        "mean_abs_shap": 0.0019328613567341135
+      },
+      {
+        "rank": 14,
+        "feature": "pkt_len_var",
+        "mean_abs_shap": 0.0018451342884159719
+      },
+      {
+        "rank": 15,
+        "feature": "fwd_seg_size_avg",
+        "mean_abs_shap": 0.0017954979295808473
+      },
+      {
+        "rank": 16,
+        "feature": "totlen_fwd_pkts",
+        "mean_abs_shap": 0.001719461921794432
+      },
+      {
+        "rank": 17,
+        "feature": "flow_duration",
+        "mean_abs_shap": 0.0016984295819076464
+      },
+      {
+        "rank": 18,
+        "feature": "totlen_bwd_pkts",
+        "mean_abs_shap": 0.0015590800036567403
+      },
+      {
+        "rank": 19,
+        "feature": "fwd_iat_std",
+        "mean_abs_shap": 0.0014630756284537611
+      },
+      {
+        "rank": 20,
+        "feature": "pkt_len_mean",
+        "mean_abs_shap": 0.0014191482482343134
+      },
+      {
+        "rank": 21,
+        "feature": "subflow_bwd_byts",
+        "mean_abs_shap": 0.0014116597482854338
+      },
+      {
+        "rank": 22,
+        "feature": "fwd_iat_mean",
+        "mean_abs_shap": 0.0013696638112066738
+      },
+      {
+        "rank": 23,
+        "feature": "flow_iat_mean",
+        "mean_abs_shap": 0.001357443345495826
+      },
+      {
+        "rank": 24,
+        "feature": "fwd_iat_max",
+        "mean_abs_shap": 0.00133022559177714
+      },
+      {
+        "rank": 25,
+        "feature": "flow_pkts_s",
+        "mean_abs_shap": 0.0013282022745175935
+      },
+      {
+        "rank": 26,
+        "feature": "pkt_len_max",
+        "mean_abs_shap": 0.0012979207088503462
+      },
+      {
+        "rank": 27,
+        "feature": "flow_iat_min",
+        "mean_abs_shap": 0.001266941777597872
+      },
+      {
+        "rank": 28,
+        "feature": "ack_flag_cnt",
+        "mean_abs_shap": 0.0011696341906230166
+      },
+      {
+        "rank": 29,
+        "feature": "bwd_seg_size_avg",
+        "mean_abs_shap": 0.0011261186346315946
+      },
+      {
+        "rank": 30,
+        "feature": "fwd_pkt_len_mean",
+        "mean_abs_shap": 0.0010722874510745535
+      },
+      {
+        "rank": 31,
+        "feature": "fwd_pkts_s",
+        "mean_abs_shap": 0.0010491199721690174
+      },
+      {
+        "rank": 32,
+        "feature": "flow_byts_s",
+        "mean_abs_shap": 0.0010402901724527222
+      },
+      {
+        "rank": 33,
+        "feature": "bwd_pkt_len_max",
+        "mean_abs_shap": 0.001001248920980244
+      },
+      {
+        "rank": 34,
+        "feature": "subflow_fwd_pkts",
+        "mean_abs_shap": 0.0009815604674669857
+      },
+      {
+        "rank": 35,
+        "feature": "flow_iat_max",
+        "mean_abs_shap": 0.0009495213404587898
+      },
+      {
+        "rank": 36,
+        "feature": "fwd_pkt_len_min",
+        "mean_abs_shap": 0.0008801466227139469
+      },
+      {
+        "rank": 37,
+        "feature": "bwd_header_len",
+        "mean_abs_shap": 0.0008795875269072957
+      },
+      {
+        "rank": 38,
+        "feature": "bwd_pkts_s",
+        "mean_abs_shap": 0.0007959999189002512
+      },
+      {
+        "rank": 39,
+        "feature": "bwd_iat_std",
+        "mean_abs_shap": 0.0007537678108052185
+      },
+      {
+        "rank": 40,
+        "feature": "pkt_len_std",
+        "mean_abs_shap": 0.0007187418022134046
+      },
+      {
+        "rank": 41,
+        "feature": "flow_iat_std",
+        "mean_abs_shap": 0.0006675721390943201
+      },
+      {
+        "rank": 42,
+        "feature": "fwd_pkt_len_std",
+        "mean_abs_shap": 0.0006450457405770749
+      },
+      {
+        "rank": 43,
+        "feature": "subflow_bwd_pkts",
+        "mean_abs_shap": 0.0005926318381752135
+      },
+      {
+        "rank": 44,
+        "feature": "psh_flag_cnt",
+        "mean_abs_shap": 0.0005306185076709946
+      },
+      {
+        "rank": 45,
+        "feature": "pkt_size_avg",
+        "mean_abs_shap": 0.0005130641816863178
+      },
+      {
+        "rank": 46,
+        "feature": "tot_fwd_pkts",
+        "mean_abs_shap": 0.0004845947589734518
+      },
+      {
+        "rank": 47,
+        "feature": "idle_mean",
+        "mean_abs_shap": 0.00044217041577983263
+      },
+      {
+        "rank": 48,
+        "feature": "bwd_iat_max",
+        "mean_abs_shap": 0.0004212430758473086
+      },
+      {
+        "rank": 49,
+        "feature": "bwd_iat_tot",
+        "mean_abs_shap": 0.0004087233874166443
+      },
+      {
+        "rank": 50,
+        "feature": "fwd_act_data_pkts",
+        "mean_abs_shap": 0.0003807238091500022
+      },
+      {
+        "rank": 51,
+        "feature": "protocol_6",
+        "mean_abs_shap": 0.000336920746539977
+      },
+      {
+        "rank": 52,
+        "feature": "bwd_iat_mean",
+        "mean_abs_shap": 0.00031197298589612184
+      },
+      {
+        "rank": 53,
+        "feature": "urg_flag_cnt",
+        "mean_abs_shap": 0.0002523847714954047
+      },
+      {
+        "rank": 54,
+        "feature": "idle_min",
+        "mean_abs_shap": 0.0002199859415590649
+      },
+      {
+        "rank": 55,
+        "feature": "idle_max",
+        "mean_abs_shap": 0.0002070313498750464
+      },
+      {
+        "rank": 56,
+        "feature": "bwd_iat_min",
+        "mean_abs_shap": 0.0002047280987728655
+      },
+      {
+        "rank": 57,
+        "feature": "down_up_ratio",
+        "mean_abs_shap": 0.00018134818264886165
+      },
+      {
+        "rank": 58,
+        "feature": "active_max",
+        "mean_abs_shap": 5.671654989801561e-05
+      },
+      {
+        "rank": 59,
+        "feature": "active_mean",
+        "mean_abs_shap": 5.522245154224066e-05
+      },
+      {
+        "rank": 60,
+        "feature": "protocol_17",
+        "mean_abs_shap": 5.264478875585074e-05
+      },
+      {
+        "rank": 61,
+        "feature": "bwd_pkt_len_min",
+        "mean_abs_shap": 4.602857503704674e-05
+      },
+      {
+        "rank": 62,
+        "feature": "pkt_len_min",
+        "mean_abs_shap": 2.8034561639846446e-05
+      },
+      {
+        "rank": 63,
+        "feature": "syn_flag_cnt",
+        "mean_abs_shap": 2.394680286482415e-05
+      },
+      {
+        "rank": 64,
+        "feature": "idle_std",
+        "mean_abs_shap": 2.1744106873105923e-05
+      },
+      {
+        "rank": 65,
+        "feature": "fwd_psh_flags",
+        "mean_abs_shap": 2.1225877017092295e-05
+      },
+      {
+        "rank": 66,
+        "feature": "fin_flag_cnt",
+        "mean_abs_shap": 1.4156204685557382e-05
+      },
+      {
+        "rank": 67,
+        "feature": "protocol_0",
+        "mean_abs_shap": 1.291792162523241e-05
+      },
+      {
+        "rank": 68,
+        "feature": "active_min",
+        "mean_abs_shap": 1.1450510161239835e-05
+      },
+      {
+        "rank": 69,
+        "feature": "active_std",
+        "mean_abs_shap": 9.596784324135208e-06
+      },
+      {
+        "rank": 70,
+        "feature": "cwe_flag_count",
+        "mean_abs_shap": 4.240944165565215e-06
+      },
+      {
+        "rank": 71,
+        "feature": "fwd_urg_flags",
+        "mean_abs_shap": 1.3752967167307878e-07
+      },
+      {
+        "rank": 72,
+        "feature": "bwd_psh_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "bwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "fwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "fwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "fwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "bwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "bwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "bwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  },
+  {
+    "family": "xgboost",
+    "task": "multiclass",
+    "output_space": "raw_margin",
+    "perturbation": "tree_path_dependent",
+    "feature_names": [
+      "flow_duration",
+      "tot_fwd_pkts",
+      "tot_bwd_pkts",
+      "totlen_fwd_pkts",
+      "totlen_bwd_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_std",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "flow_iat_mean",
+      "flow_iat_std",
+      "flow_iat_max",
+      "flow_iat_min",
+      "fwd_iat_tot",
+      "fwd_iat_mean",
+      "fwd_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_min",
+      "bwd_iat_tot",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_iat_max",
+      "bwd_iat_min",
+      "fwd_psh_flags",
+      "bwd_psh_flags",
+      "fwd_urg_flags",
+      "bwd_urg_flags",
+      "fwd_header_len",
+      "bwd_header_len",
+      "fwd_pkts_s",
+      "bwd_pkts_s",
+      "pkt_len_min",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_std",
+      "pkt_len_var",
+      "fin_flag_cnt",
+      "syn_flag_cnt",
+      "rst_flag_cnt",
+      "psh_flag_cnt",
+      "ack_flag_cnt",
+      "urg_flag_cnt",
+      "cwe_flag_count",
+      "ece_flag_cnt",
+      "down_up_ratio",
+      "pkt_size_avg",
+      "fwd_seg_size_avg",
+      "bwd_seg_size_avg",
+      "fwd_byts_b_avg",
+      "fwd_pkts_b_avg",
+      "fwd_blk_rate_avg",
+      "bwd_byts_b_avg",
+      "bwd_pkts_b_avg",
+      "bwd_blk_rate_avg",
+      "subflow_fwd_pkts",
+      "subflow_fwd_byts",
+      "subflow_bwd_pkts",
+      "subflow_bwd_byts",
+      "init_fwd_win_byts",
+      "init_bwd_win_byts",
+      "fwd_act_data_pkts",
+      "fwd_seg_size_min",
+      "active_mean",
+      "active_std",
+      "active_max",
+      "active_min",
+      "idle_mean",
+      "idle_std",
+      "idle_max",
+      "idle_min",
+      "protocol_0",
+      "protocol_17",
+      "protocol_6"
+    ],
+    "background_rows_used": 0,
+    "output_class_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "values_shape": [
+      17,
+      79,
+      15
+    ],
+    "base_values_shape": [
+      17,
+      15
+    ],
+    "max_abs_additivity_error": 6.168920663185418e-07,
+    "additivity_rtol": 2e-05,
+    "additivity_atol": 2e-05,
+    "fallback_reason": null,
+    "seconds": 0.04916400000001886,
+    "dataset": "cse_cic_ids2018",
+    "model_key": "xgb_multiclass",
+    "model_sha256": "574933813d97086749cf2c7fb860587f1d286d639384cd347b6b45b3d08db464",
+    "class_names": [
+      "Benign",
+      "Bot",
+      "Brute Force -Web",
+      "Brute Force -XSS",
+      "DDOS attack-HOIC",
+      "DDOS attack-LOIC-UDP",
+      "DDoS attacks-LOIC-HTTP",
+      "DoS attacks-GoldenEye",
+      "DoS attacks-Hulk",
+      "DoS attacks-SlowHTTPTest",
+      "DoS attacks-Slowloris",
+      "FTP-BruteForce",
+      "Infiltration",
+      "SQL Injection",
+      "SSH-Bruteforce"
+    ],
+    "background_source": "uniform without-replacement training sample; no test rows",
+    "background_indices": [
+      569280,
+      591172,
+      623804,
+      848590,
+      1209160,
+      1334478,
+      1505171,
+      2456068,
+      2665488,
+      2868171,
+      2907007,
+      2937062,
+      2983237,
+      2983729,
+      3314198,
+      3399475,
+      3487252,
+      3612782,
+      4264795,
+      4335697,
+      4619172,
+      4752375,
+      4873423,
+      5041583,
+      5126465,
+      5176899,
+      5206678,
+      5449761,
+      5562268,
+      5687113,
+      6138649,
+      6462256
+    ],
+    "global_source": "uniform without-replacement validation sample, selected without labels",
+    "global_validation_indices": [
+      59013,
+      169947,
+      222823,
+      363132,
+      372978,
+      488916,
+      505828,
+      585084,
+      862514,
+      875210,
+      969517,
+      1212437,
+      1308892,
+      1444888,
+      1480768,
+      1538180
+    ],
+    "global_sample_rows": 16,
+    "local_selection": "first source-order validation row in each truth/prediction category; no test labels used",
+    "unavailable_cases": [],
+    "local_cases": [
+      {
+        "case": "representative_predicted_class",
+        "validation_row_index": 59013,
+        "array_row": 16,
+        "explained_class_id": 12,
+        "explained_class_name": "Infiltration",
+        "actual_class_id": 0,
+        "base_value": 0.2131168693304062,
+        "model_output": 2.479163885116577,
+        "sum_contributions": 2.2660465604203637,
+        "top_contributions": [
+          {
+            "feature": "fwd_header_len",
+            "shap_value": 1.757204294204712
+          },
+          {
+            "feature": "fwd_seg_size_min",
+            "shap_value": 0.17618298530578613
+          },
+          {
+            "feature": "flow_byts_s",
+            "shap_value": 0.08792700618505478
+          },
+          {
+            "feature": "fwd_iat_min",
+            "shap_value": 0.08554684370756149
+          },
+          {
+            "feature": "bwd_pkts_s",
+            "shap_value": 0.08159377425909042
+          },
+          {
+            "feature": "bwd_pkt_len_min",
+            "shap_value": 0.07477352023124695
+          },
+          {
+            "feature": "totlen_fwd_pkts",
+            "shap_value": 0.05668080970644951
+          },
+          {
+            "feature": "init_fwd_win_byts",
+            "shap_value": -0.048114113509655
+          },
+          {
+            "feature": "tot_bwd_pkts",
+            "shap_value": -0.032299067825078964
+          },
+          {
+            "feature": "bwd_header_len",
+            "shap_value": 0.031555552035570145
+          },
+          {
+            "feature": "pkt_len_max",
+            "shap_value": 0.027493171393871307
+          },
+          {
+            "feature": "flow_iat_std",
+            "shap_value": -0.02370988018810749
+          },
+          {
+            "feature": "idle_mean",
+            "shap_value": 0.019764238968491554
+          },
+          {
+            "feature": "pkt_len_mean",
+            "shap_value": 0.017655016854405403
+          },
+          {
+            "feature": "fwd_pkts_s",
+            "shap_value": 0.014471271075308323
+          }
+        ]
+      }
+    ],
+    "array_path": "models/hybrid_ids/cse_cic_ids2018/explanations/multiclass_xgboost.npz",
+    "array_sha256": "a141de5444ebbf8e49f06c9e1a58437d99fe37d6daf56e80a03552d2aff1feac",
+    "global_importance": [
+      {
+        "rank": 1,
+        "feature": "init_fwd_win_byts",
+        "mean_abs_shap": 0.48074994654331626
+      },
+      {
+        "rank": 2,
+        "feature": "fwd_seg_size_min",
+        "mean_abs_shap": 0.37595513669819713
+      },
+      {
+        "rank": 3,
+        "feature": "fwd_header_len",
+        "mean_abs_shap": 0.20950452773007175
+      },
+      {
+        "rank": 4,
+        "feature": "init_bwd_win_byts",
+        "mean_abs_shap": 0.16777679398185985
+      },
+      {
+        "rank": 5,
+        "feature": "bwd_pkts_s",
+        "mean_abs_shap": 0.1558655923270919
+      },
+      {
+        "rank": 6,
+        "feature": "flow_duration",
+        "mean_abs_shap": 0.14484466403373517
+      },
+      {
+        "rank": 7,
+        "feature": "fwd_iat_min",
+        "mean_abs_shap": 0.11350393753117581
+      },
+      {
+        "rank": 8,
+        "feature": "fwd_pkts_s",
+        "mean_abs_shap": 0.09642267551090905
+      },
+      {
+        "rank": 9,
+        "feature": "flow_pkts_s",
+        "mean_abs_shap": 0.08777282082007029
+      },
+      {
+        "rank": 10,
+        "feature": "flow_iat_mean",
+        "mean_abs_shap": 0.08422456315494008
+      },
+      {
+        "rank": 11,
+        "feature": "fwd_pkt_len_mean",
+        "mean_abs_shap": 0.06671756080971439
+      },
+      {
+        "rank": 12,
+        "feature": "fwd_iat_max",
+        "mean_abs_shap": 0.050982316615109845
+      },
+      {
+        "rank": 13,
+        "feature": "flow_iat_min",
+        "mean_abs_shap": 0.05053996784228427
+      },
+      {
+        "rank": 14,
+        "feature": "fwd_iat_tot",
+        "mean_abs_shap": 0.049234622842777756
+      },
+      {
+        "rank": 15,
+        "feature": "bwd_pkt_len_mean",
+        "mean_abs_shap": 0.04829969282511115
+      },
+      {
+        "rank": 16,
+        "feature": "bwd_pkt_len_std",
+        "mean_abs_shap": 0.04787432442669702
+      },
+      {
+        "rank": 17,
+        "feature": "fwd_iat_mean",
+        "mean_abs_shap": 0.04774565937934578
+      },
+      {
+        "rank": 18,
+        "feature": "fwd_pkt_len_max",
+        "mean_abs_shap": 0.047729153364828865
+      },
+      {
+        "rank": 19,
+        "feature": "flow_iat_std",
+        "mean_abs_shap": 0.04575420823652318
+      },
+      {
+        "rank": 20,
+        "feature": "tot_bwd_pkts",
+        "mean_abs_shap": 0.04257629380332257
+      },
+      {
+        "rank": 21,
+        "feature": "fwd_iat_std",
+        "mean_abs_shap": 0.039174057061889776
+      },
+      {
+        "rank": 22,
+        "feature": "bwd_iat_min",
+        "mean_abs_shap": 0.038080832605504614
+      },
+      {
+        "rank": 23,
+        "feature": "flow_byts_s",
+        "mean_abs_shap": 0.03310950634143997
+      },
+      {
+        "rank": 24,
+        "feature": "tot_fwd_pkts",
+        "mean_abs_shap": 0.02665814783197978
+      },
+      {
+        "rank": 25,
+        "feature": "bwd_pkt_len_min",
+        "mean_abs_shap": 0.02458288158641153
+      },
+      {
+        "rank": 26,
+        "feature": "fwd_pkt_len_std",
+        "mean_abs_shap": 0.024129205266586004
+      },
+      {
+        "rank": 27,
+        "feature": "flow_iat_max",
+        "mean_abs_shap": 0.023546500224498838
+      },
+      {
+        "rank": 28,
+        "feature": "pkt_len_max",
+        "mean_abs_shap": 0.021474535464221844
+      },
+      {
+        "rank": 29,
+        "feature": "bwd_header_len",
+        "mean_abs_shap": 0.01880664639459913
+      },
+      {
+        "rank": 30,
+        "feature": "ece_flag_cnt",
+        "mean_abs_shap": 0.018308683153009042
+      },
+      {
+        "rank": 31,
+        "feature": "rst_flag_cnt",
+        "mean_abs_shap": 0.015975977275411425
+      },
+      {
+        "rank": 32,
+        "feature": "bwd_pkt_len_max",
+        "mean_abs_shap": 0.015325418174700189
+      },
+      {
+        "rank": 33,
+        "feature": "totlen_bwd_pkts",
+        "mean_abs_shap": 0.015022598417363042
+      },
+      {
+        "rank": 34,
+        "feature": "fwd_act_data_pkts",
+        "mean_abs_shap": 0.012192159928819517
+      },
+      {
+        "rank": 35,
+        "feature": "pkt_size_avg",
+        "mean_abs_shap": 0.011336848235862363
+      },
+      {
+        "rank": 36,
+        "feature": "totlen_fwd_pkts",
+        "mean_abs_shap": 0.01129535328782841
+      },
+      {
+        "rank": 37,
+        "feature": "bwd_iat_max",
+        "mean_abs_shap": 0.007032038760129448
+      },
+      {
+        "rank": 38,
+        "feature": "down_up_ratio",
+        "mean_abs_shap": 0.006358481344371588
+      },
+      {
+        "rank": 39,
+        "feature": "bwd_iat_mean",
+        "mean_abs_shap": 0.006243605446979927
+      },
+      {
+        "rank": 40,
+        "feature": "psh_flag_cnt",
+        "mean_abs_shap": 0.00545176329660535
+      },
+      {
+        "rank": 41,
+        "feature": "bwd_iat_tot",
+        "mean_abs_shap": 0.004746987928081125
+      },
+      {
+        "rank": 42,
+        "feature": "urg_flag_cnt",
+        "mean_abs_shap": 0.0045618277275162695
+      },
+      {
+        "rank": 43,
+        "feature": "pkt_len_mean",
+        "mean_abs_shap": 0.004555287575415908
+      },
+      {
+        "rank": 44,
+        "feature": "ack_flag_cnt",
+        "mean_abs_shap": 0.004405517504266262
+      },
+      {
+        "rank": 45,
+        "feature": "fin_flag_cnt",
+        "mean_abs_shap": 0.004361866627975056
+      },
+      {
+        "rank": 46,
+        "feature": "pkt_len_min",
+        "mean_abs_shap": 0.004357648192672059
+      },
+      {
+        "rank": 47,
+        "feature": "pkt_len_std",
+        "mean_abs_shap": 0.0040335286286184175
+      },
+      {
+        "rank": 48,
+        "feature": "bwd_iat_std",
+        "mean_abs_shap": 0.0036046338944894767
+      },
+      {
+        "rank": 49,
+        "feature": "fwd_psh_flags",
+        "mean_abs_shap": 0.0020726428155588414
+      },
+      {
+        "rank": 50,
+        "feature": "idle_mean",
+        "mean_abs_shap": 0.001748393529517974
+      },
+      {
+        "rank": 51,
+        "feature": "idle_std",
+        "mean_abs_shap": 0.0011025955673176213
+      },
+      {
+        "rank": 52,
+        "feature": "active_mean",
+        "mean_abs_shap": 0.0009430689293874176
+      },
+      {
+        "rank": 53,
+        "feature": "idle_min",
+        "mean_abs_shap": 0.0008840579090687584
+      },
+      {
+        "rank": 54,
+        "feature": "idle_max",
+        "mean_abs_shap": 0.0006650641615730516
+      },
+      {
+        "rank": 55,
+        "feature": "active_min",
+        "mean_abs_shap": 0.0006444480081559807
+      },
+      {
+        "rank": 56,
+        "feature": "fwd_pkt_len_min",
+        "mean_abs_shap": 0.0004678054327541759
+      },
+      {
+        "rank": 57,
+        "feature": "active_max",
+        "mean_abs_shap": 0.0001620748986510989
+      },
+      {
+        "rank": 58,
+        "feature": "fwd_urg_flags",
+        "mean_abs_shap": 0.00013994117616675795
+      },
+      {
+        "rank": 59,
+        "feature": "active_std",
+        "mean_abs_shap": 8.553510368377222e-06
+      },
+      {
+        "rank": 60,
+        "feature": "bwd_psh_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 61,
+        "feature": "bwd_urg_flags",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 62,
+        "feature": "pkt_len_var",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 63,
+        "feature": "syn_flag_cnt",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 64,
+        "feature": "cwe_flag_count",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 65,
+        "feature": "fwd_seg_size_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 66,
+        "feature": "bwd_seg_size_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 67,
+        "feature": "fwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 68,
+        "feature": "fwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 69,
+        "feature": "fwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 70,
+        "feature": "bwd_byts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 71,
+        "feature": "bwd_pkts_b_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 72,
+        "feature": "bwd_blk_rate_avg",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 73,
+        "feature": "subflow_fwd_pkts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 74,
+        "feature": "subflow_fwd_byts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 75,
+        "feature": "subflow_bwd_pkts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 76,
+        "feature": "subflow_bwd_byts",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 77,
+        "feature": "protocol_0",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 78,
+        "feature": "protocol_17",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 79,
+        "feature": "protocol_6",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "limitations": [
+      "Sampled validation explanation, not full-population global importance.",
+      "Attributions explain the actual tree output, not causality or the autoencoder/fusion decision.",
+      "Correlated flow features and interventional background choice affect attribution."
+    ]
+  }
+]

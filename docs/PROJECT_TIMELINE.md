@@ -66,7 +66,7 @@ Risks: contamination of normal training data; anomalous does not necessarily mea
 - [x] Retain complete executed notebook output, reloadable bundles, tests and independent artifact audits.
 - [ ] Complete a comparative withheld-attack supervised experiment: current Week 3 models include Bot/Exploits; group-aware exclusion and preprocessing refit are still required. The normal-only AE results do not establish this comparison.
 
-**Next stage: Week 5 hybrid detection and Explainable AI.** Preserve the original eight-week schedule. Hybrid fusion/SHAP, application/database/live capture and cross-dataset evaluation have not been implemented. CPU runtime replaced the memory-failing CUDA development attempt; final dataset experiments are complete, without sampling substitutes.
+At Week 4 completion, hybrid detection and Explainable AI were the next stage; their verified Week 5 completion is recorded below. Preserve the original eight-week schedule. Application/database/live capture and cross-dataset evaluation remain deferred. CPU runtime replaced the memory-failing CUDA development attempt; final dataset experiments are complete, without sampling substitutes.
 
 ## Week 5 - Hybrid detection and Explainable AI
 
@@ -77,6 +77,18 @@ Deliverables: hybrid inference contract, alert schema, SHAP explanations.
 Dependencies: compatible Week 3-4 transformations and models.
 Validation: compare hybrid versus standalone metrics; stable explanation inputs; measured explanation latency.
 Risks: uncalibrated confidence; classifier explanations misrepresented as anomaly explanations.
+
+**Execution status (2026-11-15): requested Week 5 offline hybrid IDS and supervised SHAP completed and audited.** All three datasets reuse verified Week 3 RF/XGBoost binary/multiclass models and Week 4 normal-only AE bundles. No component was retrained. Forty-six validation-only candidates per dataset produce 14 group comparisons on every intended test row. Standalone RF remains selected for UNSW; confidence-aware fusion is selected for both CIC datasets. The report retains 13 executed code cells, 73 plots and zero errors; all 97 tests pass. Full source-row prediction/metric/selection and sampled SHAP additivity audits pass. See [hybrid contract/reproduction](HYBRID_IDS.md), [SHAP methods](SHAP_EXPLAINABILITY.md) and [measured results/acceptance](WEEK5_VALIDATION.md).
+
+- [x] Verify dataset-specific component identities, feature orders, independent preprocessing and frozen thresholds.
+- [x] Implement standalone, OR/AND, confidence-aware, hard/soft supervised voting and ensemble/AE comparisons.
+- [x] Freeze validation-based selections and evaluate full natural test populations with continuous-score ranking metrics and complete timing boundaries.
+- [x] Preserve known-category predictions separately from anomaly suspicion; analyze component conflicts and category/error complementarity.
+- [x] Explain actual RF/XGBoost binary and multiclass outputs with correct class/feature axes, explicit units, sampled global plots and validation TN/TP/FP/FN cases.
+- [x] Retain an executed notebook, reloadable reference-based configurations, automated tests, independent artifact audits and result-derived documentation.
+- [ ] Optional AE reconstruction-error explanations remain deferred; individual tree SHAP does not explain the complete fusion decision.
+
+**Next stage: Week 6 backend/API integration.** Define validated cleaned-flow request/response schemas, trusted artifact provisioning, startup model loading, bounded batch inference and adapter integration tests before database/dashboard workflows. Risk/severity calibration and the separately frozen withheld-attack supervised comparison remain pending. No FastAPI, PostgreSQL, React, authentication, live extraction/capture, deployment or cross-dataset evaluation is claimed.
 
 ## Week 6 - Web application
 
