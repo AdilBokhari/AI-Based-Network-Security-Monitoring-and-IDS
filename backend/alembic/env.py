@@ -2,6 +2,7 @@ from alembic import context
 from sqlalchemy import create_engine, pool
 from backend.app.core.config import get_settings
 from backend.app.db.models import Base
+from backend.app.db import monitoring  # register monitoring tables for migrations
 
 target_metadata = Base.metadata
 url = get_settings().database_url.get_secret_value()

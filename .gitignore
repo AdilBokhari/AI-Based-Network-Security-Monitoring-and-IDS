@@ -21,6 +21,8 @@ coverage/
 playwright-report/
 test-results/
 *.tsbuildinfo
+*.pcap
+*.pcapng
 /CSE-CIC-IDS2018/
 /Network Intrusion dataset(CIC-IDS- 2017)/
 /UNSW-NB15/

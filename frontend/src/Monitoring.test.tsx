@@ -1,0 +1,31 @@
+import {afterEach,beforeEach,describe,it,expect,vi} from 'vitest';
+import {cleanup,render,screen,waitFor} from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import {MemoryRouter} from 'react-router-dom';
+import Monitoring from './pages/Monitoring';
+type Call={path:string;method:string;body:unknown};
+let calls:Call[],hasWorker:boolean,hasSession:boolean,uploaded:boolean,failUpload:boolean;
+const session={id:'11111111-1111-4111-8111-111111111111',kind:'pcap',source:'demo.pcap',dataset:'cicids2017',status:'completed',created_at:'2026-11-16T08:00:00Z',started_at:null,ended_at:null,flows_stored:1,flows_processed:0,flows_blocked:1,benign:0,suspicious:0,statistics:{packets:5,flows_extracted:1},error_code:null,prediction_note:'blocked',alerts:[]};
+const flow={id:'22222222-2222-4222-8222-222222222222',sequence:1,source_ip:'192.0.2.10',destination_ip:'192.0.2.20',source_port:12000,destination_port:443,protocol:'tcp',packets:3,ip_bytes:120,processing_status:'blocked_feature_parity',reason:'Training feature parity is unverified.',detection_id:null,features:{duration_us:1000}};
+beforeEach(()=>{calls=[];hasWorker=false;hasSession=false;uploaded=false;failUpload=false;vi.stubGlobal('fetch',vi.fn(async(input:string,options:RequestInit={})=>{const path=String(input).replace('/api','');const method=options.method||'GET';calls.push({path,method,body:typeof options.body==='string'?JSON.parse(options.body):options.body});let body:unknown={};let status=200;
+ if(path==='/monitoring/status')body={active:null,total_sessions:hasSession?1:0,total_flows:hasSession?1:0,note:'blocked'};
+ else if(path==='/monitoring/interfaces')body={items:hasWorker?[{worker_id:'worker',worker_name:'lab',name:'lo',online:true,capture_available:true,scope:'isolated loopback'}]:[]};
+ else if(path.startsWith('/monitoring/sessions?'))body={items:hasSession?[session]:[],total:hasSession?1:0,page:1,pages:1};
+ else if(path.includes('/flows?'))body={items:[flow],total:1,page:1,pages:1};
+ else if(path==='/monitoring/flows/'+flow.id)body=flow;
+ else if(path.startsWith('/monitoring/pcap/upload')){if(failUpload){status=422;body={error:{message:'PCAP is malformed.'}};}else{uploaded=true;hasSession=true;body={...session,status:'uploaded'};}}
+ else if(path.endsWith('/start')&&method==='POST')body={...session,id:session.id,status:'running'};
+ else if(path.endsWith('/stop'))body={...session,status:'stopped'};
+ else if(path.startsWith('/monitoring/sessions/'))body={...session,status:uploaded?'uploaded':'completed'};
+ return new Response(JSON.stringify(body),{status,headers:{'Content-Type':'application/json'}});
+}));});
+afterEach(()=>{cleanup();vi.unstubAllGlobals();});
+const open=()=>render(<MemoryRouter><Monitoring/></MemoryRouter>);
+describe('monitoring UI contracts (isolated network fixtures)',()=>{
+ it('shows fail-closed compatibility and empty worker state',async()=>{open();expect(await screen.findByText('No monitoring sessions yet')).toBeInTheDocument();expect(screen.getByText('Capture flows are currently unclassified.')).toBeInTheDocument();expect(screen.getByRole('button',{name:'Start monitoring'})).toBeDisabled();});
+ it('requires interface selection and authorization before live start',async()=>{hasWorker=true;open();await screen.findByRole('option',{name:/lab \/ lo/});await userEvent.selectOptions(screen.getByLabelText('Network interface'),'worker|lo');expect(screen.getByRole('button',{name:'Start monitoring'})).toBeDisabled();await userEvent.click(screen.getByRole('checkbox'));await userEvent.click(screen.getByRole('button',{name:'Start monitoring'}));await waitFor(()=>expect(calls.some(c=>c.path==='/monitoring/start'&&(c.body as {authorized:boolean}).authorized)).toBe(true));});
+ it('uploads a PCAP then submits selected replay speed',async()=>{open();await userEvent.upload(screen.getByLabelText('Capture file'),new File(['test'],'demo.pcap'));await userEvent.click(screen.getByRole('button',{name:'Upload PCAP'}));await screen.findByRole('button',{name:'Discard upload'});await userEvent.selectOptions(screen.getByLabelText('Replay speed'),'10');await userEvent.click(screen.getByRole('button',{name:'Start replay'}));await waitFor(()=>expect(calls.some(c=>c.path.includes('/pcap/')&&c.path.endsWith('/start')&&(c.body as {speed:number}).speed===10)).toBe(true));});
+ it('shows a real API upload error without pretending replay succeeded',async()=>{failUpload=true;open();await userEvent.upload(screen.getByLabelText('Capture file'),new File(['bad'],'bad.pcap'));await userEvent.click(screen.getByRole('button',{name:'Upload PCAP'}));expect(await screen.findByRole('alert')).toHaveTextContent('malformed');});
+ it('reveals persisted flow evidence with no invented detection link',async()=>{hasSession=true;open();await userEvent.click(await screen.findByRole('button',{name:'11111111'}));await userEvent.click(await screen.findByRole('button',{name:'Inspect flow 1'}));expect(await screen.findByText(/"duration_us": 1000/)).toBeInTheDocument();expect(screen.queryByText('Open detection / SHAP')).not.toBeInTheDocument();expect(screen.getByText('Unclassified · parity blocked')).toBeInTheDocument();});
+ it('discards an uploaded session through its authenticated endpoint',async()=>{uploaded=true;hasSession=true;open();await userEvent.click(await screen.findByRole('button',{name:'11111111'}));await userEvent.click(await screen.findByRole('button',{name:'Discard upload'}));await waitFor(()=>expect(calls.some(c=>c.path.endsWith('/stop')&&c.method==='POST')).toBe(true));});
+});

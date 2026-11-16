@@ -6,7 +6,7 @@ import {resolve} from 'node:path';
 const root=resolve(import.meta.dirname,'../..');
 const env=Object.fromEntries(readFileSync(resolve(root,'.env'),'utf8').split(/\r?\n/).filter(line=>/^[A-Z_]+=/.test(line)).map(line=>{const index=line.indexOf('=');return [line.slice(0,index),line.slice(index+1)];}));
 const fixtures=JSON.parse(readFileSync(resolve(root,'tmp/week6_fixtures.json'),'utf8'));
-const shots=resolve(root,'docs/screenshots/week6');mkdirSync(shots,{recursive:true});
+const shots=resolve(root,process.env.IDS_E2E_SCREENSHOTS_DIR||'tmp/week7_prior_screenshots');mkdirSync(shots,{recursive:true});
 async function login(page:Page){await page.goto('/login');await page.getByLabel('Username',{exact:true}).fill(env.IDS_ADMIN_USERNAME);await page.getByLabel('Password',{exact:true}).fill(env.IDS_ADMIN_PASSWORD);await page.getByRole('button',{name:'Sign in to Aegis'}).click();await expect(page.getByRole('heading',{name:'A clearer view of your traffic.'})).toBeVisible();}
 async function authHeaders(page:Page){const token=await page.evaluate(()=>sessionStorage.getItem('aegis-access-token'));return {Authorization:'Bearer '+token};}
 const navigation=(page:Page,name:string)=>page.getByRole('navigation',{name:'Main navigation'}).getByRole('link',{name,exact:false});

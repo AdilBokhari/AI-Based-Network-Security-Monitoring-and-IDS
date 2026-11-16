@@ -1,5 +1,7 @@
 # Aegis React dashboard
 
+Week 7 adds the lazy `/monitoring` route, explicit capture/replay controls, session/flow evidence and visible-only polling. See [WEEK7_ARCHITECTURE.md](WEEK7_ARCHITECTURE.md) and [WEEK7_VALIDATION.md](WEEK7_VALIDATION.md). Capture-derived predictions remain unclassified while feature parity is blocked; the original prepared-flow workflows below remain available.
+
 The Week 6 frontend is a React/TypeScript application built with Vite. It uses the actual authenticated FastAPI endpoints and PostgreSQL-backed aggregates. There are no hardcoded dashboard counts or random inference results. The dark Aegis workspace keeps model outputs, final selected decisions, reference labels and analyst acknowledgment distinct.
 
 ## Structure and pages

@@ -1,5 +1,7 @@
 # Week 6 backend API
 
+Week 7 adds the authenticated monitoring router described in [WEEK7_ARCHITECTURE.md](WEEK7_ARCHITECTURE.md). Its flow endpoint stores native header metadata and explicit compatibility blocks; it does not replace the prepared-flow prediction API or enable unverified live inference. The original Week 6 scope below remains historical.
+
 The FastAPI service accepts prepared, dataset-specific flow features and calls the actual frozen `HybridPipeline.predict` from Week 5. SQLAlchemy transactions persist traffic, detections, model snapshots and alerts in PostgreSQL. The React dashboard uses these endpoints through an Nginx same-origin proxy. There is no packet capture, feature extraction, model retraining or new fusion selection.
 
 ## Architecture and lifecycle

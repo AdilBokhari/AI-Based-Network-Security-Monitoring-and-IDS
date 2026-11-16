@@ -259,7 +259,7 @@ def test_postgresql_constraints_migration_indexes_and_rollback(authorized):
     assert 'ix_detection_dataset_decision_created' in {row['name'] for row in inspector.get_indexes('detections')}
     assert len(inspector.get_foreign_keys('detections')) == 2
     with engine.connect() as connection:
-        assert connection.scalar(text('SELECT version_num FROM alembic_version')) == 'w6_0001'
+        assert connection.scalar(text('SELECT version_num FROM alembic_version')) == 'w7_0001'
     user = authorized.get('/api/auth/me').json()['id']
     with authorized.app.state.session_factory() as session:
         batch = SubmissionBatch(user_id=uuid.UUID(user), dataset='cicids2017', source='test', received=1, accepted=1, rejected=0, errors=[])

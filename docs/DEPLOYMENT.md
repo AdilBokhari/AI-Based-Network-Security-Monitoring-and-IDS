@@ -1,5 +1,7 @@
 # Week 6 local Docker and native setup
 
+Week 7 retains these base services and ports, adds migration `w7_0001` and an opt-in capture-worker profile. See [LIVE_TRAFFIC_CAPTURE.md](LIVE_TRAFFIC_CAPTURE.md) for explicit arming, PCAP replay, platform/permission restrictions and the closed capture-to-model compatibility gate. The verified isolated-loopback demonstration uses no privileged or host-network container.
+
 The primary supported demonstration is Docker Compose with PostgreSQL 17, the FastAPI backend and the built React frontend served by unprivileged Nginx. All host service ports bind to loopback. This is local development/demonstration; production cloud deployment, live capture/extraction and distributed infrastructure remain out of scope.
 
 ## Prerequisites and artifact access

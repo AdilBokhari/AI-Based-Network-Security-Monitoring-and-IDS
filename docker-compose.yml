@@ -29,6 +29,7 @@ services:
       DEFAULT_DATASET: ${DEFAULT_DATASET:-cicids2017}
       PROJECT_ROOT: /app
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5176,http://127.0.0.1:5176}
+      MONITOR_API_BASE: http://127.0.0.1:8000
     volumes:
       - ${IDS_ARTIFACT_ROOT:-.}/models:/app/models:ro
       - ${IDS_ARTIFACT_ROOT:-.}/artifacts:/app/artifacts:ro
@@ -55,5 +56,24 @@ services:
       interval: 15s
       timeout: 3s
       retries: 4
+  capture-worker:
+    profiles: [capture]
+    image: ids-week6-backend
+    command: ["python", "-m", "src.traffic_capture.worker", "--api", "http://backend:8000", "--name", "isolated-linux-lab", "--worker-id", "8ed345b7-9e1a-4fb1-8b5f-7717aab70001", "--allow-live", "--interface", "lo"]
+    user: "0:0"
+    cap_drop: [ALL]
+    cap_add: [NET_RAW]
+    read_only: true
+    tmpfs: [/tmp:size=16m]
+    environment:
+      IDS_CAPTURE_USERNAME: ${IDS_ADMIN_USERNAME:?Set capture analyst username}
+      IDS_CAPTURE_PASSWORD: ${IDS_ADMIN_PASSWORD:?Set capture analyst password}
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      disable: true
+    restart: "no"
+    mem_limit: 128m
 volumes:
   postgres_data:

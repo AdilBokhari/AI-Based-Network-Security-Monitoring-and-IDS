@@ -1,0 +1,62 @@
+{
+  "verified_utc": "2026-11-16T17:34:38.504028+00:00",
+  "source": "independent complete prepared benchmark feature vectors; NOT extracted from captured/replayed packets",
+  "actual_predictions": [
+    {
+      "dataset": "cicids2017",
+      "final_decision": 0,
+      "strategy": "confidence_aware",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.06620059599981687,
+      "http_seconds_including_cold_model_load": 0.10409170000639278,
+      "model_version_id": "76b91e32057365079246a3deadd9e09986b9743ec6ddba896bdf07f4e5ce4ddf"
+    },
+    {
+      "dataset": "cicids2017",
+      "final_decision": 1,
+      "strategy": "confidence_aware",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.05069954000009602,
+      "http_seconds_including_cold_model_load": 0.08820910000940785,
+      "model_version_id": "76b91e32057365079246a3deadd9e09986b9743ec6ddba896bdf07f4e5ce4ddf"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "final_decision": 0,
+      "strategy": "confidence_aware",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.075229582999782,
+      "http_seconds_including_cold_model_load": 1.437049800006207,
+      "model_version_id": "e7fd638b64e359e2957e4843799f5bf1c882b8507e9585b20f6298c4afae9f06"
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "final_decision": 1,
+      "strategy": "confidence_aware",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.04791133600019748,
+      "http_seconds_including_cold_model_load": 0.08310930000152439,
+      "model_version_id": "e7fd638b64e359e2957e4843799f5bf1c882b8507e9585b20f6298c4afae9f06"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "final_decision": 0,
+      "strategy": "random_forest",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.0765516429996751,
+      "http_seconds_including_cold_model_load": 1.0796374000055948,
+      "model_version_id": "53b798e53a8314c772828e30de6a22d7055e319cc5fe6b8515d9d2cf62f1a53a"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "final_decision": 1,
+      "strategy": "random_forest",
+      "component_scores_match_week5": true,
+      "inference_seconds": 0.06004085899985512,
+      "http_seconds_including_cold_model_load": 0.08952120000321884,
+      "model_version_id": "53b798e53a8314c772828e30de6a22d7055e319cc5fe6b8515d9d2cf62f1a53a"
+    }
+  ],
+  "raw_feature_vectors_committed": false,
+  "capture_to_model_compatibility": false
+}

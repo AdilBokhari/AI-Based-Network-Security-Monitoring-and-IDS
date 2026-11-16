@@ -1,0 +1,17 @@
+{
+  "measured_utc": "2026-11-16T17:20:30.276884+00:00",
+  "workload": "synthetic header-only classic PCAP; 2000 TCP flows and one UDP flow",
+  "packets": 6002,
+  "flows": 2001,
+  "elapsed_seconds": 2.3423506999970414,
+  "packets_per_second": 2562.3831649153053,
+  "flows_per_second": 854.2700288229801,
+  "python_tracemalloc_peak_bytes": 1339049,
+  "flow_table_limit": 256,
+  "queue_capacity": 4096,
+  "queue_peak": 256,
+  "queue_dropped": 0,
+  "failed_submissions": 0,
+  "submission": "in-process counting sink, not HTTP or model inference",
+  "limits": "One local bounded synthetic run with allocation tracing; excludes kernel drops, live throughput and detector inference."
+}

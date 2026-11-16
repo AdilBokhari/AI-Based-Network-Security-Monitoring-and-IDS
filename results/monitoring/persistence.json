@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-11-16T18:04:42.039536+00:00",
+  "operations": [
+    {
+      "operation": "restart",
+      "sql_counts_equal": true,
+      "monitoring_metadata_equal": true,
+      "six_prepared_predictions_retained": true,
+      "acknowledgment_retained": true,
+      "auth_session_retained": true
+    },
+    {
+      "operation": "recreate",
+      "sql_counts_equal": true,
+      "monitoring_metadata_equal": true,
+      "six_prepared_predictions_retained": true,
+      "acknowledgment_retained": true,
+      "auth_session_retained": true
+    }
+  ],
+  "sql_counts": {
+    "traffic_records": 164,
+    "detections": 164,
+    "alerts": 26,
+    "explanations": 14,
+    "capture_sessions": 16,
+    "capture_flows": 33
+  },
+  "migration": "w7_0001",
+  "named_volume": "ids-week6_postgres_data",
+  "volume_removed": false,
+  "no_active_capture_after_recovery": true
+}

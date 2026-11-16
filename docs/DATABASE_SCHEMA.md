@@ -1,5 +1,7 @@
 # PostgreSQL schema and migrations
 
+Week 7 adds `capture_workers`, `capture_sessions` and `capture_flows` under Alembic `w7_0001`. See [WEEK7_ARCHITECTURE.md](WEEK7_ARCHITECTURE.md) for their constraints, relationships and closed model-association gate. The eight-table description below remains the original Week 6 schema.
+
 The Week 6 application uses PostgreSQL, SQLAlchemy 2 ORM and explicit Alembic migrations. It does not substitute SQLite for application/database acceptance tests. The initial revision is `w6_0001`, under `backend/alembic/versions/`. It creates the schema once, supports downgrade, and records migration state in `alembic_version`. Runtime startup only upgrades; it never drops/recreates tables.
 
 ```mermaid

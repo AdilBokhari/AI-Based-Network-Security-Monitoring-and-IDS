@@ -1,6 +1,6 @@
 # AI-Based Network Security Monitoring and Intrusion Detection System
 
-The project, initialized from the included project proposal. **Status: Week 6 authenticated web application completed and validated.** A Dockerized FastAPI backend uses the actual frozen Week 5 pipelines, PostgreSQL stores submissions/detections/alerts/explanations, and a React/Vite dashboard supports analysis and investigation. All three dataset pipelines are supported independently. Week 7 live capture and flow extraction are next.
+The project, initialized from the included project proposal. **Status: Week 7 capture/replay and flow-monitoring integration implemented; capture-derived IDS prediction remains blocked by unverified feature parity.** The Dockerized FastAPI/PostgreSQL/React application still supports all three frozen Week 5 pipelines for complete prepared flows. Explicit header-only capture, PCAP replay, persisted flow evidence and monitoring controls extend it without inventing model inputs or results. Week 8 must resolve extractor/training compatibility before claiming a live IDS prediction chain.
 
 Network traffic is too large to inspect manually, signature rules can miss unfamiliar attacks, and unexplained alerts are hard to investigate. The proposed system combines supervised classification of known attacks with autoencoder anomaly detection and SHAP explanations in a web monitoring platform.
 
@@ -14,7 +14,7 @@ CICIDS2017 is the primary dataset. Week 3 trains CSE-CIC-IDS2018 and UNSW-NB15 i
 
 ## Technology and layout
 
-Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 implements RF/XGBoost, Week 4 CPU PyTorch autoencoders, and Week 5 frozen-component fusion and tree SHAP. Week 6 adds FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL, Argon2/JWT authentication, React/TypeScript/Vite, Recharts, Nginx and Docker Compose. Authorized live traffic capture/flow extraction remains planned.
+Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 implements RF/XGBoost, Week 4 CPU PyTorch autoencoders, and Week 5 frozen-component fusion and tree SHAP. Week 6 adds FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL, Argon2/JWT authentication, React/TypeScript/Vite, Recharts, Nginx and Docker Compose. Week 7 adds explicit header capture/replay and persisted flow monitoring; capture-derived model inference remains gated.
 
 ```text
 Project/
@@ -52,6 +52,24 @@ Project/
 ```
 
 Empty planned source subdirectories exist locally but Git does not track them. They contain no placeholder implementation files.
+
+## Week 7 monitoring and compatibility status
+
+Open **http://localhost:8086/monitoring**. Monitoring never starts automatically. Select an explicitly armed worker/interface or upload a classic PCAP, then separately start capture/replay. Header flows are stored with `blocked_feature_parity`: **unclassified, not benign**. None of the 76/77/34-field CICIDS2017, CSE-CIC-IDS2018 or UNSW-NB15 contracts has verified extractor parity. Complete prepared-flow inference and real supervised SHAP remain under Analyze flows.
+
+```powershell
+docker compose up --build -d
+# Optional isolated Linux worker: arms only its own loopback, without starting capture:
+docker compose --profile capture up -d capture-worker
+# Synthetic header-only fixture; sends no packets:
+.venv/Scripts/python.exe -m src.traffic_capture.demo tmp/week7_demo.pcap --flows 3
+# Enumerate native interfaces without login, arming or capture:
+.venv/Scripts/python.exe -m src.traffic_capture.worker --list
+```
+
+The optional worker uses `NET_RAW` only, authenticated HTTP, and no privileged/host-network mode. Docker Desktop capture is not Windows physical-NIC capture. Native Windows capture requires separately provisioned Scapy/Npcap and appropriate permissions; this workstation lacks that stack. Bounded aggregation/expiry/queues/retries, partial/idempotent persistence, explicit stop, session history and a responsive monitoring page are implemented. Live payloads are not inspected or stored; uploaded PCAP bytes are private and temporary. No durable queue spool or high-rate/real-time guarantee is claimed.
+
+Guides: [capture and permissions](docs/LIVE_TRAFFIC_CAPTURE.md), [flow calculations](docs/FLOW_EXTRACTION.md), [all 187 input-field findings](docs/LIVE_FEATURE_COMPATIBILITY.md), [architecture/API/schema](docs/WEEK7_ARCHITECTURE.md), and [actual validation/screenshots and unfinished requirements](docs/WEEK7_VALIDATION.md). Original offline model source/configuration, dataset artifacts and prior notebooks remain unchanged.
 
 ## Run the Week 6 application
 
@@ -204,7 +222,7 @@ Reuse the existing `.venv` on this workstation. Read [complete environment instr
 - [Week 5 hybrid design](docs/HYBRID_IDS.md), [SHAP methodology](docs/SHAP_EXPLAINABILITY.md), and [executed results/validation](docs/WEEK5_VALIDATION.md).
 - [Week 6 API](docs/BACKEND_API.md), [database](docs/DATABASE_SCHEMA.md), [frontend](docs/FRONTEND.md), [deployment](docs/DEPLOYMENT.md), and [executed evidence/screenshots](docs/WEEK6_VALIDATION.md).
 
-Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised comparison; Week 4 the normal-only anomaly baseline; Week 5 frozen-component fusion and supervised SHAP; Week 6 the authenticated, persistent web application. Week 7 live ingestion/feature extraction is next. Known-category benchmarks and local application tests do not establish unseen-attack or live-network performance. A comparative unseen-attack supervised experiment remains pending under a separately frozen withheld-attack protocol.
+Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised comparison; Week 4 the normal-only anomaly baseline; Week 5 frozen-component fusion and supervised SHAP; Week 6 the authenticated web application; Week 7 capture/replay and flow evidence with a closed model-compatibility gate. Known-category benchmarks and application tests do not establish unseen-attack or live-network performance. Capture-to-model parity and the separately frozen withheld-attack supervised comparison remain pending.
 
 Repository: https://github.com/AdilBokhari/AI-Based-Network-Security-Monitoring-and-IDS
 
@@ -219,3 +237,5 @@ Week 4 branch: `Week-4-Autoencoder-Anomaly-Detection`, based on verified Week 3 
 Week 5 branch: `Week-5-Hybrid-IDS-and-SHAP-Explainability`, based on verified Week 4 commit `76cec0c`; spaces replaced because Git rejects them.
 
 Week 6 branch: `Week-6-Backend-and-Dashboard-Development`, based on verified Week 5 commit `c815eed`; spaces replaced because Git rejects them.
+
+Week 7 branch: `Week-7-Live-Traffic-Capture-and-Flow-Extraction`, based on verified Week 6 commit `603293e`; spaces replaced because Git rejects them.

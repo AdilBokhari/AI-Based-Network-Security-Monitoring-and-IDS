@@ -122,6 +122,18 @@ Dependencies: evaluated offline models, Week 6 services and feature parity.
 Validation: compare offline/live features; measure end-to-end delay, dropped flows and resource consumption.
 Risks: driver/JVM dependencies, endpoint privacy, drift and extractor mismatch.
 
+**Execution status (2026-11-16): capture/replay, bounded flow extraction and application integration implemented; full live IDS prediction acceptance remains incomplete.** Explicit authenticated worker/interface controls, classic-PCAP upload/pacing/stop, shared TCP/UDP parsing, bounded statistics/expiry/queues/retries, idempotent partial persistence, `w7_0001` metadata tables and the React monitoring page are implemented. Isolated Linux loopback and browser PCAP workflows were executed. Native Windows physical capture is unverified without the capture stack/permissions.
+
+- [x] Implement/test explicit capture/replay, header extraction, flow expiry/cleanup and bounded API submission.
+- [x] Extend the existing API, PostgreSQL migrations/history, Docker stack and responsive React dashboard.
+- [x] Inspect all 187 input fields across three frozen contracts; implement fail-closed dataset adapters and document unsupported semantics.
+- [x] Execute isolated loopback and PCAP-to-flow-to-dashboard workflows, performance measurements and regression tests; retain [actual evidence/screenshots](WEEK7_VALIDATION.md).
+- [ ] Verify every required training/extractor feature semantic and enable legitimate capture-derived model input. All three gates remain closed.
+- [ ] Demonstrate captured-flow hybrid predictions, associated alerts and supervised SHAP; no such classification is fabricated.
+- [ ] Verify native Windows physical capture after authorized driver/permission provisioning; the container loopback test does not establish it.
+
+Week 8 must resolve exact extractor/version/unit provenance, obtain paired PCAP/CSV parity cases, verify all feature edge cases and complete capture-to-prediction integration. Missing inputs cannot be silently zero-filled or removed from frozen models. See [capture runbook](LIVE_TRAFFIC_CAPTURE.md), [flow calculations](FLOW_EXTRACTION.md), [compatibility](LIVE_FEATURE_COMPATIBILITY.md) and [architecture](WEEK7_ARCHITECTURE.md).
+
 ## Week 8 - Testing and finalization
 
 > Perform end-to-end testing, evaluate system performance, fix integration issues, finalize documentation, and prepare the project demonstration.

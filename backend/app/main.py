@@ -10,6 +10,8 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from starlette.exceptions import HTTPException
 from .api.routes import api, auth
+from .api.monitoring import monitoring
+from .services.monitoring_service import ReplayManager
 from .core.config import get_settings
 from .core.errors import AppError
 from .core.security import LoginLimiter
@@ -55,12 +57,15 @@ def create_app(settings=None):
     @asynccontextmanager
     async def lifespan(app):
         app.state.models = HybridService(settings)
+        app.state.monitoring = ReplayManager(app)
+        app.state.monitoring.recover()
         yield
+        app.state.monitoring.close()
         app.state.models.pipeline = None
         engine.dispose()
 
-    app = FastAPI(title='Aegis Network IDS API', version='1.0.0', lifespan=lifespan,
-                  description='Authenticated offline flow analysis using frozen Week 5 dataset-specific models. Obtain feature schemas at /api/models/{dataset}/schema. No packet capture, calibrated threat probability or automatic blocking is provided.')
+    app = FastAPI(title='Aegis Network IDS API', version='1.1.0', lifespan=lifespan,
+                  description='Authenticated flow analysis and explicit header-only capture/replay. Frozen model contracts remain at /api/models/{dataset}/schema. Capture-derived inference fails closed until extractor/training parity is verified. No automatic blocking or calibrated threat probability.')
     app.state.settings, app.state.engine, app.state.session_factory = settings, engine, factory
     app.state.login_limiter = LoginLimiter()
     origins = [s.strip() for s in settings.cors_origins.split(',') if s.strip()]
@@ -123,6 +128,7 @@ def create_app(settings=None):
 
     app.include_router(auth)
     app.include_router(api)
+    app.include_router(monitoring)
     return app
 
 

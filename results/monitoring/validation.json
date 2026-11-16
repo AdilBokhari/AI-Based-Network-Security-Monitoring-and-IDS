@@ -1,0 +1,378 @@
+{
+  "audited_utc": "2026-11-16T18:06:00.855070+00:00",
+  "branch": "Week-7-Live-Traffic-Capture-and-Flow-Extraction",
+  "base_commit": "603293eef2c0f97015ecffbbbf9b544b769ea737",
+  "status": "capture/replay integration verified; capture-derived model prediction acceptance INCOMPLETE",
+  "tests": {
+    "previous_offline": 97,
+    "new_capture_core": 55,
+    "previous_backend_regression": 45,
+    "new_monitoring_api_db": 24,
+    "frontend": 18,
+    "real_browser": 6,
+    "total_passed": 245,
+    "failed": 0,
+    "skipped": 0,
+    "core_by_module": {
+      "test_week7_capture": 18,
+      "test_week7_compatibility": 4,
+      "test_week7_flows": 7,
+      "test_week7_packets": 16,
+      "test_week7_replay": 10
+    }
+  },
+  "services": {
+    "db": {
+      "running": true,
+      "image_id": "sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3",
+      "health": "healthy"
+    },
+    "backend": {
+      "running": true,
+      "image_id": "sha256:e3fe24dbd4ec9b81b1957e7d87ebe539df0e23267d0dc2ad0e5ae2384c80e923",
+      "health": "healthy"
+    },
+    "frontend": {
+      "running": true,
+      "image_id": "sha256:d31117207cf62b558043a92d8a83979a48d72587bdb3571427799c3391ca6071",
+      "health": "healthy"
+    },
+    "capture-worker": {
+      "running": true,
+      "image_id": "sha256:e3fe24dbd4ec9b81b1957e7d87ebe539df0e23267d0dc2ad0e5ae2384c80e923",
+      "health": "worker uses API heartbeat"
+    }
+  },
+  "capture_worker_only_net_raw": true,
+  "artifact_mounts_read_only": true,
+  "running_backend_capture_source_matches": true,
+  "source_sha256": {
+    "backend/__init__.py": "7e03e4f1e594a418026dd9ff68c86d146d0fcdfad59d058f576925e75fa72990",
+    "backend/alembic/env.py": "e51e98b7ebf5b0209b6716dd552d63353217dab5988fbf2c457d0a0bf0573d81",
+    "backend/app/cli.py": "9f7e201e0a47d5c88337b644eb7ae2f6c1c0f93997efb5b850b339cd000b6d72",
+    "backend/app/main.py": "5240e00aa9839395f885992a5356de88d88210517b3d50f70119d860c54abf41",
+    "backend/app/monitoring_schemas.py": "490a6f56a6c3ef1d2be86fd750f9f05320c605de0484112f53ef3a1ffd2dc39a",
+    "backend/app/schemas.py": "988f371480f2f717ec2b8ee6006fe468085e94d9a02e3fea6c1e1b42435a713f",
+    "backend/app/startup.py": "c003816439d7556fc0521b0677ddce970bcdf4f868e1c282c98b3dcab31d3a8e",
+    "backend/app/__init__.py": "7ad663f564fe675ccbaf253d09f725370987d0193fedbb03bdd98c607431c22a",
+    "backend/monitoring_tests/conftest.py": "c17cf1d2c681cb5ac568647d4e4be477e57323ad421d2310557eaa6f8dfb1b38",
+    "backend/monitoring_tests/test_monitoring.py": "ada803b75e8a0228927bd60d589d618340df38066213d3f5a5f08f2624bb7295",
+    "backend/tests/conftest.py": "84b4acd3eb0674d94cc4c6cab683b7b448618aff78bfb06658899a034a363a0a",
+    "backend/tests/test_application.py": "9c0468310e80809a565a7ec4982900b15a7d637ec14176cbd8b988a021ff8fe6",
+    "backend/alembic/versions/w6_0001_create_authenticated_ids_application_.py": "4fdda4f6da27445734f78dad6368cb1e40771d448500399fac7c8704b0c8740c",
+    "backend/alembic/versions/w7_0001_monitoring.py": "4d53c764cba4cb6874da7027ac2acd0aac8fd589b1f9e0829fac98a092943099",
+    "backend/app/api/documentation.py": "ffcabc4ea94e06b14e92e7a84d401ddea098ec7a91e7a26ffc21f291e89a0d68",
+    "backend/app/api/monitoring.py": "d62de3b949aeeea3c860f4eff3d82fe11b1229b6a65aa11eeb272249283f03ad",
+    "backend/app/api/routes.py": "36f34ec7d78dbd51ec2010d07716b03947a72e6264fbad31bb38762f142b7835",
+    "backend/app/api/views.py": "e176bd0a2e640743ed99e32b679c034dc1852af5b9baf350e9597a8aa1507aeb",
+    "backend/app/api/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/core/config.py": "bbc706cbe25349f0b228502d589ec377490e64a197ebce7d24dc13986b0dfab3",
+    "backend/app/core/dependencies.py": "ff27720d6b9666ae411890f0f32f8b9264ac04e7ea97af194c270e380d771f46",
+    "backend/app/core/errors.py": "e60216a7155ac0bb96629463f30382a0ff5b22e3e276a4dbd2ce6651d9f8a907",
+    "backend/app/core/security.py": "36a5511d65e86f9f459531141f1830ce50bce2f75ef782596c02211044f4de79",
+    "backend/app/core/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/db/models.py": "6eca8523b29d80c888ba698dde881e12bbec29ad46af383bf8b28606c28b4649",
+    "backend/app/db/monitoring.py": "6d9a0986871999c5ec12a6a4b2004ec371037f9cc019aab5bd693c9df5c4b91c",
+    "backend/app/db/session.py": "6028de9303cc110160e713545d897cdbc41f58babb62fb1a78705fb7e0a393ee",
+    "backend/app/db/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/ml/hybrid_service.py": "9b0d89f5abeb95e3be746cdc96eff23e07bba36283b2a0ffe676682a5f8da015",
+    "backend/app/ml/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/services/ingestion.py": "8548adc952c7c58f39fa664b098140880c5333ee8d7627ddcf6bac1123fd7bdb",
+    "backend/app/services/monitoring_service.py": "28341cc668978e023076d7ba7aabf7ed98cb381946d5325853478bba7acc1b57",
+    "backend/app/services/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/traffic_capture/adapters.py": "d1bcab76ed3dc5c51203415e7392995a9d90a4721da19f2914673ea7ca4c1833",
+    "src/traffic_capture/capture.py": "f05fe797fe179e4b06d8b980be2a393e6140c61ca854807dc58672b23e1f644f",
+    "src/traffic_capture/client.py": "a397ef01a132d0c039f7d8d33fb6c58e5e7961fc7d1bb2c7615466a37f40746b",
+    "src/traffic_capture/demo.py": "0fd3843ec123063be24f1dbef29677391e9875a5d8d3764770436b6692b09452",
+    "src/traffic_capture/flows.py": "2423f91c42e669569d5b8e47de325e7227ffa349ad44563c101ef6f38ce49ad9",
+    "src/traffic_capture/packets.py": "9a911d9a8f8d4231fbeccfe8023a5d1a732918959b768861db9a66be33c57cf1",
+    "src/traffic_capture/pcap.py": "8c44e5f138d8cacf36d3819d010c9fc04d69a604a4dc03dbbab6e2f4d2383271",
+    "src/traffic_capture/processing.py": "48a129f3dd4126ecf469a034da41c0a12e2f7550c755d2b93748576252c1fcdf",
+    "src/traffic_capture/worker.py": "6e6c475b70beb2991bcc3afa0ada6680ec467ceddaad402b48c4a66d8d5fb616",
+    "src/traffic_capture/__init__.py": "3f25f99840d330c4ad7fe50b59e4e574efdabedc0d242cce0805fa17182e82c7"
+  },
+  "served_ui_build_sha256": {
+    "favicon.svg": "54ff3f3dee467d3e2e0ed9f4da1c04b40e64d9bfb19cf592bd8172d9d8cd5627",
+    "index.html": "d21668412a481fcfc8cd3f4f0b3f09361bec604605881a0b3f8fd5d6c4ab4ea8",
+    "assets/Charts-o1vQeGUi.js": "eeede7e8f7541a7c8344dbec6845f552e14e4b17293b3430eb904fd0849decc4",
+    "assets/index-4omSDsBM.js": "1cba19a56dd36a3f008f91e3edf9ef9327ced4a5355deee9122c41f430393e85",
+    "assets/index-BI2oIJP6.css": "e9c0a9bc091d22ffd000fa6d8e85396cbc055e7de50354b7f798a7ccc870aefd",
+    "assets/Investigation-BSmx5-UV.js": "f0028ad5a9ad819a9cb566eaca14b5350c9e39ced6f044b53769925a0b074345",
+    "assets/Monitoring-BHwCEutV.js": "b522a47e5c823f1f72dc96d41581cb378bb8c19e13faa56a5c1b3741756868a2",
+    "assets/Monitoring-CmIfc31x.css": "4bd3e5694586cb0e2f8cb6237147395f0ad50ce7cdd4bfbb3f9ceeed65fc3d38",
+    "assets/Overview-DhZAIwtZ.js": "5453ece547c73075594d0e521f3e5e0f41ae42ee9500e7c62dfa07ff72692094",
+    "assets/shield-alert-_ydZ1LOu.js": "9ffbd757a41e62e676b154d7fc5855a5ca9feb1be99d514f01835bf3854b1802"
+  },
+  "api_operations": [
+    {
+      "path": "/api/health",
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/login",
+      "method": "POST"
+    },
+    {
+      "path": "/api/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/logout",
+      "method": "POST"
+    },
+    {
+      "path": "/api/models",
+      "method": "GET"
+    },
+    {
+      "path": "/api/models/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/models/{dataset}/schema",
+      "method": "GET"
+    },
+    {
+      "path": "/api/predictions",
+      "method": "POST"
+    },
+    {
+      "path": "/api/predictions/batch",
+      "method": "POST"
+    },
+    {
+      "path": "/api/predictions/upload",
+      "method": "POST"
+    },
+    {
+      "path": "/api/batches/{batch_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections",
+      "method": "GET"
+    },
+    {
+      "path": "/api/traffic",
+      "method": "GET"
+    },
+    {
+      "path": "/api/traffic/{record_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections/{detection_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections/{detection_id}/explanation",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts/{alert_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts/{alert_id}",
+      "method": "PATCH"
+    },
+    {
+      "path": "/api/dashboard/summary",
+      "method": "GET"
+    },
+    {
+      "path": "/api/dashboard/trends",
+      "method": "GET"
+    },
+    {
+      "path": "/api/dashboard/attack-distribution",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/compatibility",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/interfaces",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/workers/register",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/workers/{worker_id}/poll",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/start",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/pcap/upload",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/pcap/{session_id}/start",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/pcap/{session_id}/stop",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/sessions/{session_id}/stop",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/stop",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/sessions/{session_id}/progress",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/sessions/{session_id}/flows",
+      "method": "POST"
+    },
+    {
+      "path": "/api/monitoring/sessions/{session_id}/flows",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/sessions",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/pcap/{session_id}/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/sessions/{session_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/monitoring/flows/{flow_id}",
+      "method": "GET"
+    }
+  ],
+  "previous_tree_weights_unchanged": 24,
+  "previous_autoencoders_unchanged": 3,
+  "previous_shap_arrays_unchanged": 12,
+  "prior_notebooks_unchanged": [
+    {
+      "notebook": "04_supervised_model_training_and_evaluation.ipynb",
+      "sha256": "d2a0cf11fffc2369d256d34c5fab8e54ff6c2479e465a1c6b25fb0e1ec5e366c"
+    },
+    {
+      "notebook": "05_autoencoder_anomaly_detection.ipynb",
+      "sha256": "39fd4f34fe45f19264991088013c2573e40e6f1cb073922b6b0f5c2de218f398"
+    },
+    {
+      "notebook": "06_hybrid_ids_and_shap_explainability.ipynb",
+      "sha256": "024597a2f0e35d08538bcaa2bde2827d544eee1fac4a4bef6de3101e78eba174"
+    }
+  ],
+  "prior_week6_evidence_preserved": true,
+  "native_platform": "Windows-11-10.0.26300-SP0",
+  "native_admin": false,
+  "native_scapy_installed": false,
+  "native_interface_count": 78,
+  "windows_physical_capture_verified": false,
+  "live_demo": {
+    "packets": 8,
+    "flows": 1,
+    "predictions": 0,
+    "status": "stopped",
+    "scope": "isolated Docker Linux loopback; not Windows physical capture"
+  },
+  "pcap_demo": {
+    "packets": 11,
+    "flows": 4,
+    "predictions": 0,
+    "reason": "feature_parity_blocked"
+  },
+  "prepared_model_controls": 6,
+  "capture_model_compatible_datasets": [],
+  "interruption_verified": {
+    "verified_utc": "2026-11-16T17:59:02.471324+00:00",
+    "scope": "explicit isolated Linux loopback, no traffic generated in this interruption check",
+    "raw_socket_count_before_start": 0,
+    "raw_socket_count_during_capture": 1,
+    "raw_socket_count_after_backend_recovery": 0,
+    "session_status": "interrupted",
+    "error_code": "backend_restarted",
+    "worker_process_survived": true,
+    "capture_resumed_automatically": false,
+    "metadata_retained": true
+  },
+  "sql_counts": {
+    "traffic_records": 164,
+    "detections": 164,
+    "alerts": 26,
+    "explanations": 14,
+    "capture_sessions": 16,
+    "capture_flows": 33
+  },
+  "migration": "w7_0001",
+  "screenshots": [
+    {
+      "path": "docs/screenshots/week7/01-pcap-ready.png",
+      "sha256": "45c23e227f1caac31276c133f7a2551350c2db9531d717e632f4a309837795fa",
+      "width": 1440,
+      "height": 2842
+    },
+    {
+      "path": "docs/screenshots/week7/02-replay-complete.png",
+      "sha256": "2f95628169e3c2a777c9ec612d41570ad585c3557cbb80b8671d8751ed964823",
+      "width": 1440,
+      "height": 2935
+    },
+    {
+      "path": "docs/screenshots/week7/03-flow-evidence.png",
+      "sha256": "fca9bf6ec3b583f893534ac9eda0902cb28db4456e96d6f9ec5c80278fe789e6",
+      "width": 1440,
+      "height": 3555
+    },
+    {
+      "path": "docs/screenshots/week7/04-mobile-monitoring.png",
+      "sha256": "db1c442c6c71e8fb543dc63b848001af2726cf8a9416cfd83a26621ae091bbb3",
+      "width": 390,
+      "height": 3972
+    },
+    {
+      "path": "docs/screenshots/week7/05-live-capture.png",
+      "sha256": "bd5efc36dedb2372ebc1e0e8a862c9991101cf64314cb98ee6783f9998fd6853",
+      "width": 1440,
+      "height": 2878
+    },
+    {
+      "path": "docs/screenshots/week7/06-live-stopped.png",
+      "sha256": "3ac93ef60a1fcd0139300b51cf98c10359c6e1f5b2af31da89a1e251b909809e",
+      "width": 1440,
+      "height": 2800
+    },
+    {
+      "path": "docs/screenshots/week7/07-replay-stopped.png",
+      "sha256": "3ca4624d6e801a8f18bfd78c65d5a6442776cee6f215b9d69c710498c7631b03",
+      "width": 1440,
+      "height": 2764
+    }
+  ],
+  "unverified_requirements": [
+    "captured-flow actual IDS prediction",
+    "capture-associated alert/SHAP",
+    "Windows physical-interface capture",
+    "high-rate/kernel-drop characterization",
+    "durable queue recovery"
+  ]
+}
