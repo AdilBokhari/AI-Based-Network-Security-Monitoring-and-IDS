@@ -1,0 +1,22 @@
+import type {ReactNode} from 'react';
+import {AlertTriangle,ArrowUpRight,ChevronLeft,ChevronRight,RefreshCw,ShieldCheck} from 'lucide-react';
+import {Link} from 'react-router-dom';
+import {DATASETS,type Detection} from '../types';
+export const number=(value:number)=>new Intl.NumberFormat().format(value);
+export const percent=(value:number|null|undefined)=>value==null?'Unavailable':`${(value*100).toFixed(2)}%`;
+export const when=(value:string)=>new Date(value).toLocaleString(undefined,{month:'short',day:'2-digit',hour:'2-digit',minute:'2-digit'});
+export function Badge({positive,children}:{positive?:boolean;children:ReactNode}){return <span className={'badge '+(positive?'danger':'neutral')}>{children}</span>;}
+export function Decision({value}:{value:number}){return <Badge positive={value===1}>{value===1?'Suspicious':'Benign'}</Badge>;}
+export function ErrorBox({message,retry}:{message:string;retry?:()=>void}){return <div className="message error" role="alert"><AlertTriangle size={18}/><span>{message}</span>{retry&&<button className="text-button" onClick={retry}>Retry</button>}</div>;}
+export function Empty({title='No records yet',children}:{title?:string;children?:ReactNode}){return <div className="empty"><ShieldCheck size={30}/><h3>{title}</h3><p>{children||'Your results will appear here after a flow is analyzed.'}</p></div>;}
+export function Loading(){return <div className="loading" role="status"><span className="spinner"/>Loading workspace data…</div>;}
+export function PageTitle({eyebrow,title,description,children}:{eyebrow:string;title:string;description:string;children?:ReactNode}){return <div className="page-title"><div><p className="eyebrow">{eyebrow}</p><h1>{title}</h1><p>{description}</p></div><div className="page-actions">{children}</div></div>;}
+export function Refresh({onClick}:{onClick:()=>void}){return <button className="button secondary" onClick={onClick}><RefreshCw size={15}/>Refresh</button>;}
+export function Panel({title,subtitle,action,children,className=''}:{title:string;subtitle?:string;action?:ReactNode;children:ReactNode;className?:string}){return <section className={'panel '+className}><div className="panel-heading"><div><h2>{title}</h2>{subtitle&&<p>{subtitle}</p>}</div>{action}</div>{children}</section>;}
+export function Metric({label,value,note,accent,icon}:{label:string;value:string;note:string;accent?:string;icon:ReactNode}){return <div className={'metric '+(accent||'')}><div className="metric-top"><span>{label}</span>{icon}</div><strong>{value}</strong><p>{note}</p></div>;}
+export function Pager({page,totalPages,total,onChange}:{page:number;totalPages:number;total:number;onChange:(page:number)=>void}){return <div className="pagination"><span>{number(total)} records · Page {page} of {totalPages}</span><div><button className="icon-button" aria-label="Previous page" disabled={page<=1} onClick={()=>onChange(page-1)}><ChevronLeft size={18}/></button><button className="icon-button" aria-label="Next page" disabled={page>=totalPages} onClick={()=>onChange(page+1)}><ChevronRight size={18}/></button></div></div>;}
+export function DetectionTable({rows,compact=false}:{rows:Detection[];compact?:boolean}){
+  if(!rows.length)return <Empty/>;
+  return <div className="table-scroll"><table><thead><tr><th>Detection</th><th>Submitted</th><th>Dataset</th>{!compact&&<th>Source → Destination</th>}<th>RF category</th><th>Decision</th><th><span className="sr-only">Open</span></th></tr></thead><tbody>{rows.map(row=><tr key={row.id}><td><Link className="mono record-link" to={'/detections/'+row.id}>{row.id.slice(0,8)}</Link></td><td>{when(row.created_at)}</td><td><span className="dataset-tag">{DATASETS[row.dataset]}</span></td>{!compact&&<td className="mono endpoints">{row.metadata.source_ip||'Not supplied'}<span> → </span>{row.metadata.destination_ip||'Not supplied'}</td>}<td>{row.rf_category}</td><td><Decision value={row.final_decision}/></td><td><Link className="icon-button" aria-label={'Open detection '+row.id.slice(0,8)} to={'/detections/'+row.id}><ArrowUpRight size={17}/></Link></td></tr>)}</tbody></table></div>;
+}
+export function DatasetSelect({value,onChange,label='Dataset'}:{value:string;onChange:(value:string)=>void;label?:string}){return <label className="field"><span>{label}</span><select value={value} onChange={e=>onChange(e.target.value)}><option value="">All datasets</option>{Object.entries(DATASETS).map(([id,name])=><option key={id} value={id}>{name}</option>)}</select></label>;}

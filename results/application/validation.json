@@ -1,0 +1,247 @@
+{
+  "audited_utc": "2026-11-16T08:05:51.846487+00:00",
+  "branch": "Week-6-Backend-and-Dashboard-Development",
+  "base_commit": "c815eed1b827247d6f1620594c103a2abd638fd6",
+  "tests": {
+    "prior_offline": 97,
+    "backend_postgres_models": 45,
+    "isolated_frontend": 12,
+    "real_docker_browser": 3,
+    "total_passed": 157,
+    "failed": 0,
+    "skipped": 0
+  },
+  "services": {
+    "db": {
+      "health": "healthy",
+      "image_id": "sha256:2d2b8998d31037bf721cfdf764d76ba74171b4fab3431b7f72c27c56ddbdf9e3"
+    },
+    "backend": {
+      "health": "healthy",
+      "image_id": "sha256:3657696197272b7ecd9479dd6b393abf46d12782c9e1a9566dafa11a150b8e17"
+    },
+    "frontend": {
+      "health": "healthy",
+      "image_id": "sha256:9dbd8161d72c0026fbd0c3c2da9adf7a6452f278a934460ec412321a31275db1"
+    }
+  },
+  "artifact_mounts_read_only": true,
+  "running_backend_source_matches_workspace": true,
+  "backend_source_sha256": {
+    "backend/__init__.py": "7e03e4f1e594a418026dd9ff68c86d146d0fcdfad59d058f576925e75fa72990",
+    "backend/alembic/env.py": "6892004d8ff9e85866e297fd591d087c91f14edad7cc35cae4ccd9c7f69a5761",
+    "backend/app/cli.py": "9f7e201e0a47d5c88337b644eb7ae2f6c1c0f93997efb5b850b339cd000b6d72",
+    "backend/app/main.py": "348120ddbf8cf07d845ee082d3e635f0cae35cb723aadf884c3a900abe4c38e2",
+    "backend/app/schemas.py": "988f371480f2f717ec2b8ee6006fe468085e94d9a02e3fea6c1e1b42435a713f",
+    "backend/app/startup.py": "c003816439d7556fc0521b0677ddce970bcdf4f868e1c282c98b3dcab31d3a8e",
+    "backend/app/__init__.py": "7ad663f564fe675ccbaf253d09f725370987d0193fedbb03bdd98c607431c22a",
+    "backend/tests/conftest.py": "84b4acd3eb0674d94cc4c6cab683b7b448618aff78bfb06658899a034a363a0a",
+    "backend/tests/test_application.py": "5f50d039fdd43d15d25d7df95b583926189933ecae0f3fd05aa367bd3edcbd89",
+    "backend/alembic/versions/w6_0001_create_authenticated_ids_application_.py": "4fdda4f6da27445734f78dad6368cb1e40771d448500399fac7c8704b0c8740c",
+    "backend/app/api/documentation.py": "ffcabc4ea94e06b14e92e7a84d401ddea098ec7a91e7a26ffc21f291e89a0d68",
+    "backend/app/api/routes.py": "36f34ec7d78dbd51ec2010d07716b03947a72e6264fbad31bb38762f142b7835",
+    "backend/app/api/views.py": "e176bd0a2e640743ed99e32b679c034dc1852af5b9baf350e9597a8aa1507aeb",
+    "backend/app/api/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/core/config.py": "ebd8871714974e29e9af700a3a860413f6d70fddfd0c4db37677bb6084d68bf1",
+    "backend/app/core/dependencies.py": "ff27720d6b9666ae411890f0f32f8b9264ac04e7ea97af194c270e380d771f46",
+    "backend/app/core/errors.py": "e60216a7155ac0bb96629463f30382a0ff5b22e3e276a4dbd2ce6651d9f8a907",
+    "backend/app/core/security.py": "36a5511d65e86f9f459531141f1830ce50bce2f75ef782596c02211044f4de79",
+    "backend/app/core/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/db/models.py": "6eca8523b29d80c888ba698dde881e12bbec29ad46af383bf8b28606c28b4649",
+    "backend/app/db/session.py": "6028de9303cc110160e713545d897cdbc41f58babb62fb1a78705fb7e0a393ee",
+    "backend/app/db/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/ml/hybrid_service.py": "9b0d89f5abeb95e3be746cdc96eff23e07bba36283b2a0ffe676682a5f8da015",
+    "backend/app/ml/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend/app/services/ingestion.py": "8548adc952c7c58f39fa664b098140880c5333ee8d7627ddcf6bac1123fd7bdb",
+    "backend/app/services/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "container_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.9.1+cpu",
+    "shap": "0.54.1",
+    "fastapi": "0.163.1",
+    "sqlalchemy": "2.1.8",
+    "alembic": "1.20.1",
+    "psycopg": "3.3.9"
+  },
+  "previous_tree_weights_unchanged": 24,
+  "previous_autoencoders_unchanged": 3,
+  "previous_shap_arrays_unchanged": 12,
+  "prior_notebooks_unchanged": [
+    {
+      "notebook": "04_supervised_model_training_and_evaluation.ipynb",
+      "sha256": "d2a0cf11fffc2369d256d34c5fab8e54ff6c2479e465a1c6b25fb0e1ec5e366c"
+    },
+    {
+      "notebook": "05_autoencoder_anomaly_detection.ipynb",
+      "sha256": "39fd4f34fe45f19264991088013c2573e40e6f1cb073922b6b0f5c2de218f398"
+    },
+    {
+      "notebook": "06_hybrid_ids_and_shap_explainability.ipynb",
+      "sha256": "024597a2f0e35d08538bcaa2bde2827d544eee1fac4a4bef6de3101e78eba174"
+    }
+  ],
+  "genuine_host_model_probes": 6,
+  "genuine_linux_container_model_probes": 6,
+  "post_restart_recreation_sql_counts": {
+    "traffic_records": 83,
+    "detections": 83,
+    "alerts": 14,
+    "explanations": 8
+  },
+  "migration": "w6_0001",
+  "authenticated_model_status_verified": true,
+  "no_unlabeled_ground_truth_metrics": true,
+  "openapi_response_contracts_verified": true,
+  "api_routes": [
+    {
+      "path": "/api/health",
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/login",
+      "method": "POST"
+    },
+    {
+      "path": "/api/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/api/auth/logout",
+      "method": "POST"
+    },
+    {
+      "path": "/api/models",
+      "method": "GET"
+    },
+    {
+      "path": "/api/models/status",
+      "method": "GET"
+    },
+    {
+      "path": "/api/models/{dataset}/schema",
+      "method": "GET"
+    },
+    {
+      "path": "/api/predictions",
+      "method": "POST"
+    },
+    {
+      "path": "/api/predictions/batch",
+      "method": "POST"
+    },
+    {
+      "path": "/api/predictions/upload",
+      "method": "POST"
+    },
+    {
+      "path": "/api/batches/{batch_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections",
+      "method": "GET"
+    },
+    {
+      "path": "/api/traffic",
+      "method": "GET"
+    },
+    {
+      "path": "/api/traffic/{record_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections/{detection_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/detections/{detection_id}/explanation",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts/{alert_id}",
+      "method": "GET"
+    },
+    {
+      "path": "/api/alerts/{alert_id}",
+      "method": "PATCH"
+    },
+    {
+      "path": "/api/dashboard/summary",
+      "method": "GET"
+    },
+    {
+      "path": "/api/dashboard/trends",
+      "method": "GET"
+    },
+    {
+      "path": "/api/dashboard/attack-distribution",
+      "method": "GET"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "docs/screenshots/week6/01-login.png",
+      "width": 1440,
+      "height": 1000,
+      "sha256": "8847fd9fefe7159a510b1b551e7bac9d717ac943d075d3189c1c2aee7e2af7c8"
+    },
+    {
+      "path": "docs/screenshots/week6/02-overview.png",
+      "width": 1440,
+      "height": 1750,
+      "sha256": "bbedcc2b68d6d2f80fc2f7863afb405d09c94c7ce11b1a6e61b6eb9436c6d0b4"
+    },
+    {
+      "path": "docs/screenshots/week6/03-detection-explanation.png",
+      "width": 1440,
+      "height": 2104,
+      "sha256": "06229105a273573ba259ade17c1767770e72141f6c069b334f6f858819179e19"
+    },
+    {
+      "path": "docs/screenshots/week6/04-alerts.png",
+      "width": 1440,
+      "height": 1249,
+      "sha256": "0a1e4232783e749cc45d525a371f8097ff9b5534b2bd8e7afc9a28f28799fb70"
+    },
+    {
+      "path": "docs/screenshots/week6/05-flow-history.png",
+      "width": 1440,
+      "height": 1954,
+      "sha256": "0656baec132e960c53215ae2049e0c8aadcd947267f2cf30f6124e2aaaae8b42"
+    },
+    {
+      "path": "docs/screenshots/week6/06-model-registry.png",
+      "width": 1440,
+      "height": 1283,
+      "sha256": "e10376b2231db7fdbaee9bfd501fdf9a4de0ddeb9a1ebfa8f3e235672df9f62a"
+    },
+    {
+      "path": "docs/screenshots/week6/07-mobile-overview.png",
+      "width": 390,
+      "height": 2817,
+      "sha256": "fc1c930ed0800963d35e1e74ba2579d886a56a41e2e9bf614213a5fa5cd50584"
+    },
+    {
+      "path": "docs/screenshots/week6/08-batch-upload.png",
+      "width": 1440,
+      "height": 1470,
+      "sha256": "533b3ac6c4a9d349cf32660cdc4c3c501a38463cbd9086731dc84a20459fd028"
+    },
+    {
+      "path": "docs/screenshots/week6/09-analytics.png",
+      "width": 1440,
+      "height": 1184,
+      "sha256": "9ffdbe7d8cedb9b251a39c1d1b0230a2a2ea7a6bd077f0a29bd5cb65ab84f86b"
+    }
+  ],
+  "environment_dependency_check_passed": true,
+  "scope": "Prepared offline flows only; no retraining, live capture/extraction, cross-dataset testing or production deployment."
+}

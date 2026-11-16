@@ -1,0 +1,58 @@
+{
+  "pipelines": [
+    {
+      "dataset": "cicids2017",
+      "version": "76b91e32057365079246a3deadd9e09986b9743ec6ddba896bdf07f4e5ce4ddf",
+      "selected_strategy": {
+        "strategy": "confidence_aware",
+        "rf_weight": 0.75,
+        "anomaly_weight": 0.25,
+        "boundary": 0.35
+      },
+      "input_features": 76,
+      "actual_predictions_checked": 2,
+      "rf_xgb_ae_signals_match_week5": true,
+      "no_retraining": true
+    },
+    {
+      "dataset": "cse_cic_ids2018",
+      "version": "e7fd638b64e359e2957e4843799f5bf1c882b8507e9585b20f6298c4afae9f06",
+      "selected_strategy": {
+        "strategy": "confidence_aware",
+        "rf_weight": 0.5,
+        "anomaly_weight": 0.1,
+        "boundary": 0.5
+      },
+      "input_features": 77,
+      "actual_predictions_checked": 2,
+      "rf_xgb_ae_signals_match_week5": true,
+      "no_retraining": true
+    },
+    {
+      "dataset": "unsw_nb15",
+      "version": "53b798e53a8314c772828e30de6a22d7055e319cc5fe6b8515d9d2cf62f1a53a",
+      "selected_strategy": {
+        "strategy": "random_forest"
+      },
+      "input_features": 34,
+      "actual_predictions_checked": 2,
+      "rf_xgb_ae_signals_match_week5": true,
+      "no_retraining": true
+    }
+  ],
+  "earlier_notebooks_preserved": [
+    {
+      "notebook": "04_supervised_model_training_and_evaluation.ipynb",
+      "sha256": "d2a0cf11fffc2369d256d34c5fab8e54ff6c2479e465a1c6b25fb0e1ec5e366c"
+    },
+    {
+      "notebook": "05_autoencoder_anomaly_detection.ipynb",
+      "sha256": "39fd4f34fe45f19264991088013c2573e40e6f1cb073922b6b0f5c2de218f398"
+    },
+    {
+      "notebook": "06_hybrid_ids_and_shap_explainability.ipynb",
+      "sha256": "024597a2f0e35d08538bcaa2bde2827d544eee1fac4a4bef6de3101e78eba174"
+    }
+  ],
+  "fixture_storage": "Local ignored tmp/week6_fixtures.json; contains derived benchmark feature rows and is not published."
+}

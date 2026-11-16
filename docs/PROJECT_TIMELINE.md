@@ -88,7 +88,7 @@ Risks: uncalibrated confidence; classifier explanations misrepresented as anomal
 - [x] Retain an executed notebook, reloadable reference-based configurations, automated tests, independent artifact audits and result-derived documentation.
 - [ ] Optional AE reconstruction-error explanations remain deferred; individual tree SHAP does not explain the complete fusion decision.
 
-**Next stage: Week 6 backend/API integration.** Define validated cleaned-flow request/response schemas, trusted artifact provisioning, startup model loading, bounded batch inference and adapter integration tests before database/dashboard workflows. Risk/severity calibration and the separately frozen withheld-attack supervised comparison remain pending. No FastAPI, PostgreSQL, React, authentication, live extraction/capture, deployment or cross-dataset evaluation is claimed.
+At Week 5 completion, backend/API integration was next; verified Week 6 application completion is recorded below. Risk/severity calibration and the separately frozen withheld-attack supervised comparison remain pending. Live capture/extraction, production deployment and cross-dataset evaluation remain deferred.
 
 ## Week 6 - Web application
 
@@ -99,6 +99,18 @@ Deliverables: API, migrations, dashboard and local service setup.
 Dependencies: Week 5 inference and alert contract.
 Validation: API integration tests, persistence round-trip, dashboard explanation and history workflows.
 Risks: privacy, retention, API/schema drift; authentication design unresolved.
+
+**Execution status (2026-11-15): requested Week 6 application completed and verified in Docker.** FastAPI calls the actual frozen Week 5 pipelines, PostgreSQL 17 stores traffic/results/alerts/model metadata/explanations, and the React/Vite dashboard uses authenticated APIs. The Alembic `w6_0001` migration, Argon2id/JWT sessions, single-record prediction, partial JSON/CSV batches, history/filtering/pagination, alert acknowledgment, SQL analytics, model/schema status and actual on-demand supervised SHAP are implemented. Both application images build and all three Compose services become healthy. Restart and force-recreation preserve database history, sessions, explanations and acknowledgments. See [API](BACKEND_API.md), [database](DATABASE_SCHEMA.md), [frontend](FRONTEND.md), [local/Docker setup](DEPLOYMENT.md) and [actual acceptance/screenshots](WEEK6_VALIDATION.md).
+
+- [x] Verify and reuse all three dataset-specific Week 5 pipelines and selected rules without retraining or changing fusion logic.
+- [x] Implement validated protected APIs, secure password hashing, expiring/revocable sessions and safe error/readiness responses.
+- [x] Persist related traffic, detections, alerts and version metadata transactionally with migrations, constraints, indexes and bounded queries.
+- [x] Implement the connected React dashboard, flow ingestion/history, model details, alerts, actual explanation display and descriptive analytics.
+- [x] Build/run the complete Docker Compose application with read-only model mounts and persistent PostgreSQL storage.
+- [x] Verify 45 backend/DB/model tests, 12 isolated frontend tests, three genuine browser workflows and all 97 prior offline tests; retain reviewed screenshots and evidence.
+- [x] Verify restart/recreation persistence and document credentials, migrations, setup, data interpretation and limitations.
+
+**Next stage: Week 7 authorized lab capture and flow extraction.** Establish extractor choice/permissions, feature name/order/type/unit parity, directionality, timestamps/metadata and bounded ingestion before connecting network interfaces. The API is ready for prepared flow submissions; this does not establish extractor compatibility or real-time guarantees. Live capture/automatic extraction, production deployment, advanced access control and new model training remain outside Week 6. Reference-label metrics and severity remain explicitly limited.
 
 ## Week 7 - Live or near-real-time monitoring
 

@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-11-15T16:06:30.624551+00:00",
+  "operations": [
+    {
+      "operation": "restart",
+      "dashboard_aggregates_unchanged": true,
+      "previous_prediction_records_retained": 7,
+      "acknowledgment_retained": true,
+      "persisted_auth_session_still_valid": true,
+      "services_ready": true
+    },
+    {
+      "operation": "recreate",
+      "dashboard_aggregates_unchanged": true,
+      "previous_prediction_records_retained": 7,
+      "acknowledgment_retained": true,
+      "persisted_auth_session_still_valid": true,
+      "services_ready": true
+    }
+  ],
+  "postgres_version": "17.11 (Debian 17.11-1.pgdg13+2)",
+  "migration": "w6_0001",
+  "sql_record_counts": {
+    "traffic_records": 83,
+    "detections": 83,
+    "alerts": 14,
+    "explanations": 8
+  },
+  "named_volume": "ids-week6_postgres_data",
+  "volume_removed": false
+}

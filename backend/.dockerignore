@@ -1,0 +1,6 @@
+# The backend uses the repository root build context and its allowlist .dockerignore.
+.env*
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/__pycache__/

@@ -1,6 +1,6 @@
 # AI-Based Network Security Monitoring and Intrusion Detection System
 
-The project, initialized from the included project proposal. **Status: Week 5 hybrid IDS and supervised SHAP completed and validated.** Three independent dataset pipelines reuse frozen Random Forest, XGBoost and autoencoder components, compare validation-selected fusion rules, and retain full-test results and executed explanation outputs. Week 6 backend/API integration is next; database, dashboard and live monitoring remain later stages.
+The project, initialized from the included project proposal. **Status: Week 6 authenticated web application completed and validated.** A Dockerized FastAPI backend uses the actual frozen Week 5 pipelines, PostgreSQL stores submissions/detections/alerts/explanations, and a React/Vite dashboard supports analysis and investigation. All three dataset pipelines are supported independently. Week 7 live capture and flow extraction are next.
 
 Network traffic is too large to inspect manually, signature rules can miss unfamiliar attacks, and unexplained alerts are hard to investigate. The proposed system combines supervised classification of known attacks with autoencoder anomaly detection and SHAP explanations in a web monitoring platform.
 
@@ -14,7 +14,7 @@ CICIDS2017 is the primary dataset. Week 3 trains CSE-CIC-IDS2018 and UNSW-NB15 i
 
 ## Technology and layout
 
-Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 implements Random Forest and XGBoost, Week 4 CPU PyTorch autoencoders, and Week 5 frozen-component fusion and actual tree SHAP. Planned: FastAPI, React, PostgreSQL and authorized traffic capture/flow extraction.
+Current environment: Python 3.12, Pandas, NumPy, SciPy, Scikit-learn, XGBoost, SHAP, PyArrow, DuckDB and notebook/verification tools. Week 3 implements RF/XGBoost, Week 4 CPU PyTorch autoencoders, and Week 5 frozen-component fusion and tree SHAP. Week 6 adds FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL, Argon2/JWT authentication, React/TypeScript/Vite, Recharts, Nginx and Docker Compose. Authorized live traffic capture/flow extraction remains planned.
 
 ```text
 Project/
@@ -41,6 +41,10 @@ Project/
   results/hybrid_ids/    tracked aggregate fusion/SHAP results and acceptance evidence
   scripts/               profiling, preparation, validation and report tools
   artifacts/             fitted preprocessing transformers, local only
+  backend/               FastAPI, authentication, ORM, Alembic, model adapter and API/DB tests
+  frontend/              React/Vite dashboard, UI tests and real Playwright workflows
+  docker-compose.yml     PostgreSQL, backend and frontend; persistent DB volume
+  results/application/   safe application/model/runtime acceptance evidence
   .venv/, .python/        local only
   CSE-CIC-IDS2018/        local original data, ignored
   Network Intrusion dataset(CIC-IDS- 2017)/  local original data, ignored
@@ -48,6 +52,51 @@ Project/
 ```
 
 Empty planned source subdirectories exist locally but Git does not track them. They contain no placeholder implementation files.
+
+## Run the Week 6 application
+
+Restore the trusted existing Week 2-5 model/preprocessing artifacts first; their binaries and original datasets remain local. On this workstation those artifacts are present and verified. Then, from the repository root:
+
+```powershell
+# Generates unique credentials in ignored .env; never overwrites an existing file.
+.venv/Scripts/python.exe scripts/init_week6_env.py
+docker compose config --quiet
+docker compose up --build -d
+docker compose ps
+```
+
+The initializer uses Python's standard library, so any suitable Python 3 can run it. If `.env` already exists, preserve it and review it against `.env.example`. The backend waits for PostgreSQL, applies `w6_0001`, creates the initial account only if absent, verifies frozen artifacts and loads the default pipeline. Read the configured username/password locally from `.env`; credentials are not published. Additional users can be created with the documented interactive CLI.
+
+- Dashboard: **http://localhost:8086**
+- API documentation: **http://localhost:8126/docs**
+- Readiness: **http://localhost:8126/api/health**
+
+The app supports protected single-record prediction, partial JSON/CSV batches, paginated/filterable flow history, detection details, controlled actual RF/XGB SHAP generation/cache, alert acknowledgment, database-backed analytics and model/schema inspection. It retains independent supervised/category/AE/final signals and the exact Week 5 selected rules. One dataset pipeline is cached at a time; request/batch sizes and CPU concurrency are bounded. Model folders are read-only mounts, not copied into images.
+
+```text
+React / Nginx -> authenticated FastAPI -> original Week 5 HybridPipeline
+  -> dataset-specific RF + XGBoost + AE -> frozen selected decision
+  -> SQLAlchemy / PostgreSQL -> history, alerts, analytics and cached tree SHAP
+```
+
+**Verified:** 97 existing offline tests, 45 backend/PostgreSQL/model tests, 12 isolated frontend tests and 3 actual Docker browser workflows pass (**157 total**). Linux container predictions match Week 5 component signals for six genuine probes across all three datasets. Both application images build; all three services become healthy. Restart and force-recreation retain records, sessions, SHAP cache and acknowledgments. Nine reviewed screenshots and detailed evidence are in [WEEK6_VALIDATION.md](docs/WEEK6_VALIDATION.md).
+
+```powershell
+.venv/Scripts/python.exe -m pytest tests -q
+.venv/Scripts/python.exe -X utf8 scripts/inspect_week6_models.py
+.venv/Scripts/python.exe scripts/export_week6_demo.py
+.venv/Scripts/python.exe -X utf8 scripts/run_week6_backend_tests.py
+npm.cmd --prefix frontend run test
+npm.cmd --prefix frontend run build
+# Requires the running Compose app and ignored local fixtures; creates benchmark replays:
+.venv/Scripts/python.exe -X utf8 scripts/validate_week6_runtime.py models
+npm.cmd --prefix frontend run test:e2e
+.venv/Scripts/python.exe -X utf8 scripts/validate_week6_runtime.py persistence
+```
+
+Read [deployment and troubleshooting](docs/DEPLOYMENT.md), [API contracts](docs/BACKEND_API.md), [database schema](docs/DATABASE_SCHEMA.md), and [frontend workflows](docs/FRONTEND.md). `tmp/week6_demo/` contains ignored ready-to-use benchmark replay inputs after export; choose the matching dataset. UI counts describe submitted lab records, not live captured traffic or new accuracy results. Unlabeled flows do not acquire assumed false-positive/recall metrics; severity is explicitly heuristic.
+
+PostgreSQL uses the named volume `ids-week6_postgres_data`. `docker compose stop`, `restart`, recreation and ordinary `down` preserve it. **`down -v` deletes it and is not normal shutdown.** Native development instructions preserve the original ML constraints and use the existing CPU environment. Live capture/extraction, new model training, cross-dataset inference and production cloud deployment are not implemented.
 
 ## Week 2 workflow
 
@@ -153,8 +202,9 @@ Reuse the existing `.venv` on this workstation. Read [complete environment instr
 - [Week 3 executed results and acceptance evidence](docs/WEEK3_VALIDATION.md).
 - [Week 4 autoencoder design](docs/AUTOENCODER_ANOMALY_DETECTION.md) and [validation](docs/WEEK4_VALIDATION.md).
 - [Week 5 hybrid design](docs/HYBRID_IDS.md), [SHAP methodology](docs/SHAP_EXPLAINABILITY.md), and [executed results/validation](docs/WEEK5_VALIDATION.md).
+- [Week 6 API](docs/BACKEND_API.md), [database](docs/DATABASE_SCHEMA.md), [frontend](docs/FRONTEND.md), [deployment](docs/DEPLOYMENT.md), and [executed evidence/screenshots](docs/WEEK6_VALIDATION.md).
 
-Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised model comparison using those saved splits. Known-category benchmark scores do not establish unseen-attack or live-network performance. Week 4 adds the complete normal-only anomaly baseline; Week 5 integrates frozen components and supervised SHAP. Week 6 backend/API work is next. A comparative unseen-attack supervised experiment remains pending under a separately frozen withheld-attack protocol.
+Week 1 established requirements, initial literature notes, dataset accounting and the environment. Week 2 adds complete scans under documented validation rules, label mappings, grouped splits and training-only transformations. Exact derivative provenance and some units remain unresolved. Week 3 implements supervised comparison; Week 4 the normal-only anomaly baseline; Week 5 frozen-component fusion and supervised SHAP; Week 6 the authenticated, persistent web application. Week 7 live ingestion/feature extraction is next. Known-category benchmarks and local application tests do not establish unseen-attack or live-network performance. A comparative unseen-attack supervised experiment remains pending under a separately frozen withheld-attack protocol.
 
 Repository: https://github.com/AdilBokhari/AI-Based-Network-Security-Monitoring-and-IDS
 
@@ -167,3 +217,5 @@ Week 3 branch: `Week-3-Supervised-ML-Models`, based on the completed Week 2 impl
 Week 4 branch: `Week-4-Autoencoder-Anomaly-Detection`, based on verified Week 3 commit `3423a83`; spaces replaced because Git rejects them.
 
 Week 5 branch: `Week-5-Hybrid-IDS-and-SHAP-Explainability`, based on verified Week 4 commit `76cec0c`; spaces replaced because Git rejects them.
+
+Week 6 branch: `Week-6-Backend-and-Dashboard-Development`, based on verified Week 5 commit `c815eed`; spaces replaced because Git rejects them.
